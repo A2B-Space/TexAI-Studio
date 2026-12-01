@@ -1,0 +1,113 @@
+/* TeXstudio workspace chrome. Editor syntax and the PDF page use their own palettes. */
+QMainWindow {
+    background: #141416;
+    color: #e2e2e5;
+}
+
+QMenuBar, QMenu {
+    background: #1c1c1f;
+    color: #dddde1;
+}
+QMenuBar { border-bottom: 1px solid #2a2a2e; padding: 1px 4px; }
+QMenuBar::item { background: transparent; padding: 3px 8px; border-radius: 3px; }
+QMenu { border: 1px solid #39393e; padding: 3px; }
+QMenu::item { padding: 4px 24px; }
+QMenuBar::item:selected, QMenuBar::item:pressed, QMenu::item:selected { background: #343439; }
+QMenu::item:disabled, QMenuBar::item:disabled { color: #83838b; }
+QMenu::separator { height: 1px; background: #2a2a2e; margin: 3px 6px; }
+
+QToolBar {
+    background: #1c1c1f;
+    color: #dddde1;
+    border: 0;
+    spacing: 3px;
+    padding: 2px;
+}
+QToolBar:top { border-bottom: 1px solid #2a2a2e; }
+QToolBar:bottom { border-top: 1px solid #2a2a2e; }
+QToolBar::separator:horizontal { width: 1px; margin: 3px; background: #2a2a2e; }
+QToolBar::separator:vertical { height: 1px; margin: 3px; background: #2a2a2e; }
+QToolBar::handle { background: #343439; margin: 4px 2px; }
+QToolBar QToolButton {
+    background: transparent;
+    color: #dddde1;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 3px;
+}
+QToolBar QToolButton::menu-button { border: 0; width: 12px; }
+QToolBar QToolButton:hover { background: #29292e; }
+QToolBar QToolButton:pressed, QToolBar QToolButton:checked { background: #39393f; }
+QToolBar QToolButton:focus { border-color: #9898a1; }
+
+QTabWidget::pane { background: #141416; border: 1px solid #2a2a2e; }
+QTabBar { background: #141416; }
+QTabBar::tab {
+    color: #adadb5;
+    background: #1c1c1f;
+    border: 0;
+    padding: 4px 8px;
+}
+QTabBar::tab:top { border-bottom: 1px solid #2a2a2e; }
+QTabBar::tab:bottom { border-top: 1px solid #2a2a2e; }
+QTabBar::tab:left { border-right: 1px solid #2a2a2e; }
+QTabBar::tab:right { border-left: 1px solid #2a2a2e; }
+QTabBar::tab:hover { background: #27272b; color: #eeeef0; }
+QTabBar::tab:selected { background: #252529; color: #f2f2f4; border-color: #b8b8c0; }
+QTabBar::tab:disabled { color: #777780; }
+
+QDockWidget { background: #1c1c1f; color: #dedee2; border: 0; }
+QDockWidget::title, QLabel#workspaceDockTitle {
+    background: #1c1c1f;
+    color: #c9c9d0;
+    border: 0;
+    border-bottom: 1px solid #2a2a2e;
+    padding: 4px 8px;
+}
+QDockWidget::close-button, QDockWidget::float-button { border: 0; background: transparent; }
+QDockWidget::close-button:hover, QDockWidget::float-button:hover { background: #343439; }
+QTreeView {
+    background: #1c1c1f;
+    alternate-background-color: #202023;
+    color: #d7d7dc;
+    border: 0;
+    selection-background-color: #37373e;
+    selection-color: #f2f2f4;
+    show-decoration-selected: 1;
+}
+QTreeView::item { padding: 2px 3px; }
+QTreeView::item:hover:!selected { background: #28282c; }
+QTreeView::item:selected { background: #37373e; color: #f2f2f4; }
+QTreeView QHeaderView::section {
+    background: #202023; color: #c5c5cc; padding: 3px 6px;
+    border: 0; border-bottom: 1px solid #2a2a2e;
+}
+
+/* Transparent margins give each hairline a wider drag target. */
+QSplitter::handle, QMainWindow::separator { background: #2a2a2e; }
+QSplitter::handle:horizontal { width: 5px; margin: 0 2px; }
+QSplitter::handle:vertical { height: 5px; margin: 2px 0; }
+QMainWindow::separator:horizontal { width: 5px; margin: 0 2px; }
+QMainWindow::separator:vertical { height: 5px; margin: 2px 0; }
+QSplitter::handle:hover, QMainWindow::separator:hover { background: #878790; }
+
+QScrollBar { background: #1c1c1f; border: 0; margin: 0; }
+QScrollBar:vertical { width: 9px; }
+QScrollBar:horizontal { height: 9px; }
+QScrollBar::handle { background: #515159; border-radius: 2px; }
+QScrollBar::handle:vertical { min-height: 24px; margin: 0 2px; }
+QScrollBar::handle:horizontal { min-width: 24px; margin: 2px 0; }
+QScrollBar::handle:hover { background: #74747e; }
+QScrollBar::handle:pressed { background: #94949e; }
+QScrollBar::add-line, QScrollBar::sub-line { width: 0; height: 0; border: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: transparent; }
+
+QPushButton {
+    background: #28282c; color: #e2e2e6;
+    border: 1px solid #39393f; border-radius: 4px; padding: 4px 10px;
+}
+QPushButton:hover { background: #333338; }
+QPushButton:pressed, QPushButton:checked { background: #414148; }
+QPushButton:default { border-color: #75757e; }
+QPushButton:focus { border-color: #b8b8c0; }
+QPushButton:disabled { background: #212124; color: #84848c; border-color: #2a2a2e; }

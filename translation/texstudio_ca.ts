@@ -1,0 +1,14184 @@
+<?xml version="1.0" ?><!DOCTYPE TS><TS version="2.1" language="ca">
+<context>
+    <name>AIChatAssistant</name>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="20"/>
+        <source>Search in previous conversations</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="24"/>
+        <source>Search in conversations</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="70"/>
+        <source>Enter your query here</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="187"/>
+        <location filename="../src/aichatassistant.cpp" line="456"/>
+        <location filename="../src/aichatassistant.cpp" line="531"/>
+        <source>Send Query to AI provider</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="84"/>
+        <source>Insert response</source>
+        <translation>Insereix resposta</translation>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="77"/>
+        <source>Send Query to AI provider (ctrl+enter)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="90"/>
+        <source>Options</source>
+        <translation>Opcions</translation>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="115"/>
+        <source>AI chat assistant</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="314"/>
+        <source>Stop current query !</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="369"/>
+        <source>System prompt can&apos;t be altered mid-conversation</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="373"/>
+        <source>System prompt</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="388"/>
+        <source>-</source>
+        <translation>-</translation>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="389"/>
+        <source>Temperature not supported for local models</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="393"/>
+        <source>Values between 0 and %1</source>
+        <translation>Valors entre 0 i %1</translation>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="401"/>
+        <source>Stream results</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="503"/>
+        <location filename="../src/aichatassistant.cpp" line="522"/>
+        <location filename="../src/aichatassistant.cpp" line="559"/>
+        <source>Execute as macro</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="505"/>
+        <location filename="../src/aichatassistant.cpp" line="524"/>
+        <location filename="../src/aichatassistant.cpp" line="564"/>
+        <source>Insert into text</source>
+        <translation>Inserir al text</translation>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="562"/>
+        <source>Insert code into text</source>
+        <translation>Inserir codi al text</translation>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="591"/>
+        <source>&amp;Copy</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aichatassistant.cpp" line="396"/>
+        <source>Temperature</source>
+        <translation>Temperatura</translation>
+    </message>
+</context>
+<context>
+    <name>AIQueryStorageModel</name>
+    <message>
+        <location filename="../src/aiquerystoragemodel.cpp" line="141"/>
+        <location filename="../src/aiquerystoragemodel.cpp" line="143"/>
+        <location filename="../src/aiquerystoragemodel.cpp" line="185"/>
+        <source>Today</source>
+        <translation>Avui</translation>
+    </message>
+    <message>
+        <location filename="../src/aiquerystoragemodel.cpp" line="185"/>
+        <source>Last Week</source>
+        <translation>La darrera setmana</translation>
+    </message>
+    <message>
+        <location filename="../src/aiquerystoragemodel.cpp" line="185"/>
+        <source>Last Month</source>
+        <translation>El darrer mes</translation>
+    </message>
+    <message>
+        <location filename="../src/aiquerystoragemodel.cpp" line="204"/>
+        <source>Older</source>
+        <translation>Més antic</translation>
+    </message>
+</context>
+<context>
+    <name>AboutDialog</name>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="59"/>
+        <source>Using Qt Version %1, compiled with Qt %2 %3</source>
+        <translation>S&apos;està emprant el Qt versió %1, fou compilat amb Qt %2 %3</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="61"/>
+        <source>Latest stable version: %1</source>
+        <translation>Darrera versió estable: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="62"/>
+        <source>Changelog</source>
+        <translation>Registre de canvis</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="67"/>
+        <source>html conversion: </source>
+        <translation>Conversió HTML: </translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="68"/>
+        <source>TeXstudio contains code from Hunspell (GPL), QtCreator (GPL, Copyright (C) Nokia), KILE (GPL) and SyncTeX (by Jerome Laurens).</source>
+        <translation>El TeXstudio conté codi del Hunspell (GPL), el QtCreator (GPL, Copyright (C) Nokia), el KILE (GPL) i el SyncTeX (de Jerome Laurens).</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="69"/>
+        <source>TeXstudio uses the PDF viewer of TeXworks.</source>
+        <translation>El TeXstudio empra el visualitzador de PDF del TeXworks.</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="70"/>
+        <source>TeXstudio uses the DSingleApplication class (Author: Dima Fedorov Levit - Copyright (C) BioImage Informatics - Licence: GPL).</source>
+        <translation>El TeXstudio empra la classe DSingleApplication (Autor: Dima Fedorov Levit. Copyright (C) BioImage Informatics. Llicència: GPL).</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="71"/>
+        <source>TeXstudio uses TexTablet (MIT License, Copyright (c) 2012 Steven Lovegrove).</source>
+        <translation>El TeXstudio empra el TexTablet (Llicència MIT. Copyright (c) 2012 Steven Lovegrove).</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="72"/>
+        <source>TeXstudio uses QuaZip (LGPL, Copyright (C) 2005-2012 Sergey A. Tachenov and contributors).</source>
+        <translation>El TeXstudio empra el QuaZip (LGPL. Copyright (C) 2005-2012 Sergey A. Tachenov i altres col·laboradors).</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="73"/>
+        <source>TeXstudio uses To Title Case (MIT License, Copyright (c) 2008-2013 David Gouch).</source>
+        <translation>El TeXstudio empra To Title Case (Llicència MIT. Copyright (c) 2008-2013 David Gouch).</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="74"/>
+        <source>TeXstudio contains an image by Alexander Klink.</source>
+        <translation>El TeXstudio conté una imatge de n&apos;Alexander Klink.</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="75"/>
+        <source>TeXstudio uses icons from the Crystal Project (LGPL), the Oxygen icon theme (CC-BY-SA 3.0) and the Colibre icon theme (CC0) of LibreOffice.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="76"/>
+        <source>TeXstudio uses flowlayout from Qt5.6 examples.</source>
+        <translation>Texstudio utilitza FlowLayout a partir dels exemples de Qt5.6</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="77"/>
+        <source>TeXstudio uses adwaita-qt (GPL2) from </source>
+        <translation>El TeXstudio empra adwaita-qt (GPL2) de </translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="79"/>
+        <source>Thanks to </source>
+        <translation>Agraïments</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="80"/>
+        <source>This program is licensed to you under the terms of the GNU General Public License Version 3 as published by the Free Software Foundation.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="60"/>
+        <source>Project home site:</source>
+        <translation>Lloc web del projecte:</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.cpp" line="56"/>
+        <source>couldn&apos;t retrieve data</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.ui" line="14"/>
+        <source>About TeXstudio</source>
+        <translation>Quant al TeXstudio</translation>
+    </message>
+    <message>
+        <location filename="../src/aboutdialog.ui" line="81"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+</context>
+<context>
+    <name>ArrayDialog</name>
+    <message>
+        <location filename="../src/arraydialog.cpp" line="108"/>
+        <source>Quick Array</source>
+        <translation>Matriu ràpida</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="31"/>
+        <source>Num of Columns</source>
+        <translation>Nombre de columnes</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="48"/>
+        <source>Columns Alignment</source>
+        <translation>Alineació de les columnes</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="62"/>
+        <source>Environment</source>
+        <translation>Entorn</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="75"/>
+        <source>In case of an array environment sets the alignment for the column of the currently selected cell.
+For matrix* and the like (package mathtools) sets the alignment for all columns at once.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="86"/>
+        <source>Num of Rows</source>
+        <translation>Nombre de files</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="96"/>
+        <source>Choose environment to be created (s. window title).
+Package amsmath supports alignedat, matrix, pmatrix, bmatrix, Bmatrix, vmatrix, Vmatrix.
+Package mathtools supports alignedat, matrix*, pmatrix*, bmatrix*, Bmatrix*, vmatrix*, Vmatrix*.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="128"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.ui" line="135"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.h" line="35"/>
+        <source>Center</source>
+        <translation>Centrat</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.h" line="35"/>
+        <source>Left</source>
+        <translation>Esquerra</translation>
+    </message>
+    <message>
+        <location filename="../src/arraydialog.h" line="35"/>
+        <source>Right</source>
+        <translation>Dreta</translation>
+    </message>
+</context>
+<context>
+    <name>BibTeXDialog</name>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="20"/>
+        <location filename="../src/bibtexdialog.cpp" line="77"/>
+        <source>Article in &amp;Journal</source>
+        <translation>Article de &amp;diari</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="23"/>
+        <location filename="../src/bibtexdialog.cpp" line="270"/>
+        <source>Article in Conference &amp;Proceedings</source>
+        <translation>Article d&apos;&amp;actes d&apos;un congrés</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="26"/>
+        <location filename="../src/bibtexdialog.cpp" line="166"/>
+        <source>Article in a &amp;Collection</source>
+        <translation>Article d&apos;una &amp;col·lecció</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="29"/>
+        <source>Chapter or &amp;Pages in a Book</source>
+        <translation>Capítol o &amp;pàgines d&apos;un llibre</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="32"/>
+        <location filename="../src/bibtexdialog.cpp" line="252"/>
+        <source>Conference Pr&amp;oceedings</source>
+        <translation>Actes d&apos;un c&amp;ongrés</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="37"/>
+        <location filename="../src/bibtexdialog.cpp" line="91"/>
+        <source>&amp;Book</source>
+        <translation>Lli&amp;bre - @book</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="41"/>
+        <location filename="../src/bibtexdialog.cpp" line="141"/>
+        <source>Book&amp;let</source>
+        <translation>&amp;Llibret - @booklet</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="44"/>
+        <source>PhD. &amp;Thesis</source>
+        <translation>&amp;Tesi doctoral - @phdthesis</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="48"/>
+        <source>&amp;Master&apos;s Thesis</source>
+        <translation>Tesi de &amp;màster - @masterthesis</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="52"/>
+        <source>Technical &amp;Report</source>
+        <translation>Info&amp;rme tècnic - @techreport</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="56"/>
+        <location filename="../src/bibtexdialog.cpp" line="183"/>
+        <source>Technical Ma&amp;nual</source>
+        <translation>Ma&amp;nual tècnic - @manual</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="60"/>
+        <location filename="../src/bibtexdialog.cpp" line="321"/>
+        <source>&amp;Unpublished</source>
+        <translation>No p&amp;ublicat - @unpublished</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="63"/>
+        <location filename="../src/bibtexdialog.cpp" line="189"/>
+        <source>Miscellan&amp;eous</source>
+        <translation>M&amp;iscel·lània - @misc</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="100"/>
+        <source>&amp;Multi-volume Book</source>
+        <translation>Llibre en diversos volums - @mvbook</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="108"/>
+        <source>Part of a Book With Its Own Title</source>
+        <translation>Part d&apos;un llibre amb el seu propi títol - @inbook</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="116"/>
+        <source>Book in Book</source>
+        <translation>Llibre dins d&apos;un llibre - @bookinbook</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="124"/>
+        <source>Supplemental Material in a Book</source>
+        <translation>Material complementari d&apos;un llibre - @suppbook</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="149"/>
+        <source>Single-volume Collection</source>
+        <translation>Col·lecció d&apos;un sol volum - @collection</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="157"/>
+        <source>Multi-volume Collection</source>
+        <translation>Col·lecció de diversos volums - @mvcollection</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="174"/>
+        <source>Supplemental Material in a Collection</source>
+        <translation>Material complementari d&apos;una col·lecció - @suppcollection</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="199"/>
+        <source>Online Resource</source>
+        <translation>Recurs en línia - @online</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="211"/>
+        <source>Patent</source>
+        <translation>Patent - @patent</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="223"/>
+        <source>Complete Issue of a Periodical</source>
+        <translation>Edició completa d&apos;un diari - @periodical</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="234"/>
+        <source>Supplemental Material in a Periodical</source>
+        <translation>Material complementari d&apos;un diari - @suppperiodical</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="261"/>
+        <source>Multi-volume Proceedings Entry</source>
+        <translation>Entrada d&apos;un acte de diversos volums - @mvproceedings</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="277"/>
+        <source>Reference</source>
+        <translation>Referència - @reference</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="286"/>
+        <source>Multi-volume Reference Entry</source>
+        <translation>Entrada de referència de diversos volums - @mvreference</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="297"/>
+        <source>Article in a Reference</source>
+        <translation>Article d&apos;una referència - @inreference</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="305"/>
+        <source>&amp;Report</source>
+        <translation>Info&amp;rme - @report</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="314"/>
+        <source>&amp;Thesis</source>
+        <translation>&amp;Tesi - @thesis</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="330"/>
+        <source>Software</source>
+        <translation>Programari</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="345"/>
+        <source>&lt;New File&gt;</source>
+        <translation>&lt;New File&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="369"/>
+        <source>New BibLaTeX Entry</source>
+        <translation>Entrada de BibLaTeX nova</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.cpp" line="371"/>
+        <source>New BibTeX Entry</source>
+        <translation>Entrada de BibTeX nova</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.ui" line="20"/>
+        <source>Insert in File:</source>
+        <translation>Insereix al fitxer:</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.ui" line="27"/>
+        <source>Entry Type:</source>
+        <translation>Introduïu el tipus:</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.ui" line="50"/>
+        <source>Fields:</source>
+        <translation>Camps:</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.ui" line="67"/>
+        <source>Field</source>
+        <translation>Camp</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.ui" line="72"/>
+        <source>Value</source>
+        <translation>Valor</translation>
+    </message>
+    <message>
+        <location filename="../src/bibtexdialog.ui" line="80"/>
+        <source>Insert Empty, Optional Fields</source>
+        <translation>Inseriu els camps opcionals buits</translation>
+    </message>
+</context>
+<context>
+    <name>Bookmarks</name>
+    <message>
+        <location filename="../src/bookmarks.cpp" line="90"/>
+        <source>Move Up</source>
+        <translation>Desplaça amunt</translation>
+    </message>
+    <message>
+        <location filename="../src/bookmarks.cpp" line="93"/>
+        <source>Move Down</source>
+        <translation>Desplaça avall</translation>
+    </message>
+    <message>
+        <location filename="../src/bookmarks.cpp" line="96"/>
+        <source>Remove</source>
+        <translation>Elimina</translation>
+    </message>
+    <message>
+        <location filename="../src/bookmarks.cpp" line="99"/>
+        <source>Remove All</source>
+        <translation>Elimina-ho tot</translation>
+    </message>
+</context>
+<context>
+    <name>BuildManager</name>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="122"/>
+        <location filename="../src/buildmanager.cpp" line="144"/>
+        <location filename="../src/buildmanager.cpp" line="2261"/>
+        <source>&lt;unknown&gt;</source>
+        <translation>&lt;unknown&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="342"/>
+        <location filename="../src/buildmanager.cpp" line="371"/>
+        <source>DVI Viewer</source>
+        <translation>Visualitzador de DVI</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="343"/>
+        <location filename="../src/buildmanager.cpp" line="371"/>
+        <source>PS Viewer</source>
+        <translation>Visualitzador de PS</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="344"/>
+        <location filename="../src/buildmanager.cpp" line="374"/>
+        <source>External PDF Viewer</source>
+        <translation>Visualitzador de PDF extern</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <source>Compile &amp; View</source>
+        <translation>Compila i visualitza</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <location filename="../src/buildmanager.cpp" line="386"/>
+        <source>PS Chain</source>
+        <translation>Cadena PS</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <location filename="../src/buildmanager.cpp" line="387"/>
+        <source>DVI Chain</source>
+        <translation>Cadena DVI</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <location filename="../src/buildmanager.cpp" line="388"/>
+        <source>PDF Chain</source>
+        <translation>Cadena PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <location filename="../src/buildmanager.cpp" line="389"/>
+        <source>DVI-&gt;PDF Chain</source>
+        <translation>Cadena DVI-&gt;PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <location filename="../src/buildmanager.cpp" line="390"/>
+        <source>DVI-&gt;PS-&gt;PDF Chain</source>
+        <translation>Cadena DVI-&gt;PS-&gt;PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <location filename="../src/buildmanager.cpp" line="391"/>
+        <source>Asymptote DVI Chain</source>
+        <translation>Cadena DVI amb l&apos;Asymptote</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="364"/>
+        <location filename="../src/buildmanager.cpp" line="392"/>
+        <source>Asymptote PDF Chain</source>
+        <translation>Cadena PDF amb l&apos;Asymptote</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="365"/>
+        <source>Build &amp; View</source>
+        <translation>Construeix i visualitza</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="368"/>
+        <source>PdfLaTeX</source>
+        <translation>PdfLaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="368"/>
+        <source>LaTeX</source>
+        <translation>LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="368"/>
+        <source>XeLaTeX</source>
+        <translation>XeLaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="368"/>
+        <source>LuaLaTeX</source>
+        <translation>LuaLaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="368"/>
+        <source>Latexmk</source>
+        <translation>Latexmk</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="369"/>
+        <source>Default Compiler</source>
+        <translation>Compilador predeterminat</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="371"/>
+        <location filename="../src/buildmanager.cpp" line="375"/>
+        <source>PDF Viewer</source>
+        <translation>Visualitzador de PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="372"/>
+        <source>Default Viewer</source>
+        <translation>Visualitzador predeterminat</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="374"/>
+        <source>Internal PDF Viewer (Embedded)</source>
+        <translation>Visualitzador de PDF intern (incrustat)</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="374"/>
+        <source>Internal PDF Viewer (Windowed)</source>
+        <translation>Visualitzador de PDF intern (en finestra)</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="377"/>
+        <location filename="../src/buildmanager.cpp" line="380"/>
+        <source>BibTeX</source>
+        <translation>BibTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="377"/>
+        <location filename="../src/buildmanager.cpp" line="380"/>
+        <source>BibTeX 8-Bit</source>
+        <translation>BibTeX 8 bits</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="377"/>
+        <location filename="../src/buildmanager.cpp" line="380"/>
+        <source>Biber</source>
+        <translation>Biber</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="378"/>
+        <source>Default Bibliography Tool</source>
+        <translation>Eina bibliogràfica predeterminada</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="381"/>
+        <source>Default Index Tool</source>
+        <translation>Eina d&apos;indexació predeterminada</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="383"/>
+        <source>Makeglossaries</source>
+        <translation>Makeglossaries</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="384"/>
+        <source>Default Glossary Tool</source>
+        <translation>Eina de glossari predeterminada</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="394"/>
+        <source>Precompile</source>
+        <translation>Precompila</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="395"/>
+        <source>Internal Precompile</source>
+        <translation>Precompilació interna</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="396"/>
+        <source>Recompile Bibliography</source>
+        <translation>Recompila la bibliografia</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="404"/>
+        <source>External Terminal</source>
+        <translation>Terminal extern</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="961"/>
+        <source>The command has been expanded to %1 levels. Do you want to continue expanding &quot;%2&quot;?</source>
+        <translation>L&apos;ordre s&apos;ha ampliat a %1 nivells. Voleu continuar ampliant &quot;%2&quot;?</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1021"/>
+        <source>You have used txs:///command[... or txs:///command{... modifiers, but we only support modifiers of the form txs:///command/[... or txs:///command/{... with an slash suffix to keep the syntax purer.</source>
+        <translation>Heu emprat els modificadors txs:///ordre[... o txs:///ordre{..., però només són permesos modificadors del tipus txs:///ordre/[... o txs:///ordre/{... amb una barra al final per a mantenir una sintaxi més neta.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1032"/>
+        <location filename="../src/buildmanager.cpp" line="1033"/>
+        <source>Command %1 not defined</source>
+        <translation>L&apos;ordre %1 no està definida</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1083"/>
+        <source>The command %1 is expected to be atomic. However, it is currently defined as a command-chain containing %2 commands. This is beyond the specification and may lead to surprising side-effects.
+
+Please change your configuration and define command lists only at &apos;Options -&gt; Configure TeXstudio -&gt; Build&apos; not at &apos;Options -&gt; Configure TeXstudio -&gt; Commands&apos;.</source>
+        <translation>S&apos;espera que l&apos;ordre % 1 sigui atòmica. No obstant això, actualment es defineix com una cadena d&apos;ordres que conté % 2 ordres. Això està més enllà de l&apos;especificació i pot provocar efectes secundaris sorprenents.
+
+Si us plau, canvieu la configuració i definiu ordres de llistes només a &apos;Opcions -&gt; Configura TeXstudio -&gt; Compila&apos; no a &apos;Opcions -&gt; Configura el TeXstudio -&gt; Ordres&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1117"/>
+        <source>Failed to understand command %1</source>
+        <translation>No s&apos;ha pogut entendre l&apos;ordre %1</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1528"/>
+        <source>No LaTeX distribution was found on your system. As a result, the corresponding commands are not configured. This means, that you cannot compile your documents to the desired output format (e.g. pdf).</source>
+        <translation>No s&apos;ha trobat cap distribució de LaTeX al sistema. En conseqüència, no s&apos;han configurat les ordres corresponents. Això implica que no podreu compilar els documents en el format de sortida desitjat (p. ex. PDF).</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1532"/>
+        <source>Popular LaTeX distributions on Windows are %1 and %2.</source>
+        <translation>Algunes distribucions populars de LaTeX són %1 i %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1534"/>
+        <source>If you intend to work with LaTeX, you&apos;ll most certainly want to install one of those.</source>
+        <translation>Si voleu treballar amb LaTeX, molt probablement haureu d&apos;instal·lar alguna d&apos;aquestes distribucions.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1537"/>
+        <source>A popular LaTeX distribution on OSX is %1.</source>
+        <translation>Una distribució de LaTeX popular a OSX és %1.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1539"/>
+        <source>If you intend to work with LaTeX, you&apos;ll most certainly want to install it.</source>
+        <translation>Si voleu treballar amb LaTeX, molt probablement haureu d&apos;instal·lar-la.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1542"/>
+        <source>If you intend to work with LaTeX, you&apos;ll most certainly want to install a LaTeX distribution.</source>
+        <translation>Si voleu treballar amb LaTeX, molt probablement haureu d&apos;instal·lar una distribució de LaTeX.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1557"/>
+        <location filename="../src/buildmanager.cpp" line="1600"/>
+        <location filename="../src/buildmanager.cpp" line="1634"/>
+        <source>Error: No command given</source>
+        <translation>S&apos;ha produït un error: no heu indicat cap ordre</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1665"/>
+        <source>Error: No command expanded</source>
+        <translation>S&apos;ha produït un error: no s&apos;ha ampliat cap ordre</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1667"/>
+        <location filename="../src/buildmanager.cpp" line="1680"/>
+        <source>&lt;b&gt;Make sure that you have installed a (La)TeX distribution&lt;/b&gt; e.g. MiKTeX or TeX Live, and have set the correct paths to this distribution on the command configuration page.&lt;br&gt;A (La)TeX editor like TeXstudio cannot work without the (La)TeX commands provided by such a distribution.</source>
+        <translation>&lt;b&gt;Assegureu-vos que teniu instal·lada una distribució de (La)TeX&lt;/b&gt;, com ara MiKTeX o TeX Live, i que heu configurat els camins correctes cap a aquesta distribució a la pàgina de configuració de les ordres.&lt;br&gt;Un editor de (La)TeX com el TeXstudio no pot funcionar sense les ordres que proporciona una distribució de (La)TeX com les esmentades.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1676"/>
+        <source>Error: One command expansion invalid.</source>
+        <translation>S&apos;ha produït un error: una de les ampliacions d&apos;ordres no és vàlida.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1677"/>
+        <source>Parent Command</source>
+        <translation>Ordre del nivell superior</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1678"/>
+        <source>Primary Command</source>
+        <translation>Ordre principal</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="1851"/>
+        <source>Error: Command failed with error code %1</source>
+        <translation>Error: La comanda ha fatllat amb codi d&apos;error %1</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2227"/>
+        <source>Internal Pdf Viewer</source>
+        <translation>Visualitzador de PDF intern</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2547"/>
+        <source>You have used a dde:// command with two slashes, which is deprecated. Please change it to a triple slash command dde:/// by adding another slash.</source>
+        <translation>Heu emprat una ordre dde:// amb dues barres. Aquestes ordres es consideren desfasades. Afegiu-hi una tercera barra perquè tingui el format dde:///.</translation>
+    </message>
+</context>
+<context>
+    <name>CleanDialog</name>
+    <message>
+        <location filename="../src/cleandialog.cpp" line="57"/>
+        <source>Project (Master file folder and all subfolders)</source>
+        <translation>Projecte (carpeta amb el fitxer mestre i totes les subcarpetes)</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.cpp" line="63"/>
+        <source>Current File</source>
+        <translation>Fitxer actual</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.cpp" line="65"/>
+        <source>Current File Folder</source>
+        <translation>Carpeta del fitxer actual</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.cpp" line="73"/>
+        <source>Open Files</source>
+        <translation>Fitxers oberts</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.cpp" line="114"/>
+        <source>For your own safety clean will not delete the files with the following extensions:</source>
+        <translation>Per la vostra seguretat, l&apos;ordre Neteja no eliminarà els fitxers amb les extensions següents:</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.ui" line="14"/>
+        <source>Clean</source>
+        <translation>Neteja</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.ui" line="20"/>
+        <source>Scope</source>
+        <translation>Abast</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.ui" line="30"/>
+        <source>File Extensions</source>
+        <translation>Extensions de fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.ui" line="42"/>
+        <source>Restore default</source>
+        <translation>Restaura els valors predeterminats</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.ui" line="58"/>
+        <source>Delete the auxiliary files generated by LaTeX:</source>
+        <translation>Elimina els fitxers auxiliars generats pel LaTeX:</translation>
+    </message>
+    <message>
+        <location filename="../src/cleandialog.ui" line="88"/>
+        <source>Files to Delete</source>
+        <translation>Fitxers a eliminar</translation>
+    </message>
+</context>
+<context>
+    <name>CodeSnippet_PlaceHolder</name>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="160"/>
+        <location filename="../src/additionaltranslations.cpp" line="164"/>
+        <source>num</source>
+        <translation>númerador</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="161"/>
+        <location filename="../src/additionaltranslations.cpp" line="165"/>
+        <source>den</source>
+        <translation>denenominador</translation>
+    </message>
+</context>
+<context>
+    <name>ConfigDialog</name>
+    <message>
+        <location filename="../src/configdialog.ui" line="14"/>
+        <source>Configure TeXstudio</source>
+        <translation>Configura el TeXstudio</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="160"/>
+        <location filename="../src/configdialog.ui" line="2063"/>
+        <source>Appearance</source>
+        <translation>Aparença</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="176"/>
+        <location filename="../src/configdialog.ui" line="4983"/>
+        <source>Color Scheme:</source>
+        <translation>Combinació de colors:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="209"/>
+        <source>Style:</source>
+        <translation>Estil:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="232"/>
+        <location filename="../src/configdialog.ui" line="3892"/>
+        <source>Language:</source>
+        <translation>Llengua:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="245"/>
+        <source>Font:</source>
+        <translation>Lletra:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="253"/>
+        <source>Classic</source>
+        <translation>Clàssic</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="258"/>
+        <source>Modern</source>
+        <translation>Modern</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="263"/>
+        <source>Modern - dark</source>
+        <translation>Modern - fosc</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="277"/>
+        <location filename="../src/configdialog.ui" line="1802"/>
+        <location filename="../src/configdialog.ui" line="5011"/>
+        <source>Font Size:</source>
+        <translation>Mida de la lletra:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="289"/>
+        <source>Ignore Most System Colors</source>
+        <translation>Ignora la majoria de colors del sistema</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="299"/>
+        <source>Use System Theme Icons</source>
+        <translation>Usa les icones del sistema</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="324"/>
+        <source>Icon Theme:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="332"/>
+        <source>Colibre</source>
+        <translation>Colibre</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="337"/>
+        <source>Oxygen Modern</source>
+        <translation>Oxygen Modern</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="342"/>
+        <source>Oxygen Classic</source>
+        <translation>Oxygen Classic</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="353"/>
+        <source>Files</source>
+        <translation>Fitxers</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="368"/>
+        <source>Max. Recent Root Documents:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="375"/>
+        <source>Remember selected file filter in open/save dialog </source>
+        <translation>Recorda el filtre de fitxer seleccionat al quadre de diàleg d&apos;obrir i desar</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="404"/>
+        <source>Max. Recent Documents:</source>
+        <translation>Màx. documents recents:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="424"/>
+        <source>Use system file dialogs</source>
+        <translation>Usa els diàlegs del sistema</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="431"/>
+        <source>Always Show Structure of Root Document</source>
+        <translation>Mostrar sempre l&apos;estructura del directori arrel</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="441"/>
+        <source>MRU Document Chooser</source>
+        <translation>Selector de documents recents</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="454"/>
+        <source>Session</source>
+        <translation>Sessió</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="463"/>
+        <source>Restore Previous Session at Startup</source>
+        <translation>Restaura la sessió anterior a l&apos;inici</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="470"/>
+        <source>Store relative paths</source>
+        <translation>Emmagatzema camins relatius</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="483"/>
+        <source>Startup</source>
+        <translation>Inici</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="489"/>
+        <source>Check LaTeX Configuration</source>
+        <translation>Comprova la configuració del LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="499"/>
+        <source>Update</source>
+        <translation>Actualització</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="518"/>
+        <source>Stable Releases</source>
+        <translation>Versions estables</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="523"/>
+        <source>Release Candidates</source>
+        <translation>Versions candidates</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="528"/>
+        <source>Development Versions</source>
+        <translation>Versions de desenvolupament</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="549"/>
+        <source>Check Now</source>
+        <translation>Comprova-ho ara</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="576"/>
+        <source>Last Checked:</source>
+        <translation>Darrera comprovació:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="583"/>
+        <source> days</source>
+        <translation>dies</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="596"/>
+        <source>Automatically check every</source>
+        <translation>Comprova-ho automàticament cada</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="603"/>
+        <source>Update Level:</source>
+        <translation>Nivell d&apos;actualització:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="658"/>
+        <source>Commands (%: filename without extension - @: line number - ?: extended filename options)</source>
+        <translation>Ordres (%: nom del fitxer sense extensió - @: número de línia - ?: opcions ampliades del nom del fitxer)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="665"/>
+        <source>&lt;span style=&quot; font-weight:600; text-decoration: underline;&quot;&gt;Special chars&lt;/span&gt;</source>
+        <translation>&lt;span style=&quot; font-weight:600; text-decoration: underline;&quot;&gt;Caràcters especials&lt;/span&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="672"/>
+        <source>&lt;b&gt;%&lt;/b&gt;: filename without extension; &lt;b&gt;@&lt;/b&gt;: line number; &lt;b&gt;?[selector][pathname parts][terminating char]&lt;/b&gt;: formated filename</source>
+        <translation>&lt;b&gt;%&lt;/b&gt;: nom de fitxer sense extensió; &lt;b&gt;@&lt;/b&gt;: número de línia; &lt;b&gt;?[selector][parts del camís][caràcter terminal]&lt;/b&gt;: nom de fitxer formatat</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="682"/>
+        <source>&lt;i&gt;File selector (Optional. If present include the terminating colon):&lt;/i&gt; If no selector then select root file. &lt;b&gt;c:&lt;/b&gt; select current file, &lt;b&gt;p{ext}:&lt;/b&gt; Find a file with same basename as root file and extension &lt;b&gt;ext&lt;/b&gt;. Search is done in root file directory and additional PDF directories.&lt;br /&gt;&lt;i&gt;Pathname parts:&lt;/i&gt; a combination of &lt;b&gt;a&lt;/b&gt;: absolute path, &lt;b&gt;m&lt;/b&gt;: basefile name without extension,&lt;b&gt;e&lt;/b&gt;: extension, &lt;b&gt;r&lt;/b&gt;: path relative to root, &lt;b&gt;*&lt;/b&gt;: all files matching the following pattern&lt;br/&gt;&lt;i&gt;Terminating chars:&lt;/i&gt;&lt;b&gt;)&lt;/b&gt;: ends selector. The following chars end the selector and have additional meaning&lt;br/&gt;&lt;b&gt;&amp;quot;&lt;/b&gt;: enclose in double-quotes, &lt;b&gt;.&lt;/b&gt; (dot) add a point at the end, (space): add a space at the end&lt;br/&gt;&lt;i&gt;Examples:&lt;/i&gt;&lt;b&gt;?ame&amp;quot;&lt;/b&gt;: complete absolute filename enclosed in double-quotes, &lt;b&gt;?e)&lt;/b&gt; just the extension without leading dot (e.g. tex), &lt;br/&gt;&lt;b&gt;?m&amp;quot;&lt;/b&gt; double-quoted filename without extension (identical to &lt;b&gt;%&lt;/b&gt;), &lt;b&gt;?me&lt;/b&gt; filename with extension (e.g. example.tex), &lt;b&gt;?*.aux&lt;/b&gt;: all .aux files in the current directory</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="698"/>
+        <source>&lt;b&gt;%%&lt;/b&gt;, &lt;b&gt;@@&lt;/b&gt; and &lt;b&gt;?? &lt;/b&gt; become: %, @ or ?
+</source>
+        <translation>&lt;b&gt;%%&lt;/b&gt;, &lt;b&gt;@@&lt;/b&gt; i &lt;b&gt;?? &lt;/b&gt; esdevenen %, @ o ?
+</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="779"/>
+        <source>Meta Commands</source>
+        <translation>Metaordres</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="792"/>
+        <source>User Commands</source>
+        <translation>Ordres d&apos;usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="802"/>
+        <source>Build Options</source>
+        <translation>Opcions de construcció</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="814"/>
+        <source>Runs txs:///recompile-bibliography, if bib-files were changed.</source>
+        <translation>Executa txs:///recompile-bibliography si els fitxers .bib han canviat.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="817"/>
+        <source>Check and update bibliography before compiling</source>
+        <translation>Comprova i actualitza la bibliografia abans de compilar</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="824"/>
+        <source>Show messages when starting compiling</source>
+        <translation>Mostra els missatges en iniciar la compilació</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="849"/>
+        <source>Don&apos;t launch a new instance of the viewer if the dvi/ps/pdf file is already opened</source>
+        <translation>No obris una nova instància del visualitzador si el fitxer dvi/ps/pdf ja és obert</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="858"/>
+        <source>Show stdout:</source>
+        <translation>Mostra la sortida estàndard:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="866"/>
+        <location filename="../src/configdialog.ui" line="2381"/>
+        <location filename="../src/configdialog.ui" line="4224"/>
+        <source>Never</source>
+        <translation>Mai</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="871"/>
+        <source>Only For User Commands</source>
+        <translation>Només per a les ordres d&apos;usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="876"/>
+        <source>Always (If not redirected &gt; /dev/null)</source>
+        <translation>Sempre (si no s&apos;ha redirigit a &gt; /dev/null)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="884"/>
+        <source>Some LaTeX constructs (e.g. references) need multiple compilation cycles until they are displayed correctly.</source>
+        <translation>Algunes construccions en LaTeX (com ara les referències) necessiten múltiples cicles de compilació fins que es mostren correctament.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="887"/>
+        <source>Maximum Compile Repetitions:</source>
+        <translation>Nombre màxim de compilacions repetides:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="943"/>
+        <source>Commands ($PATH)</source>
+        <translation>Ordres ($PATH)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="950"/>
+        <source>PDF File</source>
+        <translation>Fitxer PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="994"/>
+        <source>Log File</source>
+        <translation>Fitxer de registre</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1003"/>
+        <source>Additional Search Paths:</source>
+        <translation>Camins de cerca addicionals:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1020"/>
+        <source>Replace Environment Variables</source>
+        <translation>Reemplaça les variables d&apos;entorn</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1027"/>
+        <source>Show log in case of compile error</source>
+        <translation>Mostra el registre en cas d&apos;error de compilació</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1037"/>
+        <source>Interpret command definition in magic comments</source>
+        <translation>Interpreta la definició de l&apos;ordre en comentaris màgics</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1067"/>
+        <location filename="../src/configdialog.cpp" line="546"/>
+        <source>Shortcuts</source>
+        <translation>Dreceres</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1074"/>
+        <source>For editing, double-click on the entries in 'Current Shortcut' or 'Additional Shortcut'.
+Then you can select a new shortcut by one of the following ways:
+(1) select from the dropdown list
+(2) hit the shortcut combination
+(3) type the string of the shortcut</source>
+        <translation>Per a editar, feu doble clic a les entrades de «Drecera actual» o «Drecera addicional».
+Llavors podreu seleccionar una drecera nova de qualsevol de les maneres següents:
+(1) seleccioneu-la de la llista desplegable
+(2) pitgeu la combinació que esdevindrà la drecera
+(3) escriviu la cadena de la drecera</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1091"/>
+        <location filename="../src/configdialog.ui" line="1338"/>
+        <source>1</source>
+        <translation>1</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1096"/>
+        <source>2</source>
+        <translation>2</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1101"/>
+        <source>3</source>
+        <translation>3</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1106"/>
+        <source>4</source>
+        <translation>4</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1114"/>
+        <source>Close Element applies to a fixed list of GUI elements (not all shown here). The first visible element will be closed. With this setting you can exclude some elements from being closed.</source>
+        <translation>L&apos;element Tancar s&apos;aplica a una llista fixa d&apos;elements GUI (no tots es mostren aquí). El primer element visible es tancarà. Amb aquesta configuració podeu excloure que alguns elements es tanquin.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1117"/>
+        <source>Close Element (Esc)</source>
+        <translation>Tanca l&apos;element (Esc)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1123"/>
+        <source>Close Log-View</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1130"/>
+        <source>Close Embedded Viewer</source>
+        <translation>Tancar el visor incrustat</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1137"/>
+        <source>Close Full Screen Mode</source>
+        <translation>Tancar el Mode de Pantalla Completa</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1147"/>
+        <source>Show Shortcuts in Tooltips</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1170"/>
+        <location filename="../src/configdialog.cpp" line="547"/>
+        <source>Menus</source>
+        <translation>Menús</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1177"/>
+        <source>Here the menu items are listed and can be hidden or edited.</source>
+        <translation>Aquí trobareu una llista dels elements dels menús, i podeu amagar-los o editar-los.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1190"/>
+        <source>Name</source>
+        <translation>Nom</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1195"/>
+        <location filename="../src/configdialog.cpp" line="535"/>
+        <source>Command</source>
+        <translation>Ordre</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1200"/>
+        <source>Slot</source>
+        <translation>Posició</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1208"/>
+        <source>This controls if the list above shows all menu items or only commonly changed ones.</source>
+        <translation>Aquesta opció controla si la llista anterior mostra tots els elements del menú o només els que es modifiquen més freqüentment.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1211"/>
+        <source>Show All</source>
+        <translation>Mostra-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1234"/>
+        <source>Toolbar Customization</source>
+        <translation>Personalització de la barra d&apos;eines</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1243"/>
+        <source>This shows all actions on the currently edited toolbar.</source>
+        <translation>Aquí es mostren totes les accions de la barra d&apos;eines que s&apos;està editant actualment.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1268"/>
+        <source>This adds an action to the toolbar.</source>
+        <translation>Afegeix una acció a la barra d&apos;eines.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1282"/>
+        <source>This removes an action from the toolbar.</source>
+        <translation>Elimina una acció de la barra d&apos;eines</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1311"/>
+        <source>Here you can choose a toolbar to modify.</source>
+        <translation>Aquí podeu seleccionar quina barra d&apos;eines voleu modificar.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1318"/>
+        <source>Here you can choose a list of commands that can be mapped to the toolbar.</source>
+        <translation>Aquí podeu seleccionar una llista d&apos;ordres que es poden mapar a la barra d&apos;eines.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1325"/>
+        <source>This shows available actions to map on a toolbar.</source>
+        <translation>Aquí es mostren les accions disponibles per a mapar-les a una barra d&apos;eines.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1373"/>
+        <source>Note: The change of symbols can be monitored live</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1380"/>
+        <source>This changes the scaling of the symbol grid (for high resolution displays).</source>
+        <translation>Canvia l&apos;escalat de la graella de símbols (per a pantalles d&apos;alta resolució).</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1411"/>
+        <source>Main Toolbar</source>
+        <translation>Barra d&apos;eines principal</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1418"/>
+        <location filename="../src/configdialog.ui" line="1425"/>
+        <location filename="../src/configdialog.ui" line="1482"/>
+        <location filename="../src/configdialog.ui" line="1535"/>
+        <source>Reset</source>
+        <translation>Restaura</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1432"/>
+        <source>This changes the scaling of the vertical toolbars (for high resolution displays).</source>
+        <translation>Canvia l&apos;escalat de les barres d&apos;eines verticals (per a pantalles d&apos;alta resolució).</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1454"/>
+        <source>This changes the scaling of the horizontal toolbars (for high resolution displays).</source>
+        <translation>Canvia l&apos;escalat de les barres d&apos;eines horitzontals (per a pantalles d&apos;alta resolució).</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1489"/>
+        <source>Symbol Grid</source>
+        <translation>Graella de símbols</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1496"/>
+        <source>Secondary Toolbars</source>
+        <translation>Barres d&apos;eines secundàries</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1528"/>
+        <source>Embedded PDF Toolbar</source>
+        <translation>Barra d&apos;eines de PDF incrustada</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1623"/>
+        <location filename="../src/configdialog.cpp" line="550"/>
+        <location filename="../src/configmanager.cpp" line="1559"/>
+        <source>Editor</source>
+        <translation>Editor</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1635"/>
+        <source>Inline Checking:</source>
+        <translation>Comprovació en línia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1645"/>
+        <source>Show Line Numbers:</source>
+        <translation>Mostra els números de línia:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1653"/>
+        <source>No Line Numbers</source>
+        <translation>Sense números de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1658"/>
+        <source>All Line Numbers</source>
+        <translation>Tots els números de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1663"/>
+        <source>Only Important Line Numbers</source>
+        <translation>Només els números de línia importants</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1671"/>
+        <source>Check non tex files</source>
+        <translation>Comprova els fitxers que no siguin tex</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1681"/>
+        <source>Scan LaTeX distribution for installed packages</source>
+        <translation>Cerca els paquets instal·lats de la distribució de LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1691"/>
+        <source>Folding</source>
+        <translation>Plegament</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1698"/>
+        <source>Replace Indentation Tab by Spaces</source>
+        <translation>Reemplaça els tabuladors de sagnat per espais</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1705"/>
+        <location filename="../src/configdialog.ui" line="4997"/>
+        <source>Font Family:</source>
+        <translation>Família tipogràfica:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1712"/>
+        <source>Replace Double Quotes:</source>
+        <translation>Reemplaça les cometes dobles:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1725"/>
+        <source>Default Font Encoding:</source>
+        <translation>Codificació predeterminada:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1732"/>
+        <source>Indentation Mode:</source>
+        <translation>Mode de sagnat:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1739"/>
+        <source>Automatic Encoding Detection:</source>
+        <translation>Detecció automàtica de la codificació:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1749"/>
+        <source>Analyze LaTeX (% !TeX encoding, inputenc, inputenx)</source>
+        <translation>Analitza el LaTeX (codificació % !TeX, inputenc, inputenx)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1756"/>
+        <source>can only decide between utf16/utf-8 and ISO 8859-1 !</source>
+        <translation>Només podeu triar entre UTF16/UTF-8 i ISO 8859-1.</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1759"/>
+        <source>Analyze Characters</source>
+        <translation>Analitza els caràcters</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1783"/>
+        <location filename="../src/configdialog.ui" line="4197"/>
+        <location filename="../src/configdialog.ui" line="4370"/>
+        <source>%</source>
+        <translation>%</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1809"/>
+        <source>Line Spacing:</source>
+        <translation>Interlineat:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1820"/>
+        <source>No Replacement</source>
+        <translation>Sense substitució</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1825"/>
+        <source>English Quotes:  `` &apos;&apos;</source>
+        <translation>Cometes angleses:  `` &apos;&apos;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1830"/>
+        <source>French Quotes:  &quot;&lt; &quot;&gt;</source>
+        <translation>Cometes franceses:  &quot;&lt; &quot;&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1835"/>
+        <source>German Quotes:  &quot;` &quot;&apos;</source>
+        <translation>Cometes alemanyes:  &quot;` &quot;&apos;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1840"/>
+        <source>French Quotes (babel): \og{} \fg{}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1845"/>
+        <source>Reverse French Quotes: &quot;&gt; &quot;&lt;</source>
+        <translation>Cometes franceses invertides: &quot;&gt; &quot;&lt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1850"/>
+        <source>Package csquotes: \enquote{  }</source>
+        <translation>Paquet csquotes: \enquote{ }</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1855"/>
+        <source>English Quotes (unicode): “ ”</source>
+        <translation>Cometes angleses (unicode): “ ”</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1860"/>
+        <source>Polish Quotes: ,, &apos;&apos;</source>
+        <translation>Cometes poloneses: ,, &apos;&apos;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1865"/>
+        <source>Polish Quotes (unicode): „ ”</source>
+        <translation>Cometes poloneses (Unicode): „ ”</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1873"/>
+        <source>Show Only Monospaced Fonts</source>
+        <translation>Mostra només tipus de lletra d&apos;amplada fixa</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1884"/>
+        <source>Ignore Indentation</source>
+        <translation>Ignora el sagnat</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1889"/>
+        <source>Keep Indentation</source>
+        <translation>Mantingues el sagnat</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1894"/>
+        <source>Indent and Unindent Automatically</source>
+        <translation>Aplica i treu el sagnat automàticament</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1914"/>
+        <source>Spelling</source>
+        <translation>Ortografia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1921"/>
+        <source>Grammar</source>
+        <translation>Gramàtica</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1928"/>
+        <source>Citations</source>
+        <translation>Cites</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1935"/>
+        <source>References</source>
+        <translation>Referències</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1942"/>
+        <source>Syntax</source>
+        <translation>Sintaxi</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1949"/>
+        <source>Package</source>
+        <translation>Paquet</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1959"/>
+        <source>Replace Tab in Text by Spaces</source>
+        <translation>Reemplaça els tabuladors en el text per espais</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1966"/>
+        <source>Hide grammar errors in non-text environments</source>
+        <translation>Amaga els errors gramaticals en entorns no textuals</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1976"/>
+        <source>Hide spelling errors in non-text environments</source>
+        <translation>Amaga els errors ortogràfics en entorns no textuals</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1986"/>
+        <source>Remove Trailing Whitespace on Save</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1993"/>
+        <source>Automatically load included files</source>
+        <translation>Carrega automàticament els fitxers inclosos</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2003"/>
+        <source>Cache documents for faster reopening</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2071"/>
+        <source>Show Indent Guides</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2093"/>
+        <source>Show State Panel</source>
+        <translation>Mostra el quadre d&apos;estat</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2105"/>
+        <source>Tab Width:</source>
+        <translation>Amplada del tabulador:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2140"/>
+        <source>Show Whitespace</source>
+        <translation>Mostra l&apos;espai en blanc</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2153"/>
+        <source>Show Line Change State</source>
+        <translation>Mostra l&apos;estat de canvi de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2163"/>
+        <source>Draw cursor as a thick line</source>
+        <translation>Dibuixa el cursor amb una línia gruixuda</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2166"/>
+        <source>Bold Cursor</source>
+        <translation>Cursor gruixut</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2182"/>
+        <source>Search Panel</source>
+        <translation>Quadre de cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2188"/>
+        <source>Close search and replace panel together</source>
+        <translation>Tanca els quadres de cerca i reemplaçament a la vegada</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2198"/>
+        <source>Use single line selection as Search Word</source>
+        <translation>Usa la selecció d&apos;una línia com a paraula de cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2208"/>
+        <source>Restrict search scope to an existing selection</source>
+        <translation>Restringeix l&apos;abast de la cerca a la selecció actual</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2218"/>
+        <source>Special options</source>
+        <translation>Opcions especials</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2439"/>
+        <source>Safe writing of files</source>
+        <translation>Emmagatzematge segur dels fitxers</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2540"/>
+        <source>Show preview as tooltip on formulas in editor</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3226"/>
+        <source>Make user constructs from symbols/math commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3662"/>
+        <source>&lt;disable AI&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3682"/>
+        <source>Anthropic (Claude)</source>
+        <translation>Anthropic (Claude)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3687"/>
+        <source>OpenRouter AI</source>
+        <translation>OpenRouter AI</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3741"/>
+        <source>The LLM receives a list of available functions from TeXstudio.
+It can ask the program to run those functions during an ai query to retrieve more information on the document.
+This may lead to unwanted data transfer to the AI provider.
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3747"/>
+        <source>AI may call program functions during query</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5104"/>
+        <source>teamtype</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2335"/>
+        <source>Show image tooltip on image files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2489"/>
+        <source>Smooth Scrolling</source>
+        <translation>Desplaçament suau</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2227"/>
+        <source>Show log markers when clicking log entry</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2248"/>
+        <source>Overwrite Opening Bracket Followed by a Placeholder</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2274"/>
+        <source>Silently reload saved files on external changes (discards undo/redo stack)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2234"/>
+        <source>Monitor open files for external changes</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2516"/>
+        <source>Latex Command for pushed citations:</source>
+        <translation>Ordre de Latex per a cites publicades:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2322"/>
+        <source>Add Entries Directly To Context  Menu</source>
+        <translation>Afegir entrades directament al menú contextual</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2327"/>
+        <source>Create Dedicated Submenu</source>
+        <translation>Crea un submenú dedicat</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2386"/>
+        <source>1 minute</source>
+        <translation>1 minut</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2391"/>
+        <source>2 minutes</source>
+        <translation>2 minuts</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2396"/>
+        <source>5 minutes</source>
+        <translation>5 minuts</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2401"/>
+        <source>10 minutes</source>
+        <translation>10 minuts</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2406"/>
+        <source>20 minutes</source>
+        <translation>20 minuts</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2411"/>
+        <source>60 minutes</source>
+        <translation>60 minuts</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2307"/>
+        <source>Insert Symbol as Unicode</source>
+        <translation>Insereix símbol com a Unicode</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2293"/>
+        <source>Line Wrapping:</source>
+        <translation>Ajustament de línia:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2523"/>
+        <source>Mouse Wheel Zoom</source>
+        <translation>Zoom amb la roda del ratolí</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2286"/>
+        <source>Center Document in Editor</source>
+        <translation>Centra el document a l&apos;editor</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2262"/>
+        <source>Triple-Click Selection:</source>
+        <translation>Selecció de clic triple</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2373"/>
+        <source>Show help on commands in internal pdf viewer (texdoc)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2475"/>
+        <source>Vertical Overscroll (Scroll below end of file)</source>
+        <translation>Desplaçament vertical (desplaçament per sota del final del fitxer)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2447"/>
+        <source>Select Word</source>
+        <translation>Seleccionar la paraula</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2452"/>
+        <source>Select Word or Command</source>
+        <translation>Seleccionar la paraula o l&apos;ordre</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2457"/>
+        <source>Select Parentheses Content</source>
+        <translation>Seleccionar el contingut entre parèntesis</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2462"/>
+        <source>Select Parentheses</source>
+        <translation>Seleccionar els parèntesis</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2467"/>
+        <source>Select Line</source>
+        <translation>Seleccionar la línia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2547"/>
+        <source>Maximal Characters:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2533"/>
+        <source>Overwrite Closing Bracket Following a Placeholder</source>
+        <translation>Escriu més enllà del parèntesi de tancament a continuació d&apos;un marcador</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2482"/>
+        <source>Default Log Encoding</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2503"/>
+        <source>Auto Save All Files:</source>
+        <translation>Desa automàticament tots els fitxers:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2343"/>
+        <source>No Line Wrap</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2348"/>
+        <source>Soft Line Wrap at Window Edge</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2353"/>
+        <source>Soft Line Wrap after max. Characters</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2358"/>
+        <source>Hard Line Wrap after max. Characters</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2496"/>
+        <source>Show help as tooltip on text in editor</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2429"/>
+        <source>Go to error when displaying log</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2255"/>
+        <source>Spellchecking via context menu:</source>
+        <translation>Revisió ortogràfica a través del menú contextual:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2241"/>
+        <source>Auto Complete Parentheses</source>
+        <translation>Completa automàticament els parèntesis</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2314"/>
+        <source>Allow Drag and Drop</source>
+        <translation>Permetre arrosegament</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2366"/>
+        <source>Double-Click Selection: Include Leading Backslash</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2567"/>
+        <source>Structure Panel</source>
+        <translation>Tauler d’estructures</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2573"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The global TOC uses different shades of background color to distinguish different files. The color scheme can be changed here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2577"/>
+        <source>No Color Background</source>
+        <translation>Sense color de fons</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2582"/>
+        <source>Green Background</source>
+        <translation>Fons verd</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2587"/>
+        <source>Blue Background</source>
+        <translation>Fons blau</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2595"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elements like &amp;quot;\section&amp;quot; are highlighted with a different background color to show that they will &lt;span style=&quot; font-weight:600;&quot;&gt;not&lt;/span&gt; appear in the document.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2598"/>
+        <source>Mark structure elements beyond \end{document}</source>
+        <translation>Marca els elements de l&apos;estructura més enllà de \end{document}</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2605"/>
+        <source>Reference commands in context menu:</source>
+        <translation>Ordres de referència al menú contextual:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2618"/>
+        <source>Regular expression for TODO comment: </source>
+        <translation>Expressió regular per a comentaris TODO:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2625"/>
+        <source>Keep indentation of includes in structure tree</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2632"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The current cursor position is highlighted in the structure view.&lt;/p&gt;&lt;p&gt;If this option is active, the entry is expanded and scrolled to be visible.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2635"/>
+        <source>Scroll to current cursor position</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2642"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elements like &amp;quot;\section&amp;quot; are highlighted with a different background color to show that they will appear as appendix.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2645"/>
+        <source>Mark structure elements in appendix</source>
+        <translation>Marca els elements de l’estructura a l’apèndix</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2652"/>
+        <source>Use color in global TOC:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2672"/>
+        <source>Bibliography</source>
+        <translation>Bibliografia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2678"/>
+        <source>bib File Encoding:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2685"/>
+        <source>Parse BibTeX</source>
+        <translation>Parsejar BibTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2698"/>
+        <source>Table Autoformating</source>
+        <translation>Formatar taules automàticament</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2704"/>
+        <source>One Line Per Cell</source>
+        <translation>Una línia per cel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2712"/>
+        <source>Behind Line Break</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2717"/>
+        <source>Separate Line (No Indent)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2722"/>
+        <source>Separate Line (Indented to First Column)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2730"/>
+        <source>Special Commands Position:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2740"/>
+        <source>Special Commands:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2750"/>
+        <source>Additional Search Paths</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2759"/>
+        <source>Bib Files:</source>
+        <translation>Fitxers bib:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2772"/>
+        <source>Image Files:</source>
+        <translation>Fitxers d&apos;imatge:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2810"/>
+        <source>Bi-Di</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2816"/>
+        <source>Automatically insert LRM characters</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2823"/>
+        <source>Visual column cursor mode (i.e. move cursor in direction of arrow keys in rtl-text)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2830"/>
+        <source>Automatically switch keyboard layout: </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2837"/>
+        <source>depending on character direction</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2844"/>
+        <source>depending on text/math mode</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2854"/>
+        <source>Hacks/Workarounds</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2860"/>
+        <source>Disable work-around on accent typing (Mac OS X only)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2867"/>
+        <source>Try to automatically choose best display options</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2904"/>
+        <source>Render Mode:</source>
+        <translation>Mode de render:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2880"/>
+        <source>QCE (recommended)</source>
+        <translation>QCE (recomanat)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2885"/>
+        <source>Qt</source>
+        <translation>Qt</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2890"/>
+        <source>Single Letter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2925"/>
+        <source>If the cache of rendered lines is enabled, rendered lines are stored in a cache, so they do not have to be rendered again. Leading to a speed improvement (especially on Mac), at the cost of a higher memory usage.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2928"/>
+        <source>Disable cache of rendered lines</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2911"/>
+        <source>Disable fixed pitch mode</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2918"/>
+        <source>Disable cache of character width</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2991"/>
+        <source>Formats</source>
+        <translation>Formats</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3020"/>
+        <location filename="../src/configdialog.cpp" line="553"/>
+        <source>Completion</source>
+        <translation>Compleció</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3026"/>
+        <source>Allows in-place substitution of commands. Example:&lt;br&gt;
+&lt;code&gt;\textbf{foo}&lt;/code&gt;
+&lt;ul&gt;
+&lt;li&gt;Put cursor behind &quot;text&quot;&lt;/li&gt;
+&lt;li&gt;Start completer by Ctrl+Space&lt;/li&gt;
+&lt;li&gt;Select &lt;code&gt;\textrm&lt;/code&gt;&lt;li&gt;
+&lt;li&gt;The result is &lt;code&gt;\textrm{foo}&lt;/code&gt;&lt;li&gt;
+&lt;/ul&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3036"/>
+        <source>Auto Replace Latex-Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3043"/>
+        <source>Insert Arguments</source>
+        <translation>Inserir arguments</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3053"/>
+        <source>Shows a tooltip with target text for labels/bibitem, previews colors or images</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3056"/>
+        <source>ToolTip-Preview</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3063"/>
+        <source>Arguments as Placeholders</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3073"/>
+        <source>Shows a tooltip with a description of the selected completer command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3076"/>
+        <source>ToolTip-Help</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3086"/>
+        <source>Starts the completer as soon as &apos;\&apos; is typed. Alternatively the completer can always be started manually by Ctrl+Space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3089"/>
+        <source>Automatically start completer when typing LaTeX-Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3098"/>
+        <source>Size of the tab bar at the bottom or top of the completer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3101"/>
+        <source>Tab Bar Size</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3111"/>
+        <source>Size of the command set tabs at the bottom or top of the completer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3145"/>
+        <source>Complete selected text when non-word character is pressed</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3155"/>
+        <source>If all completer suggestions have the next characters in common, you can use &lt;Tab&gt; to automatically insert them.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3158"/>
+        <source>Auto Complete Common Prefix</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3170"/>
+        <source>Preferred Commands Set:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3178"/>
+        <source>Typical</source>
+        <translation>Típic</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3183"/>
+        <source>Most Used</source>
+        <translation>Més emprats</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3188"/>
+        <source>Fuzzy</source>
+        <translation>Borrós</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3193"/>
+        <source>All</source>
+        <translation>Tot</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3216"/>
+        <source>If a math command is inserted via completion outside any math environment, $$ is inserted automatically.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3219"/>
+        <source>Auto Insert Math Delimiters where needed</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3246"/>
+        <source>Permanently active completion files:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3256"/>
+        <source>Filter list below</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3367"/>
+        <source>Spell Check</source>
+        <translation>Correcció ortogràfica</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3373"/>
+        <source>Default Language:</source>
+        <translation>Llengua predeterminada:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3400"/>
+        <source>Spelling Dictionary Directories:</source>
+        <translation>Directoris del diccionari ortogràfic:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3407"/>
+        <source>Folders with Hunspell dictionaries separated by semicolon. The special keywords [txs-settings-dir] and [txs-app-dir] will be resolved to the respective directories.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3417"/>
+        <source>*.dat</source>
+        <translation>*.dat</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3424"/>
+        <source>Thesaurus Database:</source>
+        <translation>Base de dades del tesaurus:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3454"/>
+        <source>TextLabel</source>
+        <translation>TextLabel</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3467"/>
+        <source>Import Dictionary...</source>
+        <translation>Importa un diccionari...</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3477"/>
+        <source>Internal Grammar Check</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3483"/>
+        <source>Words repeated within a paragraph will be highlighted.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3486"/>
+        <source>Check for Word Repetitions</source>
+        <translation>Revisar repetició de paraules</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3493"/>
+        <source>Words Between Repetitions:</source>
+        <translation>Paraules entre repeticions:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3503"/>
+        <source>Equal words are marked as repetition if there are no more than this number of words between them.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3513"/>
+        <source>Equal, longer words are marked as long range repetition if there are no more than this number of words between them.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3523"/>
+        <source>Only words with have this length are checked for long range repetitions.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3533"/>
+        <source>Long Range Repetitions:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3543"/>
+        <source>Min Length of Words with Long Repetition:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3553"/>
+        <source>Wordlist Directory:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3560"/>
+        <source>Certain informal or weak words will be highlighted.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3563"/>
+        <source>Check for Bad Words</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3570"/>
+        <source>Directory containing the lists which words are &quot;bad&quot; or may be repeated.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3695"/>
+        <source>Store the conversation with AI provider on disk to allow later retrieval</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3597"/>
+        <source>AI chat assistant</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3667"/>
+        <source>Mistral AI</source>
+        <translation>Mistral AI</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3672"/>
+        <source>OpenAI</source>
+        <translation>OpenAI</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3640"/>
+        <source>AI provider:</source>
+        <translation>Proveïdor d&apos;IA</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3705"/>
+        <source>Preferred model:</source>
+        <translation>Model preferit:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3654"/>
+        <source>API key:</source>
+        <translation>Clau de l&apos;API:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3698"/>
+        <source>Record Conversation</source>
+        <translation>Registrar conversació:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3647"/>
+        <source>Retrieve list of models</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3727"/>
+        <source>API URL:</source>
+        <translation>URL de l&apos;API:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3734"/>
+        <source>Default</source>
+        <translation>Per defecte</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3757"/>
+        <source>LanguageTool</source>
+        <translation>LanguageTool</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3763"/>
+        <source>Path containing the LanguageTool java archive.</source>
+        <translation>Camí que conté l&apos;arxiu java del LanguageTool</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3770"/>
+        <source>LT Path:</source>
+        <translation>Camí LT:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3777"/>
+        <source>Start LanguageTool if not running</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3784"/>
+        <source>Server URL: </source>
+        <translation>URL del servidor:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3791"/>
+        <source>Comma separated list of LanguageTool rules which will not be highlighted as errors.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3815"/>
+        <source>Ignored Rules:</source>
+        <translation>Regles ignorades:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3852"/>
+        <source>Special Rules 3:</source>
+        <translation>Regles especials 3:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3862"/>
+        <source>Special Rules 2:</source>
+        <translation>Regles especials 2:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3882"/>
+        <source>Special Rules 1:</source>
+        <translation>Regles especials 1:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3899"/>
+        <source>Special Rules 4:</source>
+        <translation>Regles especials 4:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3909"/>
+        <source>Will be inferred from the language of the spell checker used in the document.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3916"/>
+        <source>Java executable, used to start LanguageTool, if it is not running.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3923"/>
+        <source>Java:</source>
+        <translation>Java:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3933"/>
+        <source>LT Arguments:</source>
+        <translation>Arguments del LT:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3957"/>
+        <location filename="../src/configdialog.ui" line="3999"/>
+        <source>Restore Default</source>
+        <translation>Restaura els valors predeterminats</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3971"/>
+        <source>Url to connect to LanguageTool. </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4082"/>
+        <source>Command:</source>
+        <translation>Ordre:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4098"/>
+        <source>Preview with dvipng</source>
+        <translation>Previsualitzar amb dvipng</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4103"/>
+        <source>Preview with dvipng --follow (parallel)</source>
+        <translation>Previsualitzar amb dvipng --folow (parallel)</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4108"/>
+        <source>Preview with dvips/ghostscript</source>
+        <translation>Previsualitzar amb dvips/ghostscript</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4113"/>
+        <source>Preview with pdflatex</source>
+        <translation>Previsualitzar amb pdflatex</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4118"/>
+        <source>Preview with lualatex</source>
+        <translation>Previsualitzar amb lualatex</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4123"/>
+        <source>Preview with xelatex</source>
+        <translation>Previsualitzar amb xelatex</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4131"/>
+        <source>Display Mode:</source>
+        <translation>Mode de visualització:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4141"/>
+        <source>When the mode is changed, the preview on formulas is displayed accordingly (but for Inline it&apos;s still a tooltip).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4148"/>
+        <source>Show preview as tooltip if panel is hidden</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4153"/>
+        <source>Always show preview in preview panel</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4158"/>
+        <source>Always show preview as tool tip</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4163"/>
+        <source>Always show both</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4168"/>
+        <source>Inline</source>
+        <translation>En línia</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4173"/>
+        <source>Show in embedded viewer</source>
+        <extracomment>Only available if pdflatex is used for compilation</extracomment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4213"/>
+        <source>Update the preview on text change</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4216"/>
+        <source>Auto Update:</source>
+        <translation>Actualització automàtica:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4229"/>
+        <source>Previously previewed text</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4237"/>
+        <source>Auto Update Delay:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4247"/>
+        <source> ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4263"/>
+        <source>Replace beamer class by article</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4276"/>
+        <source>Precompile Preamble</source>
+        <translation>Precompilar preàmbul</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4184"/>
+        <location filename="../src/configdialog.ui" line="4383"/>
+        <source>Scaling:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="511"/>
+        <source>Defines the kinds of update notifications you will receive:
+- Stable Releases: Choose this if stability is most important to you.
+- Release Candidates: Are close to a future release in terms of features and stability. Choose this to get previews of future releases and help us by testing the version before it's been published as an official release. (Stable releases are notified as well)
+- Development Versions: Contain the latest features, but might be unstable. (Stable releases and release candidates are notified as well).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1010"/>
+        <source>Replaces environment variables in commands. The behavior is OS-specific.
+
+Windows:
+Variables are written as: %MYVAR%. They are case-insensitive.
+
+Linux, OS X:
+Variables are written as: $MYVAR. They are case-sensitive.
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1034"/>
+        <source>This allows redefining commands using comments of style &lt;code&gt;%&amp;nbsp;!TeX&amp;nbsp;program&lt;/code&gt;, &lt;code&gt;%&amp;nbsp;!TeX&amp;nbsp;TS-program&lt;/code&gt; and &lt;code&gt;%&amp;nbsp;!TeX&amp;nbsp;TXS-program&lt;/code&gt;. For details see the manual.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1503"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This changes the scaling of the toolbar of the embedded PDF viewer (for high resolution displays).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2283"/>
+        <source>This only has an effect if the width of the document is limited by soft or hard line wrapping.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2303"/>
+        <source>When using Unicode characters in the source code, LaTeX still has
+to render the characters. Since Unicode is not natively supported by LaTeX, you have to include appropriate packages for Unicode characters in your document.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2436"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This uses QSaveFile to prevent losing existing data if the writing operation fails. As a drawback, the current user becomes the owner of the file and extended file attributes are lost. Also, there appear to be problems with this method in Dropbox folders.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2513"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;External programs (such as Zotero) can push citations into TeXstudio by calling: &lt;span style=&quot; font-family:&apos;monospace&apos;;&quot;&gt;texstudio --insert-cite &amp;quot;citation&amp;quot;&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;If the cursor is not already within a citation command, the &amp;quot;command&amp;quot; given here is used as \cite-command.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="2557"/>
+        <source>Use Rainbow colored braces</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3238"/>
+        <location filename="../src/configdialog.ui" line="3276"/>
+        <source>TXS tries to automatically load completion files for packages if a
+\usepackage{} command is found. These automatically included files
+are not shown here. Checking additional packages here is usually not
+necessary. However, if automatic detection fails or you want to include
+specific user completion files, you can enforce their usage by activating
+them here.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3603"/>
+        <source>AI model to use for responses. You can type custom model names for any provider.
+Examples:
+• Perplexity: sonar, sonar-pro, sonar-deep-research  
+• Gemini: gemini-2.5-pro, gemini-2.5-flash
+• Claude: claude-opus-4-0, claude-sonnet-4-0	
+• Local: deepseek-r1, llama3.3</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3677"/>
+        <source>Custom Provider (Remote or Local)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3715"/>
+        <source>API endpoint URL for custom providers
+Examples:
+• Perplexity: https://api.perplexity.ai/chat/completions
+• Gemini: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+• Claude: https://api.anthropic.com/v1/chat/completions
+• Local: http://localhost:8080/v1/chat/completions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3822"/>
+        <location filename="../src/configdialog.ui" line="3832"/>
+        <location filename="../src/configdialog.ui" line="3842"/>
+        <location filename="../src/configdialog.ui" line="3872"/>
+        <source>Comma separated list of LanguageTool rules which will be highlighted in a special format.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3930"/>
+        <location filename="../src/configdialog.ui" line="3992"/>
+        <source>Arguments passed when starting LanguageTool. This option only has an effect if LanguageTool is started from TeXstudio (i.e. not for an already running server).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3978"/>
+        <source>URL Parameters: </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="3985"/>
+        <source>Additional URL parameters to send with LanguageTool requests. For example: level=picky&amp;enabledRules=CUSTOM_RULE</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4093"/>
+        <source>Preview with default compiler</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4355"/>
+        <location filename="../src/configdialog.cpp" line="556"/>
+        <source>Internal PDF Viewer</source>
+        <translation>Visor PDF intern</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4390"/>
+        <source>Load Strategy:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4400"/>
+        <source>Auto-recompile document on changes</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4407"/>
+        <source>Cache Size:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4417"/>
+        <location filename="../src/configdialog.ui" line="4782"/>
+        <source> px</source>
+        <translation>px</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4439"/>
+        <source>Infinite</source>
+        <translation>Infinit</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4458"/>
+        <source> dpi</source>
+        <translation>ppp</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4468"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Defines how a PDF is loaded:&lt;/p&gt;&lt;p&gt;&lt;b&gt;Buffered:&lt;/b&gt; Load the file into a buffer and check for completeness. Then pass the data on to poppler. This was primarily introduced as a speedup for old poppler versions (&amp;lt;0.24) which were not thread-safe. It has been reported that poppler may crash when loading large buffers. Therefore this option is deprecated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Direct:&lt;/b&gt; Use native poppler file loading. This is fastest, but does not allow checking for incomplete files.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Hybrid (recommended):&lt;/b&gt; First load file into buffer and check for completeness. Use that buffer for small documents (&amp;lt; 50MB). Large files are loaded using native poppler file loading. This combines file-checking while preventing problems with large PDF files.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4478"/>
+        <source>Buffered</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4483"/>
+        <source>Direct</source>
+        <translation>Directe</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4488"/>
+        <source>Hybrid</source>
+        <translation>Híbrid</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4496"/>
+        <source>Highlight Duration</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4506"/>
+        <source>Specify as hexadecimal RGBA value. Note: The transparency is required because the highlighting is drawn on top of the text due to technical limitations.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4509"/>
+        <source>\#HHHHHHHH;_</source>
+        <translation>\#HHHHHHHH;_</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4523"/>
+        <source>Rectangle</source>
+        <translation>Rectangle</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4528"/>
+        <source>Circle</source>
+        <translation>Cercle</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4549"/>
+        <source>Highlight Color</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4559"/>
+        <source>Default background color. Specify as hexadecimal RGB value. Note: This will only affect PDFs loaded after the change of the option. The paper color of already open PDFs is not modified.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4584"/>
+        <source>Border</source>
+        <translation>Vora</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4591"/>
+        <source>Shadow</source>
+        <translation>Ombra</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4614"/>
+        <source>Original Size</source>
+        <translation>Mida original</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4619"/>
+        <source>Fit to Window Width</source>
+        <translation>Adjustar a l&apos;amplada de la finestra</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4624"/>
+        <source>Fit to Window Size</source>
+        <translation>Adjustar a la mida de la finestra</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4629"/>
+        <source>Scaled Size</source>
+        <translation>Mida escalada</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4634"/>
+        <source>Fit to Text Width</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4642"/>
+        <source> MB</source>
+        <translation> MB</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4664"/>
+        <source>Synchronized Files Types:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4674"/>
+        <source>Paper Color</source>
+        <translation>Color del paper</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4684"/>
+        <location filename="../src/configdialog.ui" line="4738"/>
+        <source>The Render Backend used by the PDF library poppler.
+'Splash' is the default and suitable for most situations.
+If there are rendering issues, you may try the alternative 'Arthur' backend.
+Note: Changing this setting will only affect documents that are opened afterwards.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4690"/>
+        <source>Render Backend:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4700"/>
+        <source>Presentation Laser Pointer Size:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4707"/>
+        <source>Note: Windowed/embedded mode is configured at Build -&gt; PDF Viewer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4714"/>
+        <source>Disable horizontal scrolling for &quot;Fit to Text Width&quot;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4724"/>
+        <source>Scale Option:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4731"/>
+        <source>Magnifier Shape:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4761"/>
+        <source>Magnifier Size:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4768"/>
+        <source>Auto-hide Toolbars in Embedded Mode</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4775"/>
+        <source>Presentation Laser Pointer Color:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4865"/>
+        <source>Use SVN</source>
+        <translation>Usa SVN</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4870"/>
+        <source>Use GIT</source>
+        <translation>Usa GIT</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4878"/>
+        <source>Select how txs checks in saved files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4882"/>
+        <source>No automatic check-in after save</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4887"/>
+        <source>Check-in after File/Save only</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4892"/>
+        <source>Check-in after all save operations, i.e. also before compiles.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4900"/>
+        <source>Use SVN/GIT revisions to undo before last saved version</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4907"/>
+        <source>on svn add executes svn propset svn:keywords &quot;Date Author Revision HeadURL&quot;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4910"/>
+        <source>Substitute Keywords with Properties (on svn add)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4919"/>
+        <source>SVN Directory Search Depth: </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4977"/>
+        <location filename="../src/configdialog.cpp" line="559"/>
+        <source>Internal Terminal</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5028"/>
+        <source>Shell:</source>
+        <translation>Terminal:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5073"/>
+        <location filename="../src/configdialog.cpp" line="567"/>
+        <source>Collaborative Editing</source>
+        <translation>Edició col·laborativa</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5079"/>
+        <source>Tool:</source>
+        <translation>Eina:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5086"/>
+        <source>Path:</source>
+        <translation>Ruta:</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5093"/>
+        <source>Client folder:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5145"/>
+        <source>User name:</source>
+        <translation>Nom d&apos;usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5198"/>
+        <source>Show Advanced Options</source>
+        <translation>Mostra les opcions avançades</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5224"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="5234"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="209"/>
+        <source>The shortcut you entered is invalid.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="215"/>
+        <source>The shortcut you entered is a standard character key.
+You will not be able to type this character. Do you wish
+to set the key anyway?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="259"/>
+        <source>The shortcut &lt;%1&gt; is already assigned to the command:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="259"/>
+        <source>Do you wish to remove the old assignment and bind the shortcut to the new command?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="319"/>
+        <source>Do you really want to delete this row?</source>
+        <translation>Voleu suprimir aquesta fila?</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="413"/>
+        <source>Screen Resolution (System: %1 dpi):</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="492"/>
+        <source>Download additional dictionaries from %1 or %2</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="505"/>
+        <source>Here the syntax highlighting for various commands, environments and selections can be changed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="506"/>
+        <source>Basic highlighting</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="507"/>
+        <source>LaTeX checking</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="508"/>
+        <source>Language checking</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="509"/>
+        <source>Line highlighting</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="510"/>
+        <source>Delimiter highlighting</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="511"/>
+        <source>Search</source>
+        <translation>Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="512"/>
+        <source>Diff</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4076"/>
+        <location filename="../src/configdialog.cpp" line="513"/>
+        <location filename="../src/configdialog.cpp" line="555"/>
+        <source>Preview</source>
+        <translation>Previsualització</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="514"/>
+        <source>DTX files</source>
+        <translation>Fitxers DTX</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="515"/>
+        <source>Sweave / Pweave</source>
+        <translation>Sweave / Pweave</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="516"/>
+        <source>Asymptote</source>
+        <translation>Asymptote</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="517"/>
+        <source>Lua</source>
+        <translation>Lua</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="518"/>
+        <source>QtScript</source>
+        <translation>QtScript</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="535"/>
+        <source>Default Shortcut</source>
+        <translation>Drecera predeterminada</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="535"/>
+        <source>Current Shortcut</source>
+        <translation>Drecera actual</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="535"/>
+        <source>Additional Shortcut</source>
+        <translation>Drecera addicional</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="543"/>
+        <source>General</source>
+        <translation>General</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="544"/>
+        <source>Commands</source>
+        <translation>Ordres</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="545"/>
+        <source>Build</source>
+        <translation>Muntatge</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="548"/>
+        <source>Toolbars</source>
+        <translation>Barres d&apos;eines</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="1364"/>
+        <location filename="../src/configdialog.cpp" line="549"/>
+        <source>GUI Scaling</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="551"/>
+        <source>Adv. Editor</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="552"/>
+        <source>Syntax Highlighting</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="554"/>
+        <source>Language Checking</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.ui" line="4858"/>
+        <location filename="../src/configdialog.cpp" line="557"/>
+        <source>SVN/GIT</source>
+        <translation>SVN/GIT</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="598"/>
+        <source>(option filter)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="897"/>
+        <source>Select thesaurus database</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="902"/>
+        <source>Select the grammar word lists dir</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="907"/>
+        <source>Select the LanguageTool jar</source>
+        <translation>Seleccioneu el jar del LanguageTool</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="912"/>
+        <source>Select java</source>
+        <translation>Seleccioneu el java</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="925"/>
+        <source>Select dictionary directory</source>
+        <translation>Seleccioneu el directori de diccionaris</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="930"/>
+        <source>Search Path for Logs</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="935"/>
+        <source>Search Path .bib Files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="940"/>
+        <source>Search Path for Images</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="945"/>
+        <source>Search Path for PDFs</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="950"/>
+        <source>Search Path for Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="955"/>
+        <source>Search Path for Command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="962"/>
+        <source>Search Folder for Collaborative Client</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1014"/>
+        <source>&lt;unknown&gt;</source>
+        <translation>&lt;unknown&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1294"/>
+        <source>Load Other Icon</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1295"/>
+        <source>Insert Separator</source>
+        <translation>Inserir separador</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1303"/>
+        <source>You need to add an action to the toolbar (from the list of actions on the right side), before you can load an icon for that item.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1306"/>
+        <source>Select a File</source>
+        <translation>Trieu un fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1306"/>
+        <source>Images</source>
+        <translation>Imatges</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1364"/>
+        <source>Import Dictionary</source>
+        <translation>Importa un diccionari</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1364"/>
+        <source>OpenOffice Dictionary</source>
+        <translation>Diccionari de l&apos;OpenOffice</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1375"/>
+        <source>The dictionary files have been imported to
+%1.
+However this path is not contained in the dictionary path list. Do you want to add it?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="1473"/>
+        <source>You have enabled the advanced options. This allows one to
+configure TXS in great detail. Disable the advanced
+options again to only view the most common settings.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1560"/>
+        <source>Basic Key Mapping</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>ConfigManager</name>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="10"/>
+        <source>&amp;LaTeX</source>
+        <translation>&amp;LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="11"/>
+        <source>&amp;Sectioning</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="12"/>
+        <source>&amp;Environments</source>
+        <translation>&amp;Entorns</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="13"/>
+        <source>&amp;List Environments</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="14"/>
+        <source>Boxes</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="15"/>
+        <source>Font St&amp;yles</source>
+        <translation>E&amp;stils de lletra</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="16"/>
+        <source>Font Sizes</source>
+        <translation>Mida de la lletra</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="17"/>
+        <source>&amp;Tabular Environment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="19"/>
+        <source>&amp;Vertical Spacing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="20"/>
+        <source>International &amp;Accents</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="22"/>
+        <source>Review remarks (changes)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="23"/>
+        <source>Cross References</source>
+        <translation>Referències creuades</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="24"/>
+        <source>Bibliography</source>
+        <translation>&amp;Bibliografia</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="25"/>
+        <source>&amp;Math</source>
+        <translation>&amp;Matemàtiques</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="27"/>
+        <source>Math &amp;Functions</source>
+        <translation>&amp;Funcions matemàtiques</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="29"/>
+        <source>Math Font St&amp;yles</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="31"/>
+        <source>Math &amp;Accents</source>
+        <translation>&amp;Accents matemàtics</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="32"/>
+        <source>Math S&amp;paces</source>
+        <translation>Es&amp;pais matemàtics</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="33"/>
+        <source>AMS packages</source>
+        <translation>&amp;Paquets AMS</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="21"/>
+        <source>Input/Include &amp;Files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="18"/>
+        <source>&amp;Horizontal Spacing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="26"/>
+        <source>Math &amp;Equations</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="28"/>
+        <source>Math &amp;Definitions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="30"/>
+        <source>Math &amp;Stacking Symbols</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="34"/>
+        <source>The main American Mathematical Society packages</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="35"/>
+        <source>\begin{document}</source>
+        <translation>\begin{document}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="36"/>
+        <source>Text is allowed only between \begin{document} and \end{document}.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="37"/>
+        <source>The \title command declares text to be the title.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="38"/>
+        <source>The \author command declares the author(s), where names is a list of authors separated by \and commands.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="39"/>
+        <source>If used, the \date command declares the date, either with explicit arg for explicit date or with empty arg for no date. If not used, the current date will automatically be inserted by \maketitle.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="40"/>
+        <source>This command generates a title on a separate title page%n- except in the article class, where the title normally goes at the top of the first page.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="41"/>
+        <source>Put this command where you want the table of contents to go</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="42"/>
+        <source>part</source>
+        <translation>\part</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="43"/>
+        <source>chapter</source>
+        <translation>\chapter</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="44"/>
+        <source>section</source>
+        <translation>section</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="45"/>
+        <source>subsection</source>
+        <translation>subsection</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="46"/>
+        <source>subsubsection</source>
+        <translation>subsubsection</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="47"/>
+        <source>paragraph</source>
+        <translation>paragraph</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="48"/>
+        <source>subparagraph</source>
+        <translation>subparagraph</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="49"/>
+        <source>part*</source>
+        <translation>part*</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="50"/>
+        <source>chapter*</source>
+        <translation>chapter*</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="51"/>
+        <source>section*</source>
+        <translation>section*</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="52"/>
+        <source>subsection*</source>
+        <translation>subsection*</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="53"/>
+        <source>subsubsection*</source>
+        <translation>subsubsection*</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="54"/>
+        <source>paragraph*</source>
+        <translation>paragraph*</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="55"/>
+        <source>subparagraph*</source>
+        <translation>subparagraph*</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="56"/>
+        <source>\begin{&lt;environment&gt;}</source>
+        <translation>\begin{&lt;environment&gt;}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="57"/>
+        <source>\begin{center}</source>
+        <translation>\begin{center}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="58"/>
+        <source>\begin{flushleft}</source>
+        <translation>\begin{flushleft}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="59"/>
+        <source>\begin{flushright}</source>
+        <translation>\begin{flushright}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="60"/>
+        <source>\begin{quote}</source>
+        <translation>\begin{quote}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="61"/>
+        <source>\begin{quotation}</source>
+        <translation>\begin{quotation}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="62"/>
+        <source>\begin{verse}</source>
+        <translation>\begin{verse}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="63"/>
+        <source>\begin{verbatim}</source>
+        <translation>\begin{verbatim}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="64"/>
+        <source>\begin{table}</source>
+        <translation>\begin{table}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="65"/>
+        <source>\begin{figure}</source>
+        <translation>\begin{figure}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="66"/>
+        <source>\begin{titlepage}</source>
+        <translation>\begin{titlepage}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="67"/>
+        <source>\begin{itemize}</source>
+        <translation>\begin{itemize}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="68"/>
+        <source>The itemize environment produces a &apos;bulleted&apos; list.%nEach item of an itemized list begins with an \item command.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="69"/>
+        <source>\begin{enumerate}</source>
+        <translation>\begin{enumerate}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="70"/>
+        <source>The enumerate environment produces a numbered list.%nEach item of an enumerated list begins with an \item command.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="71"/>
+        <source>\begin{description}</source>
+        <translation>\begin{description}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="73"/>
+        <source>\begin{list}</source>
+        <translation>\begin{list}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="74"/>
+        <source>The {label} argument is a piece of text that is inserted in a box to form the label.%nThe {spacing} argument contains commands to change the spacing parameters for the list.%nEach item of the list begins with an \item command.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="75"/>
+        <source>\item[label] Hello</source>
+        <translation>\item[label] Hola</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="76"/>
+        <source>mbox</source>
+        <translation>mbox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="77"/>
+        <source>makebox</source>
+        <translation>makebox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="78"/>
+        <source>fbox</source>
+        <translation>fbox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="79"/>
+        <source>framebox</source>
+        <translation>framebox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="80"/>
+        <source>newsavebox</source>
+        <translation>newsavebox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="81"/>
+        <source>sbox</source>
+        <translation>sbox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="82"/>
+        <source>savebox</source>
+        <translation>savebox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="83"/>
+        <source>usebox</source>
+        <translation>usebox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="84"/>
+        <source>raisebox</source>
+        <translation>raisebox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="85"/>
+        <source>parbox</source>
+        <translation>parbox</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="86"/>
+        <source>\begin{minipage}</source>
+        <translation>\begin{minipage}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="87"/>
+        <source>rule</source>
+        <translation>rule</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="88"/>
+        <source>Emphasis - \emph</source>
+        <translation>Èmfasi - \emph</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="89"/>
+        <source>Italics - \textit</source>
+        <translation>Cursiva - \textit</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="90"/>
+        <source>Slanted - \textsl</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="91"/>
+        <source>Boldface - \textbf</source>
+        <translation>Negreta - \textbf</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="92"/>
+        <source>Typewriter - \texttt</source>
+        <translation>Mecanogràfica - \texttt</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="93"/>
+        <source>Small Caps - \textsc</source>
+        <translation>Versaletes - \textsc</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="94"/>
+        <source>Sans Serif - \textsf</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="95"/>
+        <source>Underline - \underline</source>
+        <translation>Subratllar - \underline</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="96"/>
+        <source>tiny</source>
+        <translation>minúscul</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="97"/>
+        <source>scriptsize</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="98"/>
+        <source>footnotesize</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="99"/>
+        <source>small</source>
+        <translation>petit</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="100"/>
+        <source>normalsize</source>
+        <translation>mida normal</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="101"/>
+        <source>large</source>
+        <translation>gran</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="102"/>
+        <source>Large</source>
+        <translation>Gran</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="103"/>
+        <source>LARGE</source>
+        <translation>GRAN</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="104"/>
+        <source>huge</source>
+        <translation>gegant</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="105"/>
+        <source>Huge</source>
+        <translation>Gegant</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="106"/>
+        <source>\begin{tabbing}</source>
+        <translation>\begin{tabbing}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="107"/>
+        <source>\begin{tabbing}%ntext \= more text \= still more text \= last text \\%nsecond row \&gt;  \&gt; more \\%n\end{tabbing}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="108"/>
+        <source>\begin{tabular}</source>
+        <translation>\begin{tabular}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="109"/>
+        <source>\begin{tabular}[pos]{cols}%ncolumn 1 entry &amp; column 2 entry ... &amp; column n entry \\%n...%n\end{tabular}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="110"/>
+        <source>\multicolumn{cols}{pos}{text}%ncol, specifies the number of columns to span.%npos specifies the formatting of the entry: c for centred, l for flushleft, r for flushright.%ntext specifies what text is to make up the entry.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="111"/>
+        <source>The \hline command draws a horizontal line the width of the table.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="112"/>
+        <source>The \vline command draws a vertical line extending the full height and depth of its row.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="113"/>
+        <source>The command \space gives you a space where you can&apos;t enter a space character.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="114"/>
+        <source>The \enspace command inserts a horizontal space of 1/2em.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="115"/>
+        <location filename="../src/additionaltranslations.cpp" line="238"/>
+        <source>The \quad command inserts a horizontal space of 1em (1em being the width of M).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="116"/>
+        <source>The \qquad command inserts a horizontal space of 2em.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="117"/>
+        <source>The command \thinspace produces unbreakable and unstretchable space of 1/6em (same as \, in math mode).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="118"/>
+        <source>The command \negthinspace produces unbreakable and unstretchable space of -1/6em (same as \, in math mode).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="119"/>
+        <source>The \hspace command inserts an amount of skip of horizontal space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="120"/>
+        <source>The \hfill command inserts a rubber length which has no natural space but that can stretch horizontally as far as needed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="121"/>
+        <source>The \hrulefill command produces an infinite horizontal rubber length that LaTeX fills with a rule (that is, a line), instead of white space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="122"/>
+        <source>The \dotfill command produces an infinite horizontal rubber length that LaTeX fills with dots, instead of white space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="123"/>
+        <source>The \newpage command ends the current page</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="124"/>
+        <source>The \linebreak command tells LaTeX to break the current line at the point of the command.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="125"/>
+        <source>The \pagebreak command tells LaTeX to break the current page at the point of the command.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="126"/>
+        <source>The \bigskip command adds a &apos;big&apos; vertical space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="127"/>
+        <source>The \medskip command adds a &apos;medium&apos; vertical space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="128"/>
+        <source>The \smallskip command adds a &apos;small&apos; vertical space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="129"/>
+        <source>The \vspace command inserts an amount of skip (positive, zero or negative) of vertical space.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="130"/>
+        <source>The \vfill command inserts a rubber length which has no natural space but that can stretch vertically as far as needed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="131"/>
+        <source>New line - \\</source>
+        <translation>Salt línia - \\</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="132"/>
+        <source>The \newline command breaks the line right where it is.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="135"/>
+        <source>\includeonly{filelist}</source>
+        <translation>\includeonly{filelist}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="136"/>
+        <source>\includegraphics{file}</source>
+        <translation>\includegraphics{file}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="137"/>
+        <source>\highlight{text} (changes)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="138"/>
+        <source>\comment{comment} (changes)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="139"/>
+        <source>\added{text} (changes)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="140"/>
+        <source>\deleted{text} (changes)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="141"/>
+        <source>\replaced{text}{replacement} (changes)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="151"/>
+        <source>Inline math - $...$</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="152"/>
+        <source>Math (in text style) within a paragraph of text</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="153"/>
+        <source>Inline math - \(...\)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="154"/>
+        <source>Same as $...$ and the math environment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="155"/>
+        <source>Display math - \[...\]</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="156"/>
+        <source>Math (in display style) apart from paragraph of text</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="163"/>
+        <source>\dfrac (amsmath) always uses display style for the fraction</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="167"/>
+        <source>Autosize opening delimiter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="168"/>
+        <source>Autosize closing delimiter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="169"/>
+        <source>\begin{array}...\end{array}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="170"/>
+        <source>Tabular for math (used inside one of the other math environments)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="172"/>
+        <source>Single equation centered in a row</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="174"/>
+        <source>Multiple equations aligned within columns</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="176"/>
+        <source>Multiple equations aligned within columns with customizable column spacing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="178"/>
+        <source>Multiple equations aligned within columns having column spacing to fill full line</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="180"/>
+        <source>Multiple equations centered in rows</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="182"/>
+        <source>Single equation split into multiple lines</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="192"/>
+        <source>The gather* environment is an unnumbered gather environment.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="196"/>
+        <source>Distinction of cases (within other math env)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="198"/>
+        <source>Single equation split into multiple aligned lines (within other math env)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="134"/>
+        <source>\include{file}</source>
+        <translation>\include{file}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="133"/>
+        <source>\input{file}</source>
+        <translation>\input{file}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="142"/>
+        <source>label</source>
+        <translation>label</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="144"/>
+        <source>index</source>
+        <translation>index</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="145"/>
+        <source>cite</source>
+        <translation>cite</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="147"/>
+        <source>footnote</source>
+        <translation>footnote</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="157"/>
+        <source>Subscript - _{}</source>
+        <translation>Subíndex - _{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="158"/>
+        <source>Superscript - ^{}</source>
+        <translation>Superíndex - ^{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="171"/>
+        <source>env equation</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="183"/>
+        <source>env equation* (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="173"/>
+        <source>env align (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="184"/>
+        <source>The equation* environment is an unnumbered equation environment.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="185"/>
+        <source>env align* (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="175"/>
+        <source>env alignat (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="186"/>
+        <source>The align* environment is an unnumbered align environment.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="187"/>
+        <source>env alignat* (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="177"/>
+        <source>env flalign (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="188"/>
+        <source>The alignat* environment is an unnumbered alignat environment.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="189"/>
+        <source>env flalign* (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="179"/>
+        <source>env gather (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="190"/>
+        <source>The flalign* environment is an unnumbered flalign environment.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="191"/>
+        <source>env gather* (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="181"/>
+        <source>env multline (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="72"/>
+        <source>The description environment produces a labelled list.%nEach item of the list begins with an \item[label] command.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="143"/>
+        <source>\label{key}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="146"/>
+        <source>This command generates an in-text citation to the reference associated with the ref entry in the bib file</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="148"/>
+        <source>\footnote[number]{text}%nThe \footnote command places the numbered footnote text at the bottom of the current page.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="149"/>
+        <source>The argument to \bibliographystyle refers to a file style.bst, which defines how your citations will look</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="150"/>
+        <source>\addbibresource{bibfile} specifies the location of a resource file for biblatex such as a .bib file. The filename should contain the extension (e.g. &apos;\addbibresource{mybibliography.bib}&apos;). You can only add one file per \addbibresource{} command (no comma-separated lists allowed). But you can use multiple commands.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="159"/>
+        <source>Fraction - \frac{}{}</source>
+        <translation>Fracció - \frac{}{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="162"/>
+        <source>Fraction - \dfrac{}{}</source>
+        <translation>Fracció - \drac{}{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="166"/>
+        <source>Square Root - \sqrt{}</source>
+        <translation>Arrel quadrada - \sqrt{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="193"/>
+        <source>env multline* (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="194"/>
+        <source>The multline* environment is an unnumbered multline environment.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="195"/>
+        <source>env cases (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="197"/>
+        <source>env split (amsmath)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="199"/>
+        <source>env Corollary (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="200"/>
+        <location filename="../src/additionaltranslations.cpp" line="202"/>
+        <location filename="../src/additionaltranslations.cpp" line="204"/>
+        <location filename="../src/additionaltranslations.cpp" line="206"/>
+        <location filename="../src/additionaltranslations.cpp" line="208"/>
+        <location filename="../src/additionaltranslations.cpp" line="210"/>
+        <location filename="../src/additionaltranslations.cpp" line="212"/>
+        <location filename="../src/additionaltranslations.cpp" line="214"/>
+        <source>Needs \usepackage[standard]{ntheorem}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="201"/>
+        <source>env Definition (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="203"/>
+        <source>env Example (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="205"/>
+        <source>env Lemma (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="207"/>
+        <source>env Proof (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="209"/>
+        <source>env Proposition (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="211"/>
+        <source>env Remark (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="213"/>
+        <source>env Theorem (ntheorem)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="215"/>
+        <source>Roman - \mathrm{}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="216"/>
+        <source>Italic - \mathit{}</source>
+        <translation>Cursiva - \mathit{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="217"/>
+        <source>Bold - \mathbf{}</source>
+        <translation>Negreta - \mathbf{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="218"/>
+        <source>Sans Serif - \mathsf{}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="219"/>
+        <source>Typewriter - \mathtt{}</source>
+        <translation>Imprempta - \mathtt{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="220"/>
+        <source>Calligraphic - \mathcal{}</source>
+        <translation>Cal·ligràfica - \mathcal{}</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="221"/>
+        <source>Blackboard Bold - \mathbb{} (amssymb)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="222"/>
+        <source>Fraktur - \mathfrak{} (amssymb)</source>
+        <translation>Gòtica - \mathfrak{} (amssymb)</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="223"/>
+        <source>\overset (amsmath)</source>
+        <translation>\overset (amsmath)</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="224"/>
+        <source>\underset (amsmath)</source>
+        <translation>\underset (amsmath)</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="225"/>
+        <source>\sideset (amsmath)</source>
+        <translation>\sideset (amsmath)</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="226"/>
+        <source>\prescript (mathtools)</source>
+        <translation>\prescript (mathtools)</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="227"/>
+        <source>Negative - \!</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="228"/>
+        <source>Negative thin space</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="229"/>
+        <source>Thin - \,</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="230"/>
+        <source>3/18 of a \quad</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="231"/>
+        <source>Medium - \:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="232"/>
+        <source>4/18 of a \quad</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="233"/>
+        <source>Thick - \;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="234"/>
+        <source>5/18 of a \quad</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="235"/>
+        <source>Interword - \ </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="236"/>
+        <source>regular whitespace</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="237"/>
+        <source>One quad - \quad</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="239"/>
+        <source>Two quads - \qquad</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="240"/>
+        <source>Twice the size of a \quad</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="241"/>
+        <source>ref</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="242"/>
+        <source>eqref</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="243"/>
+        <source>pageref</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="722"/>
+        <source>txsCollaborationFolder</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1120"/>
+        <location filename="../src/configmanager.cpp" line="1126"/>
+        <location filename="../src/configmanager.cpp" line="1142"/>
+        <location filename="../src/configmanager.cpp" line="1147"/>
+        <source>Key replacement: %1 %2</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1120"/>
+        <location filename="../src/configmanager.cpp" line="1142"/>
+        <source>before word</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1126"/>
+        <location filename="../src/configmanager.cpp" line="1147"/>
+        <source>after word</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1468"/>
+        <location filename="../src/configmanager.cpp" line="1469"/>
+        <location filename="../src/configmanager.cpp" line="1664"/>
+        <location filename="../src/configmanager.cpp" line="1954"/>
+        <location filename="../src/configmanager.cpp" line="1964"/>
+        <source>default</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1537"/>
+        <source>Menus</source>
+        <translation>Menús</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1545"/>
+        <source>Menus PDF-Viewer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1581"/>
+        <location filename="../src/configmanager.cpp" line="2843"/>
+        <source>&lt;none&gt;</source>
+        <translation>&lt;none&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1627"/>
+        <source>Insert New Menu Item (before)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1630"/>
+        <source>Insert New Sub Menu (before)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1633"/>
+        <source>Revert/Remove User Menu Item</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1651"/>
+        <source>Latex/Math menus</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1652"/>
+        <source>All menus</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1653"/>
+        <source>Special Tags</source>
+        <translation>Etiquetes especials</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="1749"/>
+        <source>You have enabled auto quote replacement. However, there are macros with trigger string (?language:latex)(?&lt;=\s|^) or (?language:latex)(?&lt;=\S) which will override the new quote replacement.
+Do you want to remove them?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2039"/>
+        <source>To fully utilize the internal pdf-viewer, synctex has to be activated. Shall TeXstudio do it now?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2054"/>
+        <source>Recent &apos;Master Document&apos; %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2057"/>
+        <source>Recent File %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2058"/>
+        <source>Clear file list</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2059"/>
+        <source>File list</source>
+        <translation>Llistat de fitxers</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2060"/>
+        <source>Open first non-open file</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2061"/>
+        <source>&amp;* Open all files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2071"/>
+        <source>Root Document: </source>
+        <translation>Document arrel:</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2844"/>
+        <source>&lt;default&gt;</source>
+        <translation>&lt;default&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="3118"/>
+        <source>Configure</source>
+        <translation>Configura</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="3125"/>
+        <source>Select Program</source>
+        <translation>Trieu un programa</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="3132"/>
+        <source>Restore Default</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="3179"/>
+        <source>Repeat contained compilation commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="3227"/>
+        <source>Add</source>
+        <translation>Afegeix</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="3310"/>
+        <source>Browse program</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="3649"/>
+        <source>text is restored after restart</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>EditorConfig</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="23"/>
+        <source>Font</source>
+        <translation>Lletra</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="79"/>
+        <source>text which &lt;i&gt;should&lt;/i&gt; be a &lt;b&gt;fair&lt;/b&gt; test of the font</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="114"/>
+        <source>Tabulators &amp;&amp; Whitespaces</source>
+        <translation>Tabulacions i espais en blanc</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="131"/>
+        <source>Tab width</source>
+        <translation>Amplada de tabulació</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="163"/>
+        <source>Show leading whitespaces</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="173"/>
+        <source>Show tabs which are neither leading nor trailing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="183"/>
+        <source>Show trailing whitespaces</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="193"/>
+        <source>Replace tabs by blanks</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="203"/>
+        <source>Load &amp;&amp; Save</source>
+        <translation>Carrega i desa</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="209"/>
+        <source>Default encoding</source>
+        <translation>Codificació predeterminada</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="219"/>
+        <source>Preserve line endings</source>
+        <translation>Conserva els finals de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="233"/>
+        <source>Local</source>
+        <translation>Local</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="238"/>
+        <source>Unix/Linux</source>
+        <translation>Unix/Linux</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="243"/>
+        <source>DOS/Windows</source>
+        <translation>DOS/Windows</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="248"/>
+        <source>Old Mac</source>
+        <translation>Mac antic</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="256"/>
+        <source>Remove trailing spaces</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/editconfig.ui" line="266"/>
+        <source>Preserve trailing indent</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>Editors</name>
+    <message>
+        <location filename="../src/editors.cpp" line="404"/>
+        <source>Move to other view</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="409"/>
+        <source>Move all others to other view</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="414"/>
+        <source>Move all to other view</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="420"/>
+        <source>Split Vertically</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="420"/>
+        <source>Split Horizontally</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="425"/>
+        <source>Copy file path</source>
+        <translation>Copia el camí del fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="433"/>
+        <source>Set Read-Only</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="435"/>
+        <source>Unset Read-Only</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="440"/>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/editors.cpp" line="443"/>
+        <source>Close All Other Documents</source>
+        <translation>Tanca tots els altres documents</translation>
+    </message>
+</context>
+<context>
+    <name>EncodingDialog</name>
+    <message>
+        <location filename="../src/encodingdialog.cpp" line="35"/>
+        <source>Select Encoding for</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.cpp" line="52"/>
+        <source>If the new and old encodings are incompatible, some characters may be destroyed.
+Are you sure you want accept data loss?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.cpp" line="69"/>
+        <source>The document has been changed.
+These changes will be lost, if you reload it with the new encoding.
+Are you sure you want to undo all changes?</source>
+        <translation>El document ha canvait
+Aquests canvis es perdran si el torneu a carregar amb una altra codificació.
+Esteu segur de voler desfer tots els canvis?</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="14"/>
+        <source>Select File Encoding</source>
+        <translation>Selecciona codificació del fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="20"/>
+        <source>TextLabel</source>
+        <translation>TextLabel</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="27"/>
+        <source>View With</source>
+        <translation>Mostra amb</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="34"/>
+        <source>Reload With</source>
+        <translation>Torna a carregar amb</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="41"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="48"/>
+        <source>Change To</source>
+        <translation>Canvia a</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="90"/>
+        <source>File Encoding</source>
+        <translation>Codificació del fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="95"/>
+        <source>inputenc Parameter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/encodingdialog.ui" line="98"/>
+        <source>The codec names as the inputenc package expects them. The names are only given for reference.
+You have to make sure yourself that the file encoding and the value passed to the inputenc package match together.</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>FileChooser</name>
+    <message>
+        <location filename="../src/filechooser.cpp" line="51"/>
+        <source>Select a File</source>
+        <translation>Trieu un fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/filechooser.ui" line="55"/>
+        <source>File</source>
+        <translation>Fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/filechooser.ui" line="130"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+    <message>
+        <location filename="../src/filechooser.ui" line="137"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+</context>
+<context>
+    <name>FileSelector</name>
+    <message>
+        <location filename="../src/fileselector.cpp" line="182"/>
+        <source>Remove selected items</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>FormatConfig</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/formatconfig.ui" line="20"/>
+        <source>Form</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/formatconfig.ui" line="35"/>
+        <source>Scheme :</source>
+        <translation>Esquema:</translation>
+    </message>
+</context>
+<context>
+    <name>GitGraphView</name>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="519"/>
+        <source>Copy Commit Hash</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="520"/>
+        <source>Copy Commit Subject</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="521"/>
+        <source>Copy Commit Line</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="524"/>
+        <source>Merge Commit</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="525"/>
+        <source>Cherry-Pick Commit</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="528"/>
+        <source>Create Branch...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="530"/>
+        <source>Rollback to Commit</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="531"/>
+        <source>Checkout (Detached)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="534"/>
+        <location filename="../src/gitgraphview.cpp" line="536"/>
+        <location filename="../src/gitgraphview.cpp" line="538"/>
+        <location filename="../src/gitgraphview.cpp" line="540"/>
+        <source>Disabled because modified files present</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitgraphview.cpp" line="584"/>
+        <source>commit %1
+(stats unavailable)</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>GitWidget</name>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="38"/>
+        <source>Current branch</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="41"/>
+        <location filename="../src/gitwidget.cpp" line="171"/>
+        <location filename="../src/gitwidget.cpp" line="207"/>
+        <source>(no repository)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="45"/>
+        <source>Refresh</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="53"/>
+        <source>git fetch</source>
+        <translation>git fetch</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="54"/>
+        <source>git pull</source>
+        <translation>git pull</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="55"/>
+        <source>git push</source>
+        <translation>git push</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="81"/>
+        <source>Stage All</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="85"/>
+        <source>Unstage All</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="82"/>
+        <source>Check all files for staging</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="40"/>
+        <location filename="../src/gitwidget.cpp" line="170"/>
+        <location filename="../src/gitwidget.cpp" line="197"/>
+        <location filename="../src/gitwidget.cpp" line="206"/>
+        <source>()</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="41"/>
+        <location filename="../src/gitwidget.cpp" line="171"/>
+        <location filename="../src/gitwidget.cpp" line="198"/>
+        <location filename="../src/gitwidget.cpp" line="207"/>
+        <location filename="../src/gitwidget.cpp" line="222"/>
+        <source>Current branch: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="86"/>
+        <source>Uncheck all files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="100"/>
+        <source>Check files to stage; double-click to open</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="106"/>
+        <source>Commit message:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="108"/>
+        <source>Message (press Ctrl+Enter to commit)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="110"/>
+        <source>Commit Staged</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="111"/>
+        <source>Stage checked files and commit</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="116"/>
+        <source>Changes</source>
+        <translation>Canvis</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="124"/>
+        <source>Current file only</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="125"/>
+        <source>Show only commits that involve the current document</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="129"/>
+        <source>Commit graph (most recent first)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="132"/>
+        <source>History</source>
+        <translation>Història</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="178"/>
+        <source>&amp;Create repository</source>
+        <translation>&amp;Crear repositori</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="183"/>
+        <source>Not a git repository.</source>
+        <translation>No és un repositori git.</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="198"/>
+        <source>(no file open)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="213"/>
+        <location filename="../src/gitwidget.cpp" line="216"/>
+        <source>Git error: %1</source>
+        <translation>Error de Git: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="280"/>
+        <source>No changes</source>
+        <translation>No hi ha canvis</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/gitwidget.cpp" line="282"/>
+        <source>%n change(s)</source>
+        <translation type="unfinished"><numerusform></numerusform><numerusform></numerusform></translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="337"/>
+        <location filename="../src/gitwidget.cpp" line="352"/>
+        <source>Git Commit</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="338"/>
+        <source>Please enter a commit message.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="353"/>
+        <source>No files selected for staging.
+Check the files you want to include in the commit.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="361"/>
+        <source>Staging failed: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="368"/>
+        <source>Commit failed: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="373"/>
+        <source>Committed: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="384"/>
+        <source>Pushing…</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="395"/>
+        <source>Push failed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="399"/>
+        <source>Push complete.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="409"/>
+        <source>Pulling…</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="418"/>
+        <source>Pull failed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="422"/>
+        <source>Pull complete.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="432"/>
+        <source>Fetching…</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="442"/>
+        <source>Fetch failed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="446"/>
+        <source>Fetch complete.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="535"/>
+        <source>&amp;Select</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="537"/>
+        <source>&amp;Deselect</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="559"/>
+        <location filename="../src/gitwidget.cpp" line="578"/>
+        <source>Reverted changes in %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="659"/>
+        <source>Reset failed: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="665"/>
+        <source>Create Branch...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="715"/>
+        <source>Failed to create repository: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="718"/>
+        <source>Git repository created in %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="748"/>
+        <source>Disabled because modified files present</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="751"/>
+        <source>Select active branch</source>
+        <translation>Selecciona la branca activa</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="666"/>
+        <source>Branch name:</source>
+        <translation>Nom de la branca:</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="521"/>
+        <source>&amp;Show diff</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="526"/>
+        <source>&amp;Revert changes in this file</source>
+        <translation>&amp;Revertir els canvis d&apos;aquest fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="530"/>
+        <source>&amp;Revert changes in selected files</source>
+        <translation>&amp;Revertir canvis als fitxer seleccionats</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="674"/>
+        <source>Invalid branch name &apos;%1&apos;.</source>
+        <translation>Nom de branca invàlid &apos;%1&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../src/gitwidget.cpp" line="682"/>
+        <source>Branch &apos;%1&apos; already exists.</source>
+        <translation>Ja existeix la branca &apos;%1&apos;.</translation>
+    </message>
+</context>
+<context>
+    <name>GotoDialog</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/gotolinedialog.ui" line="19"/>
+        <source>Goto line ...</source>
+        <translation>Ves a la línia...</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/gotolinedialog.ui" line="31"/>
+        <source>Select the line you want to go to :</source>
+        <translation>Trieu la línia on voleu anar:</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/gotolinedialog.ui" line="57"/>
+        <source>line </source>
+        <translation>línia</translation>
+    </message>
+</context>
+<context>
+    <name>GotoLine</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/gotoline.ui" line="14"/>
+        <source>Form</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/gotoline.ui" line="27"/>
+        <source>&amp;Go to line :</source>
+        <translation>&amp;Ves a la línia:</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/gotoline.ui" line="53"/>
+        <source>G&amp;o</source>
+        <translation>V&amp;es</translation>
+    </message>
+</context>
+<context>
+    <name>GrammarCheck</name>
+    <message>
+        <location filename="../src/grammarcheck.cpp" line="332"/>
+        <source>Word repetition</source>
+        <translation>Repetició de paraules</translation>
+    </message>
+    <message>
+        <location filename="../src/grammarcheck.cpp" line="342"/>
+        <source>Word repetition. Distance %1</source>
+        <translation>Repetició de paraules. Distància %1</translation>
+    </message>
+    <message>
+        <location filename="../src/grammarcheck.cpp" line="344"/>
+        <source>Long range word repetition. Distance %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/grammarcheck.cpp" line="354"/>
+        <location filename="../src/grammarcheck.cpp" line="356"/>
+        <source>Bad word</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>Help</name>
+    <message>
+        <location filename="../src/help.cpp" line="101"/>
+        <source>texdoc not found.</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>InsertGraphics</name>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="50"/>
+        <source>Insert Graphics</source>
+        <comment>Wizard</comment>
+        <translation>Insereix imatges</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="81"/>
+        <source>Placement preferences for the figure
+
+[t] Top: At the top of the page
+[b] Bottom: At the bottom of the page
+[p] Page: On a page dedicated to figures
+[h] Here: At this position in the text
+[H] Here: Strictly at this position in the text (requires float package)
+[!]: Override internal parameters LaTeX uses for determining `good' float positions.
+
+Note: The first 4 placement preferences are just suggestions. If the resulting page layout would look bad, LaTeX may ignore this.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="262"/>
+        <source>Could not parse graphics inclusion code:
+Insufficient number of arguments to </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="279"/>
+        <source>Could not parse graphics inclusion code:
+The wizard does not support environment </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="288"/>
+        <source>Could not parse graphics inclusion code:
+Invalid \caption command.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="302"/>
+        <source>Could not parse graphics inclusion code:
+Missing \includegraphics options.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="319"/>
+        <source>Could not parse graphics inclusion code:
+The wizard does not support command </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="421"/>
+        <source>Images</source>
+        <translation>Imatges</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.cpp" line="423"/>
+        <source>Select a File</source>
+        <comment>Wizard</comment>
+        <translation>Trieu un fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="40"/>
+        <source>File</source>
+        <translation>Fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="94"/>
+        <location filename="../src/insertgraphics.ui" line="176"/>
+        <source>Defines the options for \includegraphics[options]{file}.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="97"/>
+        <source>Graphics Options</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="103"/>
+        <source>Width/Height</source>
+        <translation>Amplada/Alçada</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="113"/>
+        <source>Width</source>
+        <translation>Amplada</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="146"/>
+        <source>Height</source>
+        <translation>Alçada</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="183"/>
+        <source>User Defined</source>
+        <translation>Definida per l&apos;usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="195"/>
+        <source>Center Horizontally</source>
+        <translation>Centrar horitzontalment</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="219"/>
+        <source>Place in Figure Environment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="228"/>
+        <source>Caption</source>
+        <translation>Llegenda</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="239"/>
+        <source>Above graphic</source>
+        <translation>Sobre la imatge</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="244"/>
+        <source>Below graphic</source>
+        <translation>Sota la imatge</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="271"/>
+        <source>Caption for the image</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="278"/>
+        <source>Label</source>
+        <translation>Etiqueta</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="285"/>
+        <source>Identifier, which is used to reference the graphic; e.g. using \ref{thisLabel}</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="292"/>
+        <source>Span Two Columns</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="299"/>
+        <source>Position</source>
+        <translation>Posició</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="324"/>
+        <source>Caption to be displayed in the list of figures (if wanted different from the long caption)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="331"/>
+        <source>  Short</source>
+        <translation>Curt</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="338"/>
+        <source>  Long</source>
+        <translation>Llarg</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="369"/>
+        <source>Top</source>
+        <translation>Part superior</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="376"/>
+        <source>Bottom</source>
+        <translation>Part inferior</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="383"/>
+        <source>Page</source>
+        <translation>Pàgina</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="390"/>
+        <source>Here</source>
+        <translation>Aquí</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="397"/>
+        <source>Here (H)</source>
+        <translation>Aquí (H)</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="404"/>
+        <source>Override Internal Layout Parameters</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="440"/>
+        <source>Save current settings as default.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="443"/>
+        <source>as Default</source>
+        <translation>Per defecte</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="467"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+    <message>
+        <location filename="../src/insertgraphics.ui" line="477"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+</context>
+<context>
+    <name>LabelSearchQuery</name>
+    <message>
+        <location filename="../src/searchquery.cpp" line="282"/>
+        <source>Label Search</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>LatexCompleter</name>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="1504"/>
+        <location filename="../src/latexcompleter.cpp" line="1514"/>
+        <source>typical</source>
+        <translation>típic</translation>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="1505"/>
+        <location filename="../src/latexcompleter.cpp" line="1515"/>
+        <source>most used</source>
+        <translation>més usades</translation>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="1506"/>
+        <location filename="../src/latexcompleter.cpp" line="1516"/>
+        <source>fuzzy</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="1507"/>
+        <location filename="../src/latexcompleter.cpp" line="1517"/>
+        <source>all</source>
+        <translation>totes</translation>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="1508"/>
+        <location filename="../src/latexcompleter.cpp" line="1518"/>
+        <source>press shift+space to change view</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="1721"/>
+        <source> (Usertag)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="2125"/>
+        <source>label missing!</source>
+        <translation>manca l&apos;etiqueta!</translation>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="2127"/>
+        <source>label defined multiple times!</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexcompleter.cpp" line="2138"/>
+        <source>&lt;p style='white-space:pre'&gt;&lt;b&gt;Filename: %1&lt;/b&gt;
+</source>
+        <translation>&lt;p style=&apos;white-space:pre&apos;&gt;&lt;b&gt;Nom del fitxer: %1&lt;/b&gt;
+</translation>
+    </message>
+</context>
+<context>
+    <name>LatexDocument</name>
+    <message>
+        <location filename="../src/diffoperations.cpp" line="26"/>
+        <source>Unknown error. Potential crash. You are advised to restart TeXstudio</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexdocument.cpp" line="2869"/>
+        <source>Root file not found</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexdocument.cpp" line="2874"/>
+        <source>Invalid codec</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexdocument.cpp" line="2888"/>
+        <source>Missing value for -job-name</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexdocument.cpp" line="2891"/>
+        <source>Unknown magic comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tests/structureview_t.cpp" line="15"/>
+        <source>LABELS</source>
+        <translation>ETIQUETES</translation>
+    </message>
+</context>
+<context>
+    <name>LatexEditorView</name>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="407"/>
+        <source>Could not open url:</source>
+        <translation>No es pot obrir l&apos;URL:</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="487"/>
+        <source>Copy Image</source>
+        <translation>Copia la imatge</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="488"/>
+        <source>Save Image As...</source>
+        <translation>Anomena i desa la imatge com...</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="547"/>
+        <source>Spelling</source>
+        <translation>Ortografia</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="561"/>
+        <source>New BibTeX Entry %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="587"/>
+        <source>Open %1</source>
+        <translation>Obre %1</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="596"/>
+        <source>Open Bibliography</source>
+        <translation>Obre la bibliografia</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="607"/>
+        <location filename="../src/latexeditorview.cpp" line="623"/>
+        <location filename="../src/latexeditorview.cpp" line="636"/>
+        <source>Open package documentation</source>
+        <translation>Obre la documentació del paquet</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="647"/>
+        <location filename="../src/latexeditorview.cpp" line="662"/>
+        <source>Go to Definition</source>
+        <translation>Vés a la definició</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="653"/>
+        <source>Find Definitions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="668"/>
+        <location filename="../src/latexeditorview.cpp" line="677"/>
+        <location filename="../src/latexeditorview.cpp" line="690"/>
+        <source>Find Usages</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="699"/>
+        <source>Thesaurus...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="726"/>
+        <source>use yours</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="730"/>
+        <source>use other&apos;s</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="750"/>
+        <source>Go to PDF</source>
+        <translation>Ves al PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="1357"/>
+        <source>untitled</source>
+        <translation>sense títol</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2580"/>
+        <source>Delete</source>
+        <translation>Suprimeix</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2613"/>
+        <source>Add to Dictionary</source>
+        <translation>Afegeix al diccionari</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2615"/>
+        <source>Ignore all</source>
+        <translation>Ignorar tot</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2880"/>
+        <source>label missing!</source>
+        <translation>manca l&apos;etiqueta!</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2882"/>
+        <location filename="../src/latexeditorview.cpp" line="2910"/>
+        <source>label defined multiple times!</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2892"/>
+        <location filename="../src/latexeditorview.cpp" line="2976"/>
+        <location filename="../src/latexeditorview.cpp" line="3021"/>
+        <source>&lt;p style='white-space:pre'&gt;&lt;b&gt;Filename: %1&lt;/b&gt;
+</source>
+        <translation>&lt;p style=&apos;white-space:pre&apos;&gt;&lt;b&gt;Nom del fitxer: %1&lt;/b&gt;
+</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2900"/>
+        <source>&lt;p style='white-space:pre'&gt;&lt;b&gt;Filename: %1&lt;/b&gt;
+&lt;i&gt;not loaded&lt;/i&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/latexeditorview.cpp" line="2913"/>
+        <source>%n reference(s) to this label</source>
+        <translation type="unfinished"><numerusform></numerusform><numerusform></numerusform></translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2918"/>
+        <source>Class</source>
+        <translation>Classe</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2918"/>
+        <source>Package</source>
+        <translation>Paquet</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2922"/>
+        <source>Beamer Theme</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2934"/>
+        <source>not found</source>
+        <translation>no s&apos;ha trobat</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2951"/>
+        <source>Citation correct (reading ...)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2957"/>
+        <source>Citation missing</source>
+        <translation>Manca la citació</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2960"/>
+        <source>Warning:</source>
+        <translation>Advertència:</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="2960"/>
+        <source>BibTeX ID ends with space. Trailing spaces are not ignored by BibTeX.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3382"/>
+        <source>Save Preview Image</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3382"/>
+        <source>Images</source>
+        <translation>Imatges</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3522"/>
+        <source>Remove Bookmark</source>
+        <translation>Elimina el marcador</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3530"/>
+        <source>Unnamed Bookmark</source>
+        <translation>Marcador sense nom</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3536"/>
+        <source>Bookmark</source>
+        <translation>Marcador</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3563"/>
+        <source>Collapse All</source>
+        <translation>Redueix-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3567"/>
+        <source>Collapse Level %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3572"/>
+        <source>Expand All</source>
+        <translation>Expandeix-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/latexeditorview.cpp" line="3576"/>
+        <source>Expand Level %1</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>LatexLogModel</name>
+    <message>
+        <location filename="../src/latexlog.cpp" line="27"/>
+        <source>Click to jump to the line</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlog.cpp" line="36"/>
+        <location filename="../src/latexlog.cpp" line="184"/>
+        <source>error</source>
+        <translation>error</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlog.cpp" line="38"/>
+        <location filename="../src/latexlog.cpp" line="186"/>
+        <source>warning</source>
+        <translation>advertència</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlog.cpp" line="40"/>
+        <location filename="../src/latexlog.cpp" line="188"/>
+        <source>bad box</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlog.cpp" line="63"/>
+        <source>File</source>
+        <translation>Fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlog.cpp" line="65"/>
+        <source>Type</source>
+        <translation>Tipus</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlog.cpp" line="67"/>
+        <source>Line</source>
+        <translation>Línia</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlog.cpp" line="69"/>
+        <source>Message</source>
+        <translation>Missatge</translation>
+    </message>
+</context>
+<context>
+    <name>LatexLogWidget</name>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="57"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copia</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="60"/>
+        <source>Copy All With Line &amp;Numbers</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="63"/>
+        <source>Copy &amp;All</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="80"/>
+        <source>No log file available</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="99"/>
+        <source>Issues</source>
+        <translation>Problemes</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="102"/>
+        <source>Log File</source>
+        <translation>Fitxer de registre</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="105"/>
+        <source>Show Error</source>
+        <translation>Mostra l&apos;error</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="109"/>
+        <source>Show Warning</source>
+        <translation>Mostrar advertència</translation>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="113"/>
+        <source>Show BadBox</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="151"/>
+        <source>Log file not found.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="155"/>
+        <location filename="../src/latexlogwidget.cpp" line="208"/>
+        <source>Log file not readable.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="167"/>
+        <source>The logfile is very large (%1 MB) are you sure you want to load it?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="176"/>
+        <source>Log not loaded because of size constraint (%1 MB). User chose not to load it and set it as default option ! [Clear stored answer](%2)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="181"/>
+        <source>Log file size (%1 MB) above limit; loading performed due to your remembered choice. [Clear stored answer](%2)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexlogwidget.cpp" line="172"/>
+        <source>Log not loaded because of size constraint (%1 MB). User chose not to load it !</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>LatexRepository</name>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="156"/>
+        <source>### Package %1 Info</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="157"/>
+        <source>- Name : </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="158"/>
+        <source>- Caption : </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="159"/>
+        <source>- Authors : 
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="161"/>
+        <source>- Version : </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="162"/>
+        <source>- Documentation : 
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="163"/>
+        <source>- Copyright : 
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="164"/>
+        <source>- License : 
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="165"/>
+        <source>- MikTex : </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="166"/>
+        <source>- TexLive : </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="167"/>
+        <source>- Topics : 
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.cpp" line="168"/>
+        <source>- Link : </source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>LetterDialog</name>
+    <message>
+        <location filename="../src/letterdialog.cpp" line="56"/>
+        <source>Quick Letter</source>
+        <translation>Carta ràpida</translation>
+    </message>
+    <message>
+        <location filename="../src/letterdialog.ui" line="42"/>
+        <source>Typeface Size</source>
+        <translation>Mida de lletra</translation>
+    </message>
+    <message>
+        <location filename="../src/letterdialog.ui" line="57"/>
+        <source>Encoding</source>
+        <translation>Codificació</translation>
+    </message>
+    <message>
+        <location filename="../src/letterdialog.ui" line="64"/>
+        <source>AMS Packages</source>
+        <translation>Paquets AMS</translation>
+    </message>
+    <message>
+        <location filename="../src/letterdialog.ui" line="85"/>
+        <source>Paper Size</source>
+        <translation>Mida del paper</translation>
+    </message>
+    <message>
+        <location filename="../src/letterdialog.ui" line="115"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+    <message>
+        <location filename="../src/letterdialog.ui" line="122"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+</context>
+<context>
+    <name>LogHighlighter</name>
+    <message>
+        <location filename="../src/loghighlighter.cpp" line="38"/>
+        <source>Process started:</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>MacroBrowserUI</name>
+    <message>
+        <location filename="../src/macrobrowserui.cpp" line="19"/>
+        <source>Name</source>
+        <translation>Nom</translation>
+    </message>
+    <message>
+        <location filename="../src/macrobrowserui.cpp" line="21"/>
+        <source>Description</source>
+        <translation>Descripció</translation>
+    </message>
+    <message>
+        <location filename="../src/macrobrowserui.cpp" line="43"/>
+        <source>Browse macros from repository</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/macrobrowserui.cpp" line="201"/>
+        <source>&lt;loading...&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/macrobrowserui.cpp" line="125"/>
+        <source>Repository not found. Network error:%1</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>MakeTemplateDialog</name>
+    <message>
+        <location filename="../src/maketemplatedialog.cpp" line="46"/>
+        <source>A template with the given name already exists.
+Do you want to overwrite it?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="14"/>
+        <source>Make Template</source>
+        <translation>Fes-ne una plantilla</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="20"/>
+        <source>Create a template from the current file.</source>
+        <translation>Crea una plantilla a partir del document actual.</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="27"/>
+        <source>Meta Data</source>
+        <translation>Metadades</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="33"/>
+        <source>Name</source>
+        <translation>Nom</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="43"/>
+        <source>Author</source>
+        <translation>Autor</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="53"/>
+        <source>Version</source>
+        <translation>Versió</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="63"/>
+        <source>Description</source>
+        <translation>Descripció</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="77"/>
+        <source>License</source>
+        <translation>Llicència</translation>
+    </message>
+    <message>
+        <location filename="../src/maketemplatedialog.ui" line="126"/>
+        <source>LaTeX Project Public License (LPPL)</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>MathAssistant</name>
+    <message>
+        <location filename="../src/mathassistant.cpp" line="25"/>
+        <source>TexTablet not found.</source>
+        <translation>No s&apos;ha trobat TexTablet</translation>
+    </message>
+    <message>
+        <location filename="../src/mathassistant.cpp" line="27"/>
+        <source>Math Assistant</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/mathassistant.cpp" line="69"/>
+        <source>TexTablet crashed.</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>OutputViewWidget</name>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="305"/>
+        <location filename="../src/toolwidgets.cpp" line="397"/>
+        <source>Messages / Log File</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="316"/>
+        <location filename="../src/toolwidgets.cpp" line="398"/>
+        <source>Messages</source>
+        <translation>Missatges</translation>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="321"/>
+        <location filename="../src/toolwidgets.cpp" line="399"/>
+        <source>Log</source>
+        <translation>Registre</translation>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="327"/>
+        <location filename="../src/toolwidgets.cpp" line="400"/>
+        <source>Preview</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="331"/>
+        <source>Terminal</source>
+        <translation>Terminal</translation>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="340"/>
+        <location filename="../src/toolwidgets.cpp" line="401"/>
+        <source>Search Results</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFAnnotation</name>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="30"/>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="32"/>
+        <source>Line</source>
+        <translation>Línia</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="34"/>
+        <source>Geometric</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="36"/>
+        <source>Highlight</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="38"/>
+        <source>Stamp</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="40"/>
+        <source>Ink</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="42"/>
+        <source>Link</source>
+        <translation>Enllaç</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="44"/>
+        <source>Caret</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="46"/>
+        <source>Attachment</source>
+        <translation>Adjunt</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="48"/>
+        <source>Sound</source>
+        <translation>So</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="50"/>
+        <source>Movie</source>
+        <translation>Pel·lícula</translation>
+    </message>
+</context>
+<context>
+    <name>PDFAnnotationDlg</name>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotationdlg.ui" line="14"/>
+        <source>Annotation</source>
+        <translation>Anotació</translation>
+    </message>
+</context>
+<context>
+    <name>PDFAnnotationModel</name>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="232"/>
+        <source>Author</source>
+        <translation>Autor</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="234"/>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="236"/>
+        <source>Type</source>
+        <translation>Tipus</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="238"/>
+        <source>Modified</source>
+        <translation>Modificació</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="240"/>
+        <source>Created</source>
+        <translation>Creació</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/pdfannotation.cpp" line="242"/>
+        <source>Page</source>
+        <translation>Pàgina</translation>
+    </message>
+</context>
+<context>
+    <name>PDFBaseSearchDock</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="462"/>
+        <source>Search</source>
+        <translation>Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="529"/>
+        <source>Enables case sensitive search.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="540"/>
+        <source>Text or pattern to search for</source>
+        <translation>Text o patró a cercar</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="541"/>
+        <source>Find next occurrence</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="542"/>
+        <source>Find previous occurrence</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="544"/>
+        <source> Find :</source>
+        <translation>Cerca:</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="546"/>
+        <source>Case</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFClockDock</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="952"/>
+        <source>Set Interval...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="953"/>
+        <source>Set Page Count...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="954"/>
+        <source>Restart</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="969"/>
+        <source>Clock</source>
+        <translation>Rellotge</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="991"/>
+        <source>Start time</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="992"/>
+        <source>New clock interval (in minutes)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="1011"/>
+        <source>Page count (negative subtracts)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="1042"/>
+        <source>wait</source>
+        <translation>espera</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="1044"/>
+        <source>%1 sec</source>
+        <translation>%1 seg</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="1046"/>
+        <source>%1 min</source>
+        <translation>%1 min</translation>
+    </message>
+</context>
+<context>
+    <name>PDFDocument</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3129"/>
+        <source>Toolbar</source>
+        <translation>Barra d&apos;eines</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3184"/>
+        <source>&amp;File</source>
+        <translation>&amp;Fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3185"/>
+        <source>&amp;Edit</source>
+        <translation>&amp;Edita</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3186"/>
+        <source>&amp;View</source>
+        <translation>&amp;Visualitza</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3187"/>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3188"/>
+        <source>Grid</source>
+        <translation>Graella</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3189"/>
+        <source>&amp;Window</source>
+        <translation>&amp;Finestra</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3190"/>
+        <source>&amp;Configure</source>
+        <translation>&amp;Configura</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3191"/>
+        <source>&amp;Help</source>
+        <translation>&amp;Ajuda</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3197"/>
+        <source>User &amp;Manual...</source>
+        <translation>&amp;Manual d&apos;usuari...</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3200"/>
+        <source>About</source>
+        <translation>Quant a</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3201"/>
+        <source>&amp;Open...</source>
+        <translation>&amp;Obre...</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3202"/>
+        <source>Split &amp;&amp; Merge...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3203"/>
+        <source>&amp;Close</source>
+        <translation>&amp;Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3205"/>
+        <source>&amp;Quit TeXstudio</source>
+        <translation>&amp;Surt del TeXstudio</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3206"/>
+        <source>&amp;Configure TeXstudio</source>
+        <translation>&amp;Configura el TeXstudio</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3208"/>
+        <source>Scrolling follows cursor</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3210"/>
+        <source>Cursor follows scrolling</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3212"/>
+        <source>Synchronize multiple views</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3214"/>
+        <source>Ignore for synchronization</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3217"/>
+        <source>Invert Colors</source>
+        <translation>Inverteix els colors</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3219"/>
+        <source>Grayscale</source>
+        <translation>Escala de grisos</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3223"/>
+        <source>&amp;Magnify</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3226"/>
+        <source>&amp;Scroll</source>
+        <translation>De&amp;splaçament</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3229"/>
+        <source>&amp;Select Text</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3234"/>
+        <source>&amp;First Page</source>
+        <translation>&amp;Primera pàgina</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3235"/>
+        <source>Back</source>
+        <translation>Enrere</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3236"/>
+        <source>&amp;Previous Page</source>
+        <translation>Pàgina &amp;anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3237"/>
+        <source>&amp;Next Page</source>
+        <translation>Pàgina &amp;següent</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3238"/>
+        <source>Forward</source>
+        <translation>Endavant</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3239"/>
+        <source>&amp;Last Page</source>
+        <translation>Ú&amp;ltima pàgina</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3241"/>
+        <source>&amp;Go to Page...</source>
+        <translation>&amp;Ves a la pàgina...</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3243"/>
+        <source>Zoom &amp;In</source>
+        <translation>A&amp;propa&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3244"/>
+        <source>Zoom &amp;Out</source>
+        <translation>A&amp;llunya&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3245"/>
+        <source>&amp;Actual Size</source>
+        <translation>Mida &amp;real</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3246"/>
+        <source>Fit to Wi&amp;dth</source>
+        <translation>Ajusta a l&apos;&amp;amplada</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3248"/>
+        <source>Fit to &amp;Text Width</source>
+        <translation>Ajusta a l&apos;amplada del &amp;text</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3250"/>
+        <source>Fit to &amp;Window</source>
+        <translation>Ajuda a la &amp;finestra</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3252"/>
+        <source>&amp;Continuous</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3257"/>
+        <source>Full &amp;Screen</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3258"/>
+        <source>Presentation</source>
+        <translation>Presentació</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3259"/>
+        <source>External Viewer</source>
+        <translation>Visor extern</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3260"/>
+        <source>Enlarge Viewer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3261"/>
+        <source>Shrink Viewer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3262"/>
+        <source>Windowed/Embedded</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3263"/>
+        <source>Auto-hide Toolbar</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3280"/>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3487"/>
+        <source>Custom...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3287"/>
+        <source>Single Page Step</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3291"/>
+        <source>Start Column</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3294"/>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3296"/>
+        <source>&amp;Close something</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3299"/>
+        <source>Stac&amp;k</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3300"/>
+        <source>&amp;Tile</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3301"/>
+        <source>&amp;Side by Side</source>
+        <translation>&amp;Costat per costat</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3303"/>
+        <source>&amp;Go to Source</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3304"/>
+        <source>Focus Editor</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3306"/>
+        <source>New Window</source>
+        <translation>Finestra nova</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3307"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copia</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3308"/>
+        <source>&amp;Find</source>
+        <translation>&amp;Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3309"/>
+        <source>Find &amp;again</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3311"/>
+        <source>Quick Build</source>
+        <translation>Construcció ràpida</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3360"/>
+        <source>Show</source>
+        <translation>Mostra</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3382"/>
+        <source>Windowed Viewer</source>
+        <translation>Visor en finestra</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3385"/>
+        <source>Embedded Viewer</source>
+        <translation>Visor incrustat</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3449"/>
+        <source>of</source>
+        <comment>separator for page number: 1 of 3</comment>
+        <translation>de</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3472"/>
+        <source>Scale</source>
+        <translation>Escala</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3493"/>
+        <source>Zoom Out</source>
+        <translation>Allunya&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3503"/>
+        <source>Zoom</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3512"/>
+        <source>Zoom In</source>
+        <translation>Apropa&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3538"/>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3541"/>
+        <source>Annotations</source>
+        <translation>Anotacions</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3697"/>
+        <source>Page Down</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3701"/>
+        <source>Page Up</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3891"/>
+        <source>Retry</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3894"/>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="5127"/>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3897"/>
+        <source>%1
+does not look like a valid PDF document. Either the file is corrupt or it is in the process of creation. Retrying every two seconds.</source>
+        <translation>%1
+no sembla un document PDF vàlid. O bé el fitxer és corrupte, o bé s&apos;està creant. Es tornarà a intentar cada dos segons.</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3911"/>
+        <source>Failed to find file &quot;%1&quot;; perhaps it has been deleted.</source>
+        <translation>No s&apos;ha pogut trobar el fitxer «%1»; potser s&apos;ha suprimit.</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3914"/>
+        <source>Failed to load file &quot;%1&quot;; perhaps it is not a valid PDF document.</source>
+        <translation>No s&apos;ha pogut carregar el fitxer «%1»; potser no és un document PDF vàlid.</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3917"/>
+        <source>Failed to load file &quot;%1&quot; due to a bad alloc; perhaps it is not a valid PDF document.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3920"/>
+        <source>Failed to load file &quot;%1&quot; due to an exception; perhaps it is not a valid PDF document.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3923"/>
+        <source>PDF file &quot;%1&quot; is locked.</source>
+        <translation>El fitxer PDF «%1» està blocat.</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3925"/>
+        <source>PDF password</source>
+        <translation>Contrasenya del PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="3925"/>
+        <source>PDF file &quot;%1&quot; is locked.
+You can now enter the password:</source>
+        <translation>El fitxer PDF «%1» està blocat.
+Ara podeu introduir-ne la contrasenya:</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4331"/>
+        <source>Searching for</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4443"/>
+        <source>No SyncTeX data available</source>
+        <translation>No hi ha disponibles dades del SyncTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4445"/>
+        <source>SyncTeX: &quot;%1&quot;</source>
+        <translation>SyncTeX: «%1»</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4540"/>
+        <source>%1[*] - %2</source>
+        <translation>%1[*] - %2</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4627"/>
+        <source>Page %1 of %2</source>
+        <translation>Pàgina %1 de %2</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4628"/>
+        <source>Pages %1 to %2 of %3</source>
+        <translation>Pàgines %1 a %2 de %3</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4653"/>
+        <source>Open PDF</source>
+        <translation>Obre el PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4825"/>
+        <source>Custom Zoom</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4825"/>
+        <source>Zoom Factor (%):</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="4949"/>
+        <source>Print</source>
+        <translation>Imprimeix</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="5128"/>
+        <source>Close Message</source>
+        <translation>Tanca el missatge</translation>
+    </message>
+</context>
+<context>
+    <name>PDFFontsDock</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="409"/>
+        <source>Name</source>
+        <translation>Nom</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="409"/>
+        <source>Type</source>
+        <translation>Tipus</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="409"/>
+        <source>Subset</source>
+        <translation>Subconjunt</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="409"/>
+        <source>File</source>
+        <translation>Fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="427"/>
+        <source>[none]</source>
+        <translation>[cap]</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="432"/>
+        <source>yes</source>
+        <translation>sí</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="432"/>
+        <source>no</source>
+        <translation>no</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="433"/>
+        <source>[embedded]</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.h" line="205"/>
+        <source>Fonts</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFInfoDock</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.h" line="147"/>
+        <source>PDF Info</source>
+        <translation>Informació del PDF</translation>
+    </message>
+</context>
+<context>
+    <name>PDFMovie</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="617"/>
+        <source>File %1 does not exists</source>
+        <translation>El fitxer %1 no existeix</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="698"/>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="704"/>
+        <source>Volume:</source>
+        <translation>Volum:</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="714"/>
+        <source>Time:</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFOutlineDock</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="204"/>
+        <source>No TOC</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.h" line="107"/>
+        <source>Contents</source>
+        <translation>Contingut</translation>
+    </message>
+</context>
+<context>
+    <name>PDFOverviewDock</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.h" line="328"/>
+        <source>Overview</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFSearchDock</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="646"/>
+        <source>Words</source>
+        <translation>Paraules</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="647"/>
+        <source>Only searches for whole words.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="654"/>
+        <source>Sync</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocks.cpp" line="655"/>
+        <source>Synchronize editor when jumping to search results.</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFSplitMergeTool</name>
+    <message>
+        <location filename="../src/pdfsplittool.cpp" line="43"/>
+        <source>Save PDF</source>
+        <translation>Desar PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.cpp" line="54"/>
+        <source>Open PDF</source>
+        <translation>Obre el PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.cpp" line="126"/>
+        <source>Input file:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.cpp" line="146"/>
+        <source>Add page range</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.cpp" line="249"/>
+        <source>From:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.cpp" line="254"/>
+        <source>To:</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFSplitTool</name>
+    <message>
+        <location filename="../src/pdfsplittool.ui" line="14"/>
+        <source>Split &amp; Merge</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.ui" line="39"/>
+        <source>Split &amp;&amp; Merge</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.ui" line="46"/>
+        <source>Backend:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.ui" line="86"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.ui" line="95"/>
+        <source>Output file:</source>
+        <translation>Fitxer de sortida:</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfsplittool.ui" line="108"/>
+        <source>Add input file</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFVideoWidget</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="594"/>
+        <source>&amp;Play</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="595"/>
+        <source>P&amp;ause</source>
+        <translation>P&amp;ausa</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="596"/>
+        <source>&amp;Stop</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="598"/>
+        <source>S&amp;eek</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="599"/>
+        <source>Set &amp;volume</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>PDFWidget</name>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="818"/>
+        <source>Zoom In</source>
+        <translation>Apropa&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="820"/>
+        <source>Zoom Out</source>
+        <translation>Allunya&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="823"/>
+        <source>Actual Size</source>
+        <translation>Mida real</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="826"/>
+        <source>Fit to Width</source>
+        <translation>Ajusta a l&apos;amplada</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="829"/>
+        <source>Fit to Window</source>
+        <translation>Ajusta a la finestra</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="1500"/>
+        <source>Opening external files is currently only supported for PDFs.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="1519"/>
+        <source>Error</source>
+        <translation>Error</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="1519"/>
+        <source>Could not open link:</source>
+        <translation>No s&apos;ha pogut obrir l&apos;enllaç:</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="1655"/>
+        <source>Copy Selected Text</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="1663"/>
+        <source>Go to Source</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="2515"/>
+        <source>Go to Page</source>
+        <translation>Vés a la pàgina</translation>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="2516"/>
+        <source>Page number:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="2980"/>
+        <source>Calculating text width</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/pdfviewer/PDFDocument.cpp" line="2980"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+</context>
+<context>
+    <name>PreviewWidget</name>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="165"/>
+        <source>Zoom In</source>
+        <translation>Apropa&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="166"/>
+        <source>Zoom Out</source>
+        <translation>Allunya&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="167"/>
+        <source>Reset Zoom</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="168"/>
+        <source>Fit</source>
+        <translation>Ajusta</translation>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="172"/>
+        <source>Center</source>
+        <translation>Centre</translation>
+    </message>
+</context>
+<context>
+    <name>ProcessX</name>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2645"/>
+        <source>The specified stdout redirection is not supported: &quot;%1&quot;. Please see the manual for details.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2654"/>
+        <source>The specified stderr redirection is not supported: &quot;%1&quot;. Please see the manual for details.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2851"/>
+        <source>Process started: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2857"/>
+        <source>Error: Could not start the command: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2860"/>
+        <source>&lt;b&gt;Make sure that you have installed a (La)TeX distribution&lt;/b&gt; e.g. MiKTeX or TeX Live, and have set the correct paths to this distribution on the command configuration page.&lt;br&gt;A (La)TeX editor like TeXstudio cannot work without the (La)TeX commands provided by such a distribution.</source>
+        <translation>&lt;b&gt;Assegureu-vos que teniu instal·lada una distribució de (La)TeX&lt;/b&gt;, com ara MiKTeX o TeX Live, i que heu configurat els camins correctes cap a aquesta distribució a la pàgina de configuració de les ordres.&lt;br&gt;Un editor de (La)TeX com el TeXstudio no pot funcionar sense les ordres que proporciona una distribució de (La)TeX com les esmentades.</translation>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2864"/>
+        <source>Error: Command crashed: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2871"/>
+        <source>Process exited with error(s)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/buildmanager.cpp" line="2874"/>
+        <source>Process exited normally</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>QApplication</name>
+    <message>
+        <location filename="../src/codesnippet.cpp" line="329"/>
+        <source>Select a File</source>
+        <translation>Trieu un fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/utilsUI.cpp" line="48"/>
+        <source>Remember choice ?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/utilsUI.cpp" line="157"/>
+        <source>none</source>
+        <translation>cap</translation>
+    </message>
+</context>
+<context>
+    <name>QCodeCompletionEngine</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/qcodecompletionengine.cpp" line="35"/>
+        <location filename="../src/qcodeedit/lib/qcodecompletionengine.cpp" line="63"/>
+        <source>&amp;Trigger completion</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>QDocument</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocument.cpp" line="845"/>
+        <source>Writing the document to file
+%1
+failed.</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>QDocumentSearch</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="783"/>
+        <source>Replacement prompt</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="784"/>
+        <source>Shall it be replaced?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="789"/>
+        <source>Replacing Canceled</source>
+        <translation>Substitució cancel·lada</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="789"/>
+        <source>%1 (of %2 found so far) occurrences have been replaced</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="828"/>
+        <source>Start of scope reached with no match.
+Restart from the end?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="833"/>
+        <source>End of scope reached with no match.
+Restart from the beginning?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="840"/>
+        <source>Failure</source>
+        <translation>Fallida</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="860"/>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="882"/>
+        <source>Replacing Finished</source>
+        <translation>Substitució finalitzada</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="861"/>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="882"/>
+        <source>%1 (of %2) occurrences have been replaced</source>
+        <translation>%1 (de %2) aparicions han estat substituïdes.</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/document/qdocumentsearch.cpp" line="862"/>
+        <source>Do you want to continue replacing from the beginning?</source>
+        <translation>Vols continuar substituint des del començament? </translation>
+    </message>
+</context>
+<context>
+    <name>QEditor</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="204"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="707"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1505"/>
+        <source>Default</source>
+        <translation>Per defecte</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="527"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1478"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Desfés</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="538"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1479"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Refés</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="553"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1481"/>
+        <source>Cu&amp;t</source>
+        <translation>Re&amp;tala</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="564"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1482"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="575"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1483"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Enganxa</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="591"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1485"/>
+        <source>&amp;Indent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="599"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1486"/>
+        <source>&amp;Unindent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="611"/>
+        <source>Toggle &amp;Comment</source>
+        <translation>Mostra o amaga el &amp;comentari</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="616"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1487"/>
+        <source>Co&amp;mment</source>
+        <translation>Co&amp;menta</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="624"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1488"/>
+        <source>Unc&amp;omment</source>
+        <translation>Desc&amp;omenta</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="636"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1490"/>
+        <source>&amp;Select all</source>
+        <translation>&amp;Selecciona-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="648"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1492"/>
+        <source>&amp;Find</source>
+        <translation>&amp;Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="656"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1493"/>
+        <source>Fin&amp;d next</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="664"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1494"/>
+        <source>&amp;Replace</source>
+        <translation>&amp;Reemplaça</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="676"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1496"/>
+        <source>&amp;Goto line...</source>
+        <translation>&amp;Vés a la línia...</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="688"/>
+        <source>Dynamic line wrapping</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="700"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1502"/>
+        <source>Input binding</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="725"/>
+        <source>Line endings</source>
+        <translation>Finals de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="732"/>
+        <source>Conservative</source>
+        <translation>Conservador</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="733"/>
+        <source>Local</source>
+        <translation>Local</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="734"/>
+        <source>Unix/Linux</source>
+        <translation>Unix/Linux</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="735"/>
+        <source>Dos/Windows</source>
+        <translation>Dos/Windows</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="736"/>
+        <source>Old Mac</source>
+        <translation>Mac antic</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="948"/>
+        <source>Conflict!</source>
+        <translation>Conflicte!</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="949"/>
+        <source>%1
+has been modified by another application.
+Press &quot;Save&quot; to overwrite the file on disk
+Press &quot;Reset&quot; to reload the file from disk.
+Press &quot;Diff&quot; to show differences in the editor.
+Press &quot;Ignore&quot; to ignore this warning.
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="961"/>
+        <source>Diff</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1040"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1050"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1079"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1116"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1138"/>
+        <source>Saving failed</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1041"/>
+        <source>%1
+Could not be written. Error (%2): %3.
+If the file already existed on disk, it was not modified by this operation.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1050"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1116"/>
+        <source>Could not get write permissions on file
+%1.
+
+Perhaps it is read-only or opened in another program?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1080"/>
+        <source>There seems to be not enough space to save the file at
+%1
+
+File size: %2 kB
+Free space: %3 kB
+
+You should clean up some space and retry. Alternatively you can
+cancel the save operation and save to another location instead.
+When ignoring this warning TeXstudio will try save to the specified
+location. However if there is really not enough space, this will
+result in data loss.
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1105"/>
+        <source>Warning</source>
+        <translation>Advertència</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1106"/>
+        <source>Creating a backup of the file failed. You can still continue saving. However, if the save action fails, you may loose the data in the original file. Do you wish to continue?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1129"/>
+        <source>Writing the document to file
+%1
+failed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1134"/>
+        <source>The original file on disk was destroyed during the save operation.
+You'll find a copy at
+%1</source>
+        <translation>El fitxer original al disc s&apos;ha destruït durant l&apos;operació de desament.
+En trobareu una còpia a
+%1</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1270"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1274"/>
+        <source>File deleted</source>
+        <translation>S&apos;ha suprimit el fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1270"/>
+        <source>The file %1 has been deleted on disk.
+Should I save the document as it is to restore the file?
+</source>
+        <translation>L&apos;arxiu %1 ha estat esborrat del disc. 
+Vols que el desi tal com hi és per a restaurar-lo?
+</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1274"/>
+        <source>Well, this is strange: The file %1 is not deleted anymore.
+Probably someone else restored it and therefore I&apos;m not going to override the (possible modified) version on the disk.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1300"/>
+        <source>File changed</source>
+        <translation>El fitxer ha canviat</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1301"/>
+        <source>%1
+was changed outside of TeXstudio. Reload from disk?
+
+Notes:
+- Reloading overwrites the editor content with the file from disk. This cannot be undone.
+- You can permanently enable silent reloading in the options.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1375"/>
+        <source>Print Source Code</source>
+        <translation>Imprimeix el codi font</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1508"/>
+        <source>&amp;Edit</source>
+        <translation>&amp;Edita</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1509"/>
+        <source>&amp;Search</source>
+        <translation>&amp;Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1511"/>
+        <source>Edit</source>
+        <translation>Edita</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1512"/>
+        <source>Search</source>
+        <translation>Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1634"/>
+        <source>Windows</source>
+        <translation>Windows</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="1636"/>
+        <source>Unix</source>
+        <translation>Unix</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4873"/>
+        <source>None</source>
+        <translation>Cap</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4874"/>
+        <source>Invalid</source>
+        <translation>No vàlid</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4876"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4896"/>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4916"/>
+        <source>Internal</source>
+        <translation>Intern</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4878"/>
+        <source>Move cursor up</source>
+        <translation>Mou el cursor amunt</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4879"/>
+        <source>Move cursor down</source>
+        <translation>Mou el cursor avall</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4880"/>
+        <source>Move cursor left (1 character)</source>
+        <translation>Mou el cursor cap a l&apos;esquerra (1 caràcter)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4881"/>
+        <source>Move cursor right (1 character)</source>
+        <translation>Mou el cursor cap a la dreta (1 caràcter)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4882"/>
+        <source>Move cursor left (1 word)</source>
+        <translation>Mou el cursor cap a l&apos;esquerra (1 paraula)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4883"/>
+        <source>Move cursor right (1 word)</source>
+        <translation>Mou el cursor cap a la dreta (1 paraula)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4884"/>
+        <source>Move cursor to line start</source>
+        <translation>Mou el cursor a l&apos;inici de la línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4885"/>
+        <source>Move cursor to first character in line</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4886"/>
+        <source>Move cursor to line end</source>
+        <translation>Mou el cursor al final de la línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4887"/>
+        <source>Move cursor to document start</source>
+        <translation>Mou el cursor a l&apos;inici del document</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4888"/>
+        <source>Move cursor to document end</source>
+        <translation>Mou el cursor al final del document</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4890"/>
+        <source>Move cursor one page up</source>
+        <translation>Mou el cursor una pàgina amunt</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4891"/>
+        <source>Move cursor one page down</source>
+        <translation>Mou el cursor una pàgina avall</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4893"/>
+        <source>Move cursor to next block</source>
+        <translation>Mou el cursor al següent bloc</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4894"/>
+        <source>Move cursor to previous block</source>
+        <translation>Mou el cursor al bloc anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4898"/>
+        <source>Select up</source>
+        <translation>Selecciona cap amunt</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4899"/>
+        <source>Select down</source>
+        <translation>Selecciona cap avall</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4900"/>
+        <source>Select left (1 character)</source>
+        <translation>Selecciona cap a l&apos;esquerra (1 caràcter)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4901"/>
+        <source>Select right (1 character)</source>
+        <translation>Selecciona cap a la dreta (1 caràcter)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4902"/>
+        <source>Select left (1 word)</source>
+        <translation>Selecciona cap a l&apos;esquerra (1 paraula)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4903"/>
+        <source>Select right (1 word)</source>
+        <translation>Selecciona cap a la dreta (1 paraula)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4904"/>
+        <source>Select to line start</source>
+        <translation>Selecciona fins a l&apos;inici de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4905"/>
+        <source>Select to first character in line</source>
+        <translation>Selecciona fins al primer caràcter de la línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4906"/>
+        <source>Select to line end</source>
+        <translation>Selecciona fins al final de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4907"/>
+        <source>Select to document start</source>
+        <translation>Selecciona fins a l&apos;inici del document</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4908"/>
+        <source>Select to document end</source>
+        <translation>Selecciona fins al final del document</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4910"/>
+        <source>Select page up</source>
+        <translation>Selecciona una pàgina amunt</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4911"/>
+        <source>Select page down</source>
+        <translation>Selecciona una pàgina avall</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4913"/>
+        <source>Select to next block</source>
+        <translation>Selecciona fins el següent bloc</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4914"/>
+        <source>Select to previous block</source>
+        <translation>Selecciona fins el bloc anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4918"/>
+        <source>Delete left character</source>
+        <translation>Suprimeix el caràcter a l&apos;esquerra</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4919"/>
+        <source>Delete right character</source>
+        <translation>Suprimeix el caràcter a la dreta</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4920"/>
+        <source>Delete left word</source>
+        <translation>Suprimeix la paraula a l&apos;esquerra</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4921"/>
+        <source>Delete right word</source>
+        <translation>Suprimeix la paraula a la dreta</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4922"/>
+        <source>New line</source>
+        <translation>Nova línia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4924"/>
+        <source>Change overwrite mode</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4925"/>
+        <source>Undo</source>
+        <translation>Desfès</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4926"/>
+        <source>Redo</source>
+        <translation>Refés</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4927"/>
+        <source>Copy</source>
+        <translation>Copia</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4928"/>
+        <source>Paste</source>
+        <translation>Enganxa</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4929"/>
+        <source>Cut</source>
+        <translation>Retalla</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4930"/>
+        <source>Print</source>
+        <translation>Imprimeix</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4931"/>
+        <source>Select all</source>
+        <translation>Selecciona-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4932"/>
+        <source>Find</source>
+        <translation>Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4933"/>
+        <source>Find next</source>
+        <translation>Cerca el següent</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4934"/>
+        <source>Find previous</source>
+        <translation>Cerca l&apos;anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4935"/>
+        <source>Replace</source>
+        <translation>Reemplaça</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4937"/>
+        <source>Create cursor mirror up</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4938"/>
+        <source>Create cursor mirror down</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4939"/>
+        <source>Next placeholder</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4940"/>
+        <source>Previous placeholder</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4941"/>
+        <source>Next placeholder or one word right</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4942"/>
+        <source>Previous placeholder or one word left</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4943"/>
+        <source>Next placeholder or character</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4944"/>
+        <source>Previous placeholder or character</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4945"/>
+        <source>Tab or Indent selection</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4946"/>
+        <source>Insert tab</source>
+        <translation>Insereix tabulació</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4947"/>
+        <source>Indent selection</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4948"/>
+        <source>Unindent selection</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qeditor.cpp" line="4951"/>
+        <source>Unknown</source>
+        <translation>Desconegut</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qcodeedit.cpp" line="265"/>
+        <source>Panels</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qcodeedit.cpp" line="267"/>
+        <source>&amp;View</source>
+        <translation>&amp;Visualitza</translation>
+    </message>
+</context>
+<context>
+    <name>QFormatConfig</name>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="244"/>
+        <source>background</source>
+        <translation>fons</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="245"/>
+        <source>line:error</source>
+        <translation>línia:error</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="246"/>
+        <source>line:warning</source>
+        <translation>línia:avís</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="247"/>
+        <source>line:badbox</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="248"/>
+        <source>line:bookmark</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="249"/>
+        <source>line:bookmark0</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="250"/>
+        <source>line:bookmark1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="251"/>
+        <source>line:bookmark2</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="252"/>
+        <source>line:bookmark3</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="253"/>
+        <source>line:bookmark4</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="254"/>
+        <source>line:bookmark5</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="255"/>
+        <source>line:bookmark6</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="256"/>
+        <source>line:bookmark7</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="257"/>
+        <source>line:bookmark8</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="258"/>
+        <source>line:bookmark9</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="259"/>
+        <source>magicComment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="260"/>
+        <source>commentTodo</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="261"/>
+        <source>comment</source>
+        <translation>comentari</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="262"/>
+        <source>keyword</source>
+        <translation>paraula clau</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="263"/>
+        <source>extra-keyword</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="264"/>
+        <source>math-keyword</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="265"/>
+        <source>link</source>
+        <translation>enllaç</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="266"/>
+        <source>align-ampersand</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="267"/>
+        <source>verbatim</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="268"/>
+        <source>sweave-block</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="269"/>
+        <source>sweave-delimiter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="270"/>
+        <source>pweave-block</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="271"/>
+        <source>pweave-delimiter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="272"/>
+        <source>picture</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="273"/>
+        <source>picture-keyword</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="274"/>
+        <source>braceMatch</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="275"/>
+        <source>braceMismatch</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="276"/>
+        <source>search</source>
+        <translation>cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="277"/>
+        <source>numbers</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="278"/>
+        <source>math-delimiter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="279"/>
+        <source>math-text</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="280"/>
+        <source>text</source>
+        <translation>text</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="281"/>
+        <source>escapeseq</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="282"/>
+        <source>spellingMistake</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="283"/>
+        <source>wordRepetition</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="284"/>
+        <source>wordRepetitionLongRange</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="285"/>
+        <source>badWord</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="286"/>
+        <source>grammarMistake</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="287"/>
+        <source>grammarMistakeSpecial1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="288"/>
+        <source>grammarMistakeSpecial2</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="289"/>
+        <source>grammarMistakeSpecial3</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="290"/>
+        <source>grammarMistakeSpecial4</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="291"/>
+        <source>latexSyntaxMistake</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="292"/>
+        <source>temporaryCodeCompletion</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="293"/>
+        <source>environment</source>
+        <translation>entorn</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="294"/>
+        <source>referencePresent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="295"/>
+        <source>referenceMissing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="296"/>
+        <source>referenceMultiple</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="297"/>
+        <source>citationPresent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="298"/>
+        <source>citationMissing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="299"/>
+        <source>packagePresent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="300"/>
+        <source>packageMissing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="301"/>
+        <source>structure</source>
+        <translation>estructura</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="302"/>
+        <source>current</source>
+        <translation>actual</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="303"/>
+        <source>selection</source>
+        <translation>selecció</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="304"/>
+        <source>replacement</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="305"/>
+        <source>diffDelete</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="306"/>
+        <source>diffAdd</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="307"/>
+        <source>diffReplace</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="308"/>
+        <source>previewSelection</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="309"/>
+        <source>txs-test</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="310"/>
+        <source>txs-test-summary</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="311"/>
+        <source>txs-test-pass</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="312"/>
+        <source>txs-test-fail</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="313"/>
+        <source>txs-test-warn</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="314"/>
+        <source>txs-test-qdebug</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="315"/>
+        <source>dtx:guard</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="316"/>
+        <source>dtx:macro</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="317"/>
+        <source>dtx:verbatim</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="318"/>
+        <source>dtx:specialchar</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="319"/>
+        <source>dtx:commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="320"/>
+        <source>lua:keyword</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="321"/>
+        <source>lua:comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="322"/>
+        <source>asymptote:block</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="323"/>
+        <source>asymptote:keyword</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="324"/>
+        <source>asymptote:type</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="325"/>
+        <source>asymptote:numbers</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="326"/>
+        <source>asymptote:string</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="327"/>
+        <source>asymptote:comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="328"/>
+        <source>qtscript:comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="329"/>
+        <source>qtscript:string</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="330"/>
+        <source>qtscript:number</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="331"/>
+        <source>qtscript:keyword</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="332"/>
+        <source>qtscript:txs-variable</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="333"/>
+        <source>qtscript:txs-function</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="334"/>
+        <source>braceLevel0</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="335"/>
+        <source>braceLevel1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="336"/>
+        <source>braceLevel2</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="337"/>
+        <source>braceLevel3</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="338"/>
+        <source>braceLevel4</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="339"/>
+        <source>braceLevel5</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="340"/>
+        <source>braceLevel6</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="341"/>
+        <source>braceLevel7</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="342"/>
+        <source>preedit</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="343"/>
+        <source>normal</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="59"/>
+        <source>Identifier</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="60"/>
+        <source>Bold</source>
+        <translation>Negreta</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="62"/>
+        <source>Italic</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="64"/>
+        <source>Underline</source>
+        <translation>Subratllat</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="66"/>
+        <source>Overline</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="68"/>
+        <source>Strikeout</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="70"/>
+        <source>Wave underline</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="72"/>
+        <source>Text color (aka foreground)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="74"/>
+        <source>Background color</source>
+        <translation>Color de fons</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="76"/>
+        <source>Lines color (used by all lines formatting : underline, overline, ...)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="78"/>
+        <source>Font Family</source>
+        <translation>Família tipogràfica</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="79"/>
+        <source>Size</source>
+        <translation>Mida</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="80"/>
+        <source>Font size relative to editor font size.
+
+Note: If the size is larger than the line spacing, characters may be clipped.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="81"/>
+        <source>Prio</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="82"/>
+        <source>Priority determines which format is drawn on top, if multiple formats apply.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="281"/>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="325"/>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="560"/>
+        <source>&lt;default&gt;</source>
+        <translation>&lt;default&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="598"/>
+        <source>Unsaved changes</source>
+        <translation>Canvis sense desar</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qformatconfig.cpp" line="599"/>
+        <source>There are unsaved changes in this format scheme.
+Do you want them to be saved?</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>QLanguageFactory</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/qlanguagefactory.cpp" line="86"/>
+        <source>%1 files (*.%2)</source>
+        <translation>%1 fitxers (*.%2)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/qlanguagefactory.cpp" line="88"/>
+        <source>All files (*)</source>
+        <translation>Tots els fitxers (*)</translation>
+    </message>
+</context>
+<context>
+    <name>QObject</name>
+    <message>
+        <location filename="../src/codesnippet.cpp" line="255"/>
+        <location filename="../src/codesnippet.cpp" line="257"/>
+        <location filename="../src/tests/codesnippet_t.cpp" line="56"/>
+        <location filename="../src/tests/codesnippet_t.cpp" line="358"/>
+        <location filename="../src/tests/latexcompleter_t.cpp" line="321"/>
+        <source>*environment-name*</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/codesnippet.cpp" line="256"/>
+        <location filename="../src/codesnippet.cpp" line="282"/>
+        <location filename="../src/tests/codesnippet_t.cpp" line="140"/>
+        <location filename="../src/tests/codesnippet_t.cpp" line="437"/>
+        <location filename="../src/tests/latexcompleter_t.cpp" line="322"/>
+        <source>content...</source>
+        <translation>contingut...</translation>
+    </message>
+    <message>
+        <location filename="../src/codesnippet.cpp" line="280"/>
+        <source>label</source>
+        <translation>etiqueta</translation>
+    </message>
+    <message>
+        <location filename="../src/codesnippet.cpp" line="280"/>
+        <source>description</source>
+        <translation>descripció</translation>
+    </message>
+    <message>
+        <location filename="../src/latexoutputfilter.cpp" line="43"/>
+        <source>BadBox: </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexoutputfilter.cpp" line="46"/>
+        <source>Warning: </source>
+        <translation>Advertència: </translation>
+    </message>
+    <message>
+        <location filename="../src/latexoutputfilter.cpp" line="49"/>
+        <source>Error: </source>
+        <translation>Error: </translation>
+    </message>
+    <message>
+        <location filename="../src/usermacro.cpp" line="360"/>
+        <source>Macro read-in failed
+Error: </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.h" line="103"/>
+        <source> (Free)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/latexrepository.h" line="103"/>
+        <source> (Not free)</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>QSearchReplacePanel</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="163"/>
+        <source>Enables case sensitive search.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="172"/>
+        <source>Only searches for whole words.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="182"/>
+        <source>This interprets the search text as a regular expression.
+Some common regexps:
+ r* will find any amount of r, r+ is equal to rr*, a? will matches a or nothing,
+ () groups expressions together, [xyz] will find x,y, or z, . matches everything, \. matches .
+You can use \1 to \9 in the replace text to insert a submatch.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="193"/>
+        <source>Highlights search matches and replaced text.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="202"/>
+        <source>Starts the search from the current cursor position.</source>
+        <translation>Comença la cerca des de la posició actual del cursor.</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="212"/>
+        <source>Only searches in the selected text.</source>
+        <translation>Cerca només en el text seleccionat</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="221"/>
+        <source>Only searches in selected text type (math, commands, etc.)</source>
+        <translation>Cerca només en el tipus de text seleccionat (matemàtic, ordres, etc.)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="242"/>
+        <source>Extended Search</source>
+        <translation>Cerca ampliada</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="320"/>
+        <source>Ask before any match is replaced.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="330"/>
+        <source>Enables the use of escape characters. These are:
+ \n = new line, \r = carriage return, \t = tab, \\ = \</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="358"/>
+        <source>Close search/replace panel</source>
+        <translation>Tanca el quadre de cerca i reemplaçament</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="359"/>
+        <source>Text or pattern to search for</source>
+        <translation>Text o patró a cercar</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="360"/>
+        <source>Find next</source>
+        <translation>Cerca el següent</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="361"/>
+        <source>Find previous</source>
+        <translation>Cerca l&apos;anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="362"/>
+        <source>Count occurrences</source>
+        <translation>Compta les ocurrències</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="363"/>
+        <source>Replacement text</source>
+        <translation>Text de reemplaçament</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="364"/>
+        <source>Replace and find next</source>
+        <translation>Reemplaça i cerca el següent</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="365"/>
+        <source>Replace and find previous</source>
+        <translation>Reemplaça i cerca l&apos;anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="366"/>
+        <source>Replace all</source>
+        <translation>Reemplaça-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="368"/>
+        <source>Find:</source>
+        <translation>Cerca:</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="369"/>
+        <source>Replace:</source>
+        <translation>Reemplaça:</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="629"/>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="634"/>
+        <source>Count result</source>
+        <translation>Recompte de resultats</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="629"/>
+        <source>The search text occurs %1 times after the current cursor. Do you want to restart from the beginning of the scope?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="634"/>
+        <source>The search text occurs %1 times within the search scope.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qsearchreplacepanel.cpp" line="867"/>
+        <source> (col. %1)</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>QStatusPanel</name>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="132"/>
+        <source>Line: %1</source>
+        <translation>Línia: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="133"/>
+        <source>Column: %1</source>
+        <translation>Columna: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="137"/>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="143"/>
+        <source>Selected: %1</source>
+        <translation>Seleccionat: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="144"/>
+        <source>Lines: %1</source>
+        <translation>Línies: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="148"/>
+        <source>RTL</source>
+        <comment>Abbreviation for Right-To-Left used in status bar.</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="159"/>
+        <source>(%1 min %2 s ago)</source>
+        <translation>(fa %1 min. %2 seg.)</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="175"/>
+        <source>OVERWRITE</source>
+        <translation>SOBREESCRIU</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="175"/>
+        <source>INSERT</source>
+        <translation>INSEREIX</translation>
+    </message>
+    <message>
+        <location filename="../src/qcodeedit/lib/widgets/qstatuspanel.cpp" line="183"/>
+        <source>Conflict</source>
+        <translation>Conflicte</translation>
+    </message>
+</context>
+<context>
+    <name>QuickBeamerDialog</name>
+    <message>
+        <location filename="../src/quickbeamerdialog.cpp" line="30"/>
+        <source>Quick Beamer Presentation</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickbeamerdialog.ui" line="14"/>
+        <source>Dialog</source>
+        <translation>Diàleg</translation>
+    </message>
+    <message>
+        <location filename="../src/quickbeamerdialog.ui" line="22"/>
+        <source>Theme</source>
+        <translation>Tema</translation>
+    </message>
+    <message>
+        <location filename="../src/quickbeamerdialog.ui" line="29"/>
+        <source>Title</source>
+        <translation>Títol</translation>
+    </message>
+    <message>
+        <location filename="../src/quickbeamerdialog.ui" line="39"/>
+        <source>Encoding</source>
+        <translation>Codificació</translation>
+    </message>
+    <message>
+        <location filename="../src/quickbeamerdialog.ui" line="46"/>
+        <source>Typeface Size</source>
+        <translation>Mida de lletra</translation>
+    </message>
+    <message>
+        <location filename="../src/quickbeamerdialog.ui" line="59"/>
+        <source>Author</source>
+        <translation>Autor</translation>
+    </message>
+    <message>
+        <location filename="../src/quickbeamerdialog.ui" line="69"/>
+        <source>babel Package</source>
+        <translation>Paquet babel</translation>
+    </message>
+</context>
+<context>
+    <name>QuickDocumentDialog</name>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="94"/>
+        <source>Quick Start</source>
+        <translation>Inici ràpid</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="343"/>
+        <source>Mathematical symbols from AMS</source>
+        <translation>Símbols matemàtics de l&apos;AMS</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="344"/>
+        <source>Graphics package, easily include images (s. Insert Graphic Wizard)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="345"/>
+        <source>Support for hyperlinks in your document</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="346"/>
+        <source>Extension package to amsmath incl. fixes for bugs in amsmath, loads amsmath</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="347"/>
+        <source>Define your theorem like env., has to be loaded after amsmath</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="348"/>
+        <source>Reference to names of chapters, sections, ..., loaded by hyperref</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="349"/>
+        <source>Extension package to amsthm</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="350"/>
+        <source>Sophisticated package for colors, with table option to use colors in tables</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="536"/>
+        <location filename="../src/quickdocumentdialog.cpp" line="547"/>
+        <location filename="../src/quickdocumentdialog.cpp" line="558"/>
+        <location filename="../src/quickdocumentdialog.cpp" line="569"/>
+        <location filename="../src/quickdocumentdialog.cpp" line="580"/>
+        <location filename="../src/quickdocumentdialog.cpp" line="599"/>
+        <source>New:</source>
+        <translation>Nou:</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="603"/>
+        <source>Hint</source>
+        <translation>Pista</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="603"/>
+        <source>Package %1 is already defined.</source>
+        <translation>El paquet %1 ja està definit.</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.cpp" line="616"/>
+        <source>All packages that have the checkbox checked will appear in a new document within \usepackage commands after pressing OK.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="36"/>
+        <source>&amp;Class Options</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="65"/>
+        <source>Title</source>
+        <translation>Títol</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="75"/>
+        <source>Language</source>
+        <translation>Llengua</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="78"/>
+        <source>Adds language support to your document with Babel package</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="94"/>
+        <source>Document Class</source>
+        <translation>Classe de document</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="118"/>
+        <source>Typeface Size</source>
+        <translation>Mida de lletra</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="131"/>
+        <source>Other Options</source>
+        <translation>Altres opcions</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="183"/>
+        <source>Paper Size</source>
+        <translation>Mida del paper</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="205"/>
+        <source>Author</source>
+        <translation>Autor</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="212"/>
+        <source>Font Encoding</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="236"/>
+        <source>&amp;Packages</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="254"/>
+        <source>Package</source>
+        <translation>Paquet</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="259"/>
+        <source>Description</source>
+        <translation>Descripció</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="281"/>
+        <source>&amp;Geometry</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="309"/>
+        <source>Page</source>
+        <translation>Pàgina</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="315"/>
+        <source>Width:</source>
+        <translation>Amplada:</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="406"/>
+        <source>Height:</source>
+        <translation>Alçada:</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="416"/>
+        <source>Margins</source>
+        <translation>Marges</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="422"/>
+        <source>Left:</source>
+        <translation>Esquerre:</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="474"/>
+        <source>Right:</source>
+        <translation>Dret:</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="571"/>
+        <source>Top:</source>
+        <translation>Superior:</translation>
+    </message>
+    <message>
+        <location filename="../src/quickdocumentdialog.ui" line="578"/>
+        <source>Bottom:</source>
+        <translation>Inferior:</translation>
+    </message>
+</context>
+<context>
+    <name>RandomTextGenerator</name>
+    <message>
+        <location filename="../src/randomtextgenerator.cpp" line="50"/>
+        <source>No data given</source>
+        <translation>No s&apos;han proporcionat dades</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.cpp" line="53"/>
+        <source>Reading all words
+(This will take a while but only on the first generation)</source>
+        <translation>S&apos;estan llegint totes les paraules
+(Això pot trigar una mica, però només en la primera generació)</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.cpp" line="90"/>
+        <source>The current document contains no words, but we need some phrases as a base to create the random text from</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.cpp" line="119"/>
+        <source>You didn&apos;t select an order!</source>
+        <translation>No heu seleccionat cap ordre!</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.cpp" line="122"/>
+        <location filename="../src/randomtextgenerator.cpp" line="138"/>
+        <location filename="../src/randomtextgenerator.cpp" line="240"/>
+        <source>Generating random text...</source>
+        <translation>S&apos;està generant text aleatori...</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.cpp" line="134"/>
+        <source>Couldn&apos;t create file %1</source>
+        <translation>No s&apos;ha pogut crear el fitxer %1</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.cpp" line="225"/>
+        <source>Finished generation</source>
+        <translation>La generació ha finalitzat</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="14"/>
+        <source>Random Text Generator</source>
+        <translation>Generador de text aleatori</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="20"/>
+        <source>Options</source>
+        <translation>Opcions</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="52"/>
+        <source>First Order Characters</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="59"/>
+        <source>Generate</source>
+        <translation>Genera</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="66"/>
+        <source>Ignore Case</source>
+        <translation>No distingueixis majúscules i minúscules</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="73"/>
+        <location filename="../src/randomtextgenerator.ui" line="100"/>
+        <source>Higher Order:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="93"/>
+        <source>First Order Word</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="107"/>
+        <source>Save to:</source>
+        <translation>Desa a:</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="124"/>
+        <source>Third Order Characters</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="131"/>
+        <source>Second Order Characters</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="138"/>
+        <source>Punctation</source>
+        <translation>Puntuació</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="145"/>
+        <source>Second Order Words</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="155"/>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="162"/>
+        <source>Length:</source>
+        <translation>Longitud:</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="182"/>
+        <source>LaTeX Input</source>
+        <translation>Entrada de LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="192"/>
+        <source>Third Order Words</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/randomtextgenerator.ui" line="228"/>
+        <source>Lorem Ipsum</source>
+        <translation>Lorem Ipsum</translation>
+    </message>
+</context>
+<context>
+    <name>SearchQuery</name>
+    <message>
+        <location filename="../src/searchquery.cpp" line="8"/>
+        <location filename="../src/searchquery.cpp" line="16"/>
+        <source>Search</source>
+        <translation>Cerca</translation>
+    </message>
+</context>
+<context>
+    <name>SearchResultModel</name>
+    <message>
+        <location filename="../src/searchresultmodel.cpp" line="242"/>
+        <source>File closed</source>
+        <translation>S&apos;ha tancat el fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultmodel.cpp" line="249"/>
+        <source>untitled</source>
+        <translation>sense títol</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultmodel.cpp" line="435"/>
+        <source>Results</source>
+        <translation>Resultats</translation>
+    </message>
+</context>
+<context>
+    <name>SearchResultWidget</name>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="18"/>
+        <source>Current Doc</source>
+        <translation>Document actual</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="19"/>
+        <source>All Docs</source>
+        <translation>Tots els documents</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="20"/>
+        <source>Project</source>
+        <translation>Projecte</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="21"/>
+        <source>Files on disk</source>
+        <translation>Fitxers al disc</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="30"/>
+        <source>Update Search</source>
+        <translation>Actualitza la cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="34"/>
+        <location filename="../src/searchresultwidget.cpp" line="179"/>
+        <source>Replace all</source>
+        <translation>Reemplaça-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="35"/>
+        <location filename="../src/searchresultwidget.cpp" line="177"/>
+        <source>Replace by:</source>
+        <translation>Reemplaça per:</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="43"/>
+        <source>TeX files</source>
+        <translation>Fitxers TeX</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="44"/>
+        <source>Bib files</source>
+        <translation>Fitxers Bib</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="45"/>
+        <source>All files</source>
+        <translation>Tots els fitxers</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="78"/>
+        <source>Expand All</source>
+        <translation>Expandeix-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="81"/>
+        <source>Collapse All</source>
+        <translation>Redueix-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="84"/>
+        <source>Clear</source>
+        <translation>Buida</translation>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="184"/>
+        <source>Search in:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/searchresultwidget.cpp" line="226"/>
+        <source>Select folder where to search</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>ShortcutComboBox</name>
+    <message>
+        <location filename="../src/configdialog.cpp" line="49"/>
+        <source>&lt;default&gt;</source>
+        <translation>&lt;default&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="50"/>
+        <source>&lt;none&gt;</source>
+        <translation>&lt;none&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>ShortcutDelegate</name>
+    <message>
+        <location filename="../src/configdialog.cpp" line="144"/>
+        <source>To change a shortcut, edit the column &quot;Current Shortcut&quot; or &quot;Additional Shortcut&quot;.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="194"/>
+        <source>Only single characters are allowed as key</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="204"/>
+        <source>&lt;none&gt;</source>
+        <translation>&lt;none&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="288"/>
+        <source>delete row</source>
+        <translation>suprimeix la fila</translation>
+    </message>
+    <message>
+        <location filename="../src/configdialog.cpp" line="294"/>
+        <source>add row</source>
+        <translation>afegeix una fila</translation>
+    </message>
+</context>
+<context>
+    <name>SpecialDefSearchQuery</name>
+    <message>
+        <location filename="../src/searchquery.cpp" line="342"/>
+        <source>Special Definition Search</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>SpellerDialog</name>
+    <message>
+        <location filename="../src/spellerdialog.cpp" line="85"/>
+        <source>Check spelling selection...</source>
+        <translation>Comprova l&apos;ortografia de la selecció...</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.cpp" line="91"/>
+        <source>Check spelling from cursor...</source>
+        <translation>Comprova l&apos;ortografia des del cursor...</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.cpp" line="227"/>
+        <source>No more misspelled words</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.cpp" line="236"/>
+        <source>Show User Words</source>
+        <translation>Mostra les paraules de l&apos;usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.cpp" line="241"/>
+        <source>Hide User Words</source>
+        <translation>Amaga les paraules de l&apos;usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.cpp" line="256"/>
+        <source>&lt;new&gt;</source>
+        <comment>Placeholder for new added word in ignore list</comment>
+        <translation>&lt;new&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="14"/>
+        <source>Check Spelling</source>
+        <translation>Comprova l&apos;ortografia</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="43"/>
+        <source>Unknown Word</source>
+        <translation>Paraula desconeguda</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="60"/>
+        <source>Replace with</source>
+        <translation>Reemplaça per</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="67"/>
+        <source>Suggested Words</source>
+        <translation>Paraules suggerides</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="77"/>
+        <source>&amp;Replace</source>
+        <translation>&amp;Reemplaça</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="87"/>
+        <source>Ignore &amp;Once</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="101"/>
+        <source>User-added Words</source>
+        <translation>Paraules afegides per l&apos;usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="116"/>
+        <source>Add</source>
+        <translation>Afegeix</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="127"/>
+        <source>Remove</source>
+        <translation>Elimina</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="147"/>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="169"/>
+        <source>Hide Added Words</source>
+        <translation>Amaga les paraules afegides</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="184"/>
+        <source>Ig&amp;nore All</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/spellerdialog.ui" line="191"/>
+        <source>&amp;Add to dictionary</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>SpellerManager</name>
+    <message>
+        <location filename="../src/spellerutility.cpp" line="255"/>
+        <source>The selected file does not seem to contain a Hunspell dictionary. Do you want to import it nevertheless?</source>
+        <translation>Sembla que el fitxer seleccionat no conté cap diccionari Hunspell. Voleu importar-lo igualment?</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerutility.cpp" line="263"/>
+        <source>Dictionary import failed: No files could be extracted.</source>
+        <translation>La importació del diccionari ha fallat: no s&apos;ha pogut extraure cap fitxer.</translation>
+    </message>
+</context>
+<context>
+    <name>SpellerUtility</name>
+    <message>
+        <location filename="../src/spellerutility.cpp" line="33"/>
+        <source>Missing .aff file:
+%1</source>
+        <translation>Manca el fitxer .aff:
+%1</translation>
+    </message>
+    <message>
+        <location filename="../src/spellerutility.cpp" line="35"/>
+        <source>Dictionary does not exist.</source>
+        <translation>El diccionari no existeix</translation>
+    </message>
+</context>
+<context>
+    <name>SymbolListModel</name>
+    <message>
+        <location filename="../src/symbolpanel/symbollistmodel.cpp" line="346"/>
+        <source>Command: </source>
+        <translation>Ordre:</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbollistmodel.cpp" line="360"/>
+        <source>Package: </source>
+        <translation>Paquet:</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbollistmodel.cpp" line="362"/>
+        <source>Packages: </source>
+        <translation>Paquets:</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbollistmodel.cpp" line="373"/>
+        <source>Unicode Character: </source>
+        <translation>Caràcter Unicode:</translation>
+    </message>
+</context>
+<context>
+    <name>SymbolListView</name>
+    <message>
+        <location filename="../src/symbolpanel/symbollistview.cpp" line="40"/>
+        <source>Remove from Favorites</source>
+        <translation>Elimina dels preferits</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbollistview.cpp" line="44"/>
+        <source>Add to Favorites</source>
+        <translation>Afegeix als Preferits</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbollistview.cpp" line="49"/>
+        <source>Insert command</source>
+        <translation>Insereix una ordre</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbollistview.cpp" line="54"/>
+        <source>Insert unicode</source>
+        <translation>Insereix codi d&apos;Unicode</translation>
+    </message>
+</context>
+<context>
+    <name>SymbolWidget</name>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="51"/>
+        <source>Operators</source>
+        <comment>Operator category</comment>
+        <translation>Operadors</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="52"/>
+        <source>Relations</source>
+        <comment>Operator category</comment>
+        <translation>Relacions</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="53"/>
+        <source>Arrows</source>
+        <comment>Operator category</comment>
+        <translation>Fletxes</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="54"/>
+        <source>Delimiters</source>
+        <comment>Operator category</comment>
+        <translation>Delimitadors</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="55"/>
+        <source>Greek</source>
+        <comment>Operator category</comment>
+        <translation>Grec</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="56"/>
+        <source>Cyrillic</source>
+        <comment>Operator category</comment>
+        <translation>Ciríl·lic</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="57"/>
+        <source>Misc. Math</source>
+        <comment>Operator category</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="58"/>
+        <source>Misc. Text</source>
+        <comment>Operator category</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="59"/>
+        <source>wasysym</source>
+        <comment>Operator category</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="60"/>
+        <source>fontawesome5</source>
+        <comment>Operator category</comment>
+        <translation>fontawesome5</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="61"/>
+        <source>Special</source>
+        <comment>Operator category</comment>
+        <translation>Especial</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="98"/>
+        <source>Favorites</source>
+        <translation>Preferits</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="118"/>
+        <source>Most Used</source>
+        <translation>Més emprats</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="140"/>
+        <source>Search</source>
+        <translation>Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="144"/>
+        <source>Category</source>
+        <translation>Categoria</translation>
+    </message>
+    <message>
+        <location filename="../src/symbolpanel/symbolwidget.cpp" line="155"/>
+        <source>All</source>
+        <translation>Tot</translation>
+    </message>
+</context>
+<context>
+    <name>SyntaxCheck</name>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="293"/>
+        <source>no error</source>
+        <translation>sense errors</translation>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="294"/>
+        <source>unrecognized environment</source>
+        <translation>entorn desconegut</translation>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="295"/>
+        <source>unrecognized command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="296"/>
+        <source>unrecognized math command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="297"/>
+        <source>unrecognized tabular command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="298"/>
+        <source>tabular command outside tabular env</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="299"/>
+        <source>math command outside math env</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="300"/>
+        <source>tabbing command outside tabbing env</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="301"/>
+        <source>more cols in tabular than specified</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="302"/>
+        <source>cols in tabular missing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="303"/>
+        <source>\\ missing</source>
+        <translation>\\ manca</translation>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="304"/>
+        <source>closing environment which has not been opened</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="305"/>
+        <source>environment not closed</source>
+        <translation>entorn no tancat</translation>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="306"/>
+        <source>unrecognized key in key option</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="307"/>
+        <source>unrecognized value in key option</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="308"/>
+        <source>command outside suitable env</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="309"/>
+        <source>semicolon in previous tikz command missing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="310"/>
+        <source>spelling</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/syntaxcheck.cpp" line="313"/>
+        <source>unknown</source>
+        <translation>desconegut</translation>
+    </message>
+</context>
+<context>
+    <name>TabDialog</name>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="59"/>
+        <source>Center</source>
+        <comment>tabular alignment</comment>
+        <translation>Centrat</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="60"/>
+        <source>Left</source>
+        <comment>tabular alignment</comment>
+        <translation>Esquerra</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="61"/>
+        <source>Right</source>
+        <comment>tabular alignment</comment>
+        <translation>Dreta</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="63"/>
+        <source>p{} (fixed width - top / justified)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="64"/>
+        <source>p{} (fixed width - top / left)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="65"/>
+        <source>p{} (fixed width - top / center)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="66"/>
+        <source>p{} (fixed width - top / right)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="68"/>
+        <source>m{} (fixed width - center / justified)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="69"/>
+        <source>m{} (fixed width - center / left)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="70"/>
+        <source>m{} (fixed width - center / center)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="71"/>
+        <source>m{} (fixed width - center / right)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="73"/>
+        <source>b{} (fixed width - bottom / justified)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="74"/>
+        <source>b{} (fixed width - bottom / left)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="75"/>
+        <source>b{} (fixed width - bottom / center)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="76"/>
+        <source>b{} (fixed width - bottom / right)</source>
+        <comment>tabular alignment</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="93"/>
+        <source>None</source>
+        <comment>tabular left border</comment>
+        <translation>Cap</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="94"/>
+        <source>@{text}</source>
+        <comment>tabular left border</comment>
+        <translation>@{text}</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="99"/>
+        <source>None</source>
+        <comment>tabular right border</comment>
+        <translation>Cap</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="100"/>
+        <source>@{text}</source>
+        <comment>tabular right border</comment>
+        <translation>@{text}</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.cpp" line="139"/>
+        <source>Quick Tabular</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="37"/>
+        <source>Num of Columns</source>
+        <translation>Nombre de columnes</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="78"/>
+        <source>Columns</source>
+        <translation>Columnes</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="86"/>
+        <source>Column :</source>
+        <translation>Columna :</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="113"/>
+        <source>Alignment :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="127"/>
+        <source>Left Border :</source>
+        <translation>Vora esquerra:</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="167"/>
+        <source>Apply to all columns</source>
+        <translation>Aplica-ho a totes les columnes</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="194"/>
+        <source>Right Border (last column) :</source>
+        <translation>Vora dreta (última columna):</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="232"/>
+        <source>Num of Rows</source>
+        <translation>Nombre de files</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="263"/>
+        <source>Rows</source>
+        <translation>Files</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="271"/>
+        <source>Row :</source>
+        <translation>Fila:</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="296"/>
+        <source>Top Border</source>
+        <translation>Vora superior</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="305"/>
+        <source>Merge columns :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="321"/>
+        <source>-&gt;</source>
+        <translation>-&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="364"/>
+        <source>Apply to all rows</source>
+        <translation>Aplica-ho a totes les files</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="389"/>
+        <source>Bottom Border (last row)</source>
+        <translation>Vora inferior (última fila)</translation>
+    </message>
+    <message>
+        <location filename="../src/tabdialog.ui" line="396"/>
+        <source>Add vertical margin for each row</source>
+        <translation>Afegeix un marge vertical per a cada fila</translation>
+    </message>
+</context>
+<context>
+    <name>TabbingDialog</name>
+    <message>
+        <location filename="../src/tabbingdialog.cpp" line="28"/>
+        <source>Quick Tabbing</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/tabbingdialog.ui" line="44"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+    <message>
+        <location filename="../src/tabbingdialog.ui" line="51"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/tabbingdialog.ui" line="76"/>
+        <source>Spacing</source>
+        <translation>Espaiat</translation>
+    </message>
+    <message>
+        <location filename="../src/tabbingdialog.ui" line="91"/>
+        <source>Num of Rows</source>
+        <translation>Nombre de files</translation>
+    </message>
+    <message>
+        <location filename="../src/tabbingdialog.ui" line="106"/>
+        <source>Num of Columns</source>
+        <translation>Nombre de columnes</translation>
+    </message>
+</context>
+<context>
+    <name>TemplateManager</name>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="79"/>
+        <source>TeXstudio found user templates in deprecated locations.
+From now on user templates are hosted at
+%1
+Should TeXstudio move the existing user templates there?
+If not, they will not be available via the Make Template dialog.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="92"/>
+        <source>Copying template from
+%1
+to
+%2
+failed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="95"/>
+        <source>File
+%1
+ could not be removed.</source>
+        <translation>El fitxer
+%1
+no s&apos;ha pogut eliminar.</translation>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="102"/>
+        <source>There are still unmoved templates. Should TeXstudio stop monitoring them?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="117"/>
+        <source>Builtin</source>
+        <translation>Per defecte</translation>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="119"/>
+        <source>Basic template files shipped with TeXstudio.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="118"/>
+        <location filename="../src/templatemanager.cpp" line="138"/>
+        <source>User</source>
+        <translation>Usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="121"/>
+        <source>User created template files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="112"/>
+        <source>Select LaTeX Template</source>
+        <translation>Trieu la plantilla LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/templatemanager.cpp" line="134"/>
+        <source>Select Table Template</source>
+        <translation>Trieu la plantilla de taula</translation>
+    </message>
+    <message>
+        <location filename="../src/templatemanager_p.cpp" line="58"/>
+        <source>The target folder is not empty. It is recommended to instantiate in new folders. Otherwise existing files may be overwritten. Do you wish to use this folder anyway?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templatemanager_p.cpp" line="124"/>
+        <location filename="../src/templatemanager_p.cpp" line="164"/>
+        <source>You do not have read permission to this file:</source>
+        <translation>No teniu permís de lectura per a aquest fitxer:</translation>
+    </message>
+</context>
+<context>
+    <name>TemplateSelector</name>
+    <message>
+        <location filename="../src/templateselector.cpp" line="47"/>
+        <source>No Preview</source>
+        <translation>Sense previsualització</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="99"/>
+        <source>It is recommended to instantiate templates in a new folder. Otherwise, existing files may be overwritten.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="136"/>
+        <source>Online Repository</source>
+        <translation>Repositori en línia</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="140"/>
+        <source>Online available template files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="145"/>
+        <location filename="../src/templateselector.cpp" line="336"/>
+        <source>&lt;loading...&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="476"/>
+        <source>Select Target Folder</source>
+        <translation>Trieu la carpeta de destí</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="506"/>
+        <source>&lt;No Name&gt;</source>
+        <translation>&lt;No Name&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="507"/>
+        <source>&lt;No Description&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="508"/>
+        <source>&lt;Unknown Author&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="509"/>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="510"/>
+        <source>Version</source>
+        <translation>Versió</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="511"/>
+        <source>License</source>
+        <translation>Llicència</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="566"/>
+        <source>Edit Template</source>
+        <translation>Edita la plantilla</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="567"/>
+        <source>Edit Template Info</source>
+        <translation>Edita la informació de la plantilla</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="568"/>
+        <source>Remove</source>
+        <translation>Elimina</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="571"/>
+        <source>Open Template Location</source>
+        <translation>Obre la ubicació de la plantilla</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="579"/>
+        <source>Editing of multi-file templates is not supported.
+Please open the template location and unzip the
+template to edit individual files.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="585"/>
+        <location filename="../src/templateselector.cpp" line="596"/>
+        <location filename="../src/templateselector.cpp" line="607"/>
+        <source>This template cannot be edited.</source>
+        <translation>Aquesta plantilla no es pot editar</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="612"/>
+        <source>Please Confirm</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="612"/>
+        <source>Are you sure to delete the following template?</source>
+        <translation>Esteu segur de voler suprimir la plantilla següent?</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="619"/>
+        <location filename="../src/templateselector.cpp" line="624"/>
+        <source>You do not have permission to remove this file.</source>
+        <translation>No teniu permís per a eliminar aquest fitxer.</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="644"/>
+        <source>Could not open location:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.cpp" line="655"/>
+        <source>Repository not found. Network error:%1</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>TerminalWidget</name>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="260"/>
+        <source>Copy</source>
+        <translation>Copia</translation>
+    </message>
+    <message>
+        <location filename="../src/toolwidgets.cpp" line="263"/>
+        <source>Paste</source>
+        <translation>Enganxa</translation>
+    </message>
+</context>
+<context>
+    <name>TexdocDialog</name>
+    <message>
+        <location filename="../src/texdocdialog.cpp" line="262"/>
+        <source>No Documentation Available</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texdocdialog.ui" line="14"/>
+        <source>Packages Help (Texdoc)</source>
+        <translation>Ajuda de paquets (Texdoc)</translation>
+    </message>
+    <message>
+        <location filename="../src/texdocdialog.ui" line="28"/>
+        <source>Packages</source>
+        <translation>Paquets</translation>
+    </message>
+    <message>
+        <location filename="../src/texdocdialog.ui" line="47"/>
+        <source>Package descriptions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texdocdialog.ui" line="138"/>
+        <source>open CTAN</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texdocdialog.ui" line="157"/>
+        <source>Enter a term to search for in both columns.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texdocdialog.ui" line="164"/>
+        <source>all packages</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>Texstudio</name>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="344"/>
+        <source>Custom</source>
+        <translation>Personalitzat</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="345"/>
+        <source>File</source>
+        <translation>Fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="346"/>
+        <source>Edit</source>
+        <translation>Edita</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="347"/>
+        <source>Tools</source>
+        <translation>Eines</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="348"/>
+        <source>Math</source>
+        <translation>Matemàtiques</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="349"/>
+        <source>Format</source>
+        <translation>Format</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="350"/>
+        <source>Table</source>
+        <translation>Taula</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="351"/>
+        <source>Diff</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="352"/>
+        <source>Review</source>
+        <translation>Revisa</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="353"/>
+        <location filename="../src/texstudio.cpp" line="281"/>
+        <source>Central</source>
+        <translation>Central</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="354"/>
+        <source>Asymptote</source>
+        <comment>Format name of language definition </comment>
+        <translation>Asymptote</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="355"/>
+        <source>BibTeX</source>
+        <comment>Format name of language definition </comment>
+        <translation>BibTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="356"/>
+        <source>Binary</source>
+        <comment>Format name of language definition </comment>
+        <translation>Binari</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="357"/>
+        <source>TeX dtx file</source>
+        <comment>Format name of language definition </comment>
+        <translation>Fitxer TeX dtx</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="358"/>
+        <source>Homespring</source>
+        <comment>Format name of language definition </comment>
+        <translation>Homespring</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="359"/>
+        <source>Lua</source>
+        <comment>Format name of language definition </comment>
+        <translation>Lua</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="360"/>
+        <source>Pweave</source>
+        <comment>Format name of language definition </comment>
+        <translation>Pweave</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="361"/>
+        <source>QtScript</source>
+        <comment>Format name of language definition </comment>
+        <translation>QtScript</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="362"/>
+        <source>Sweave</source>
+        <comment>Format name of language definition </comment>
+        <translation>Sweave</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="363"/>
+        <source>(La)TeX</source>
+        <comment>Format name of language definition </comment>
+        <translation>(La)TeX</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="364"/>
+        <source>(La)TeX Macro</source>
+        <comment>Format name of language definition </comment>
+        <translation>Macro de (La)TeX</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="365"/>
+        <source>TXS Test Results</source>
+        <comment>Format name of language definition </comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="366"/>
+        <source>Plain text</source>
+        <comment>Format name of language definition </comment>
+        <translation>Text pla</translation>
+    </message>
+    <message>
+        <location filename="../src/additionaltranslations.cpp" line="367"/>
+        <source>XML</source>
+        <comment>Format name of language definition </comment>
+        <translation>XML</translation>
+    </message>
+    <message>
+        <location filename="../src/configmanager.cpp" line="2217"/>
+        <source>Edit &amp;Macros...</source>
+        <translation>Edita les &amp;macros...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="384"/>
+        <location filename="../src/texstudio.cpp" line="6917"/>
+        <source>Ready</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="461"/>
+        <source>TeX files</source>
+        <translation>Fitxers TeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="462"/>
+        <source>LilyPond files</source>
+        <translation>Fitxers LilyPond</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="463"/>
+        <source>Plaintext files</source>
+        <translation>Fitxers de text pla</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="464"/>
+        <source>Pweave files</source>
+        <translation>Fitxers pweave</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="465"/>
+        <source>Sweave files</source>
+        <translation>Fitxers sweave</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="466"/>
+        <source>Asymptote files</source>
+        <translation>Fitxers asymptote</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="467"/>
+        <source>PDF files</source>
+        <translation>Fitxers PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="468"/>
+        <location filename="../src/texstudio.cpp" line="10913"/>
+        <location filename="../src/texstudio.cpp" line="10920"/>
+        <source>All files</source>
+        <translation>Tots els fitxers</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="680"/>
+        <source>Macros</source>
+        <translation>Macros</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="699"/>
+        <source>Side Panel</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="718"/>
+        <source>Structure</source>
+        <translation>Estructura</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="737"/>
+        <source>Bookmarks</source>
+        <translation>Marcadors</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="747"/>
+        <source>Symbols</source>
+        <translation>Símbols</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="785"/>
+        <source>Left/Right Brackets</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="787"/>
+        <source>MetaPost Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="786"/>
+        <source>PSTricks Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="729"/>
+        <source>TOC</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="788"/>
+        <source>TikZ Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="789"/>
+        <source>Asymptote Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="790"/>
+        <source>Beamer Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="791"/>
+        <source>XY Commands</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="924"/>
+        <source>&amp;File</source>
+        <translation>&amp;Fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="926"/>
+        <source>&amp;New</source>
+        <translation>&amp;Nou</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="927"/>
+        <source>New From &amp;Template...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="928"/>
+        <source>&amp;Open...</source>
+        <translation>&amp;Obre...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="930"/>
+        <source>Open &amp;Recent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="932"/>
+        <source>Session</source>
+        <translation>Sessió</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="933"/>
+        <source>Load Session...</source>
+        <translation>Carrega la sessió...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="934"/>
+        <source>Save Session...</source>
+        <translation>Desa la sessió...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="935"/>
+        <source>Restore Previous Session</source>
+        <translation>Restaura la sessió anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="944"/>
+        <source>&amp;Save</source>
+        <translation>De&amp;sa</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="945"/>
+        <source>Save &amp;As...</source>
+        <translation>&amp;Anomena i desa...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="946"/>
+        <source>Save A&amp;ll</source>
+        <translation>Desa-ho &amp;tot...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="947"/>
+        <source>&amp;Make Template...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="950"/>
+        <source>Fifi&amp;x</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="951"/>
+        <source>Save renamed/&amp;moved file...</source>
+        <translation>Desa el fitxer &amp;mogut o amb el nom canviat...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="952"/>
+        <source>Save copied file...</source>
+        <translation>Desa el fitxer copiat...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="953"/>
+        <source>&amp;Delete file</source>
+        <translation>&amp;Suprimeix el fitxer...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="954"/>
+        <source>Set &amp;permissions...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="956"/>
+        <source>&amp;Revert to saved...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="958"/>
+        <source>Copy filename to &amp;clipboard</source>
+        <translation>Copia el nom del fitxer al &amp;porta-retalls</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="961"/>
+        <source>S&amp;VN/GIT...</source>
+        <translation>S&amp;VN/GIT...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="962"/>
+        <source>Check &amp;in...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="963"/>
+        <source>SVN &amp;update...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="964"/>
+        <source>SVN update &amp;work directory</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="965"/>
+        <source>Sh&amp;ow old Revisions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="966"/>
+        <source>Lock &amp;PDF</source>
+        <translation>Bloca el &amp;PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="967"/>
+        <source>Check in P&amp;DF</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="968"/>
+        <source>Show difference between two files</source>
+        <translation>Mostra les diferències entre els dos fitxers</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="969"/>
+        <source>Show difference between two files in relation to base file</source>
+        <translation>Mostra les diferències entre dos fitxers en relació amb els fitxers base</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="970"/>
+        <source>Check SVN Conflict</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="971"/>
+        <source>Try to merge differences</source>
+        <translation>Prova de fusionar les diferències</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="972"/>
+        <source>Remove Difference-Markers</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="973"/>
+        <source>Declare Conflict Resolved</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="974"/>
+        <source>Jump to next difference</source>
+        <translation>Salta a la diferència següent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="975"/>
+        <source>Jump to previous difference</source>
+        <translation>Salta a la diferència anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="978"/>
+        <location filename="../src/texstudio.cpp" line="11179"/>
+        <source>&amp;Close</source>
+        <translation>&amp;Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="979"/>
+        <source>Clos&amp;e All</source>
+        <translation>Tanca-ho t&amp;ot</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="982"/>
+        <source>Print Source Code...</source>
+        <translation>Imprimeix el codi font...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="985"/>
+        <source>Exit</source>
+        <translation>Surt</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="988"/>
+        <source>&amp;Edit</source>
+        <translation>&amp;Edita</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="989"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Desfés</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="990"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Refés</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="992"/>
+        <source>Debug undo stack</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="996"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="995"/>
+        <source>C&amp;ut</source>
+        <translation>Re&amp;talla</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="770"/>
+        <source>Insert filename</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="775"/>
+        <source>Files</source>
+        <translation>Fitxers</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="782"/>
+        <source>Git</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="959"/>
+        <source>Copy root filename to clipboard</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="997"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Enganxa</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="999"/>
+        <source>&amp;Selection</source>
+        <translation>&amp;Selecció</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1000"/>
+        <source>Select &amp;All</source>
+        <translation>Selecciona-hot &amp;tot</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1001"/>
+        <source>Select All &amp;Occurrences</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1002"/>
+        <source>Select &amp;Prev Occurrence</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1003"/>
+        <source>Select &amp;Next Occurrence</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1004"/>
+        <source>Also Select Prev Occurrence</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1005"/>
+        <source>Also Select Next Occurrence</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1006"/>
+        <source>Expand Selection to Word</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1007"/>
+        <source>Expand Selection to Line</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1009"/>
+        <source>&amp;Line Operations</source>
+        <translation>Operacions de &amp;línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1010"/>
+        <source>Delete &amp;Line</source>
+        <translation>Suprimeix la &amp;línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1013"/>
+        <location filename="../src/texstudio.cpp" line="1015"/>
+        <source>Delete To &amp;End Of Line</source>
+        <translation>Suprimeix fins al &amp;final de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1017"/>
+        <source>Delete From &amp;Start Of Line</source>
+        <translation>Suprimeix fins a l&apos;&amp;inici de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1018"/>
+        <source>Move Line &amp;Up</source>
+        <translation>Mou la línia a&amp;munt</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1019"/>
+        <source>Move Line &amp;Down</source>
+        <translation>Mou la línia a&amp;vall</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1020"/>
+        <source>Du&amp;plicate Line</source>
+        <translation>Du&amp;plica la línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1021"/>
+        <source>S&amp;ort Lines</source>
+        <translation>&amp;Ordena les línies</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1022"/>
+        <source>&amp;Align Cursors</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1024"/>
+        <source>&amp;Text Operations</source>
+        <translation>Operacions de &amp;text</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1025"/>
+        <source>To Lowercase</source>
+        <translation>A minúscules</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1026"/>
+        <source>To Uppercase</source>
+        <translation>A majúscules</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1027"/>
+        <source>To Titlecase (strict)</source>
+        <translation>A Majúscules Inicials (estricte)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1028"/>
+        <source>To Titlecase (smart)</source>
+        <translation>A Majúscules Inicials (intel·ligent)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1032"/>
+        <source>&amp;Searching</source>
+        <translation>&amp;Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1033"/>
+        <source>&amp;Find</source>
+        <translation>&amp;Cerca</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1034"/>
+        <source>Find &amp;Next</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1035"/>
+        <source>Find &amp;Prev</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1036"/>
+        <source>Continue F&amp;ind</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1037"/>
+        <source>&amp;Count</source>
+        <translation>&amp;Compta</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1038"/>
+        <source>&amp;Select all matches...</source>
+        <translation>&amp;Selecciona totes les coincidències...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1040"/>
+        <source>&amp;Replace</source>
+        <translation>&amp;Reemplaça</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1041"/>
+        <source>Replace Next</source>
+        <translation>Reemplaça el següent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1042"/>
+        <source>Replace Prev</source>
+        <translation>Reemplaça l&apos;anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1043"/>
+        <source>Replace &amp;All</source>
+        <translation>Reemplaça-ho tot</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1046"/>
+        <source>Go to</source>
+        <translation>Ves a</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1048"/>
+        <location filename="../src/texstudio.cpp" line="8750"/>
+        <location filename="../src/texstudio.cpp" line="8775"/>
+        <location filename="../src/texstudio.cpp" line="8795"/>
+        <source>Line</source>
+        <translation>Línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1049"/>
+        <source>Previous Change</source>
+        <translation>Canvi anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1051"/>
+        <location filename="../src/texstudio.cpp" line="1053"/>
+        <source>Next Change</source>
+        <translation>Canvi següent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1056"/>
+        <source>Previous mark</source>
+        <translation>Marca anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1057"/>
+        <source>Next mark</source>
+        <translation>Marca següent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1060"/>
+        <source>Go Back</source>
+        <translation>Ves enrere</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1061"/>
+        <source>Go Forward</source>
+        <translation>Ves endavant</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1064"/>
+        <source>Goto Bookmark</source>
+        <translation>Ves al marcador</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1077"/>
+        <location filename="../src/texstudio.cpp" line="1086"/>
+        <location filename="../src/texstudio.cpp" line="1090"/>
+        <source>Bookmark %1</source>
+        <translation>Marcador %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1081"/>
+        <source>Toggle Bookmark</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1084"/>
+        <location filename="../src/texstudio.cpp" line="1088"/>
+        <source>Unnamed Bookmark</source>
+        <translation>Marcador sense nom</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1095"/>
+        <source>Line Ending</source>
+        <translation>Final de línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1097"/>
+        <source>DOS/Windows (CR LF)</source>
+        <translation>DOS/Windows (CR LF)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1101"/>
+        <source>Unix (LF)</source>
+        <translation>Unix (LF)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1105"/>
+        <source>Old Mac (CR)</source>
+        <translation>Mac antic (CR)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1111"/>
+        <source>Setup Encoding...</source>
+        <translation>Configurar codificació</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1113"/>
+        <location filename="../src/texstudio.cpp" line="1115"/>
+        <source>Insert Unicode Character...</source>
+        <translation>Insereix un caràcter Unicode...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1121"/>
+        <source>&amp;Idefix</source>
+        <translation>&amp;Idefix</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1122"/>
+        <source>Erase &amp;Word/Cmd/Env</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1125"/>
+        <source>Pas&amp;te as LaTeX</source>
+        <translation>&amp;Enganxa com a LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1126"/>
+        <source>Co&amp;nvert to LaTeX</source>
+        <translation>Co&amp;nverteix a LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1129"/>
+        <source>Pre&amp;view Selection/Parentheses</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1130"/>
+        <source>C&amp;lear Inline Preview</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1132"/>
+        <source>Preview Dis&amp;play Mode</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1134"/>
+        <source>Show preview as tooltip if panel is hidden</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1138"/>
+        <source>Always show preview in preview panel</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1142"/>
+        <source>Always show preview as tool tip</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1146"/>
+        <source>Always show both</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1150"/>
+        <source>Inline</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1156"/>
+        <source>Show in embedded viewer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1165"/>
+        <source>Toggle &amp;Comment</source>
+        <translation>Mostra o amaga el &amp;comentari</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1166"/>
+        <source>&amp;Comment</source>
+        <translation>&amp;Comenta</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1167"/>
+        <source>&amp;Uncomment</source>
+        <translation>&amp;Descomenta</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1168"/>
+        <source>&amp;Indent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1169"/>
+        <source>Unin&amp;dent</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1170"/>
+        <source>Hard Line &amp;Break...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1171"/>
+        <source>R&amp;epeat Hard Line Break</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1174"/>
+        <source>&amp;Go to</source>
+        <translation>&amp;Ves a</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1176"/>
+        <source>Previous Error</source>
+        <translation>Error anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1176"/>
+        <location filename="../src/texstudio.cpp" line="1177"/>
+        <source>No LaTeX errors detected !</source>
+        <translation>No s&apos;ha detectat cap error de LaTeX!</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1177"/>
+        <source>Next Error</source>
+        <translation>Error següent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1178"/>
+        <source>Previous Warning</source>
+        <translation>Advertència anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1178"/>
+        <location filename="../src/texstudio.cpp" line="1179"/>
+        <source>No LaTeX warnings detected !</source>
+        <translation>No s&apos;ha detectat cap advertència de LaTeX!</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1179"/>
+        <source>Next Warning</source>
+        <translation>Següent advertència</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1180"/>
+        <source>Previous Bad Box</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1180"/>
+        <location filename="../src/texstudio.cpp" line="1181"/>
+        <source>No bad boxes detected !</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1181"/>
+        <source>Next Bad Box</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1184"/>
+        <source>Definition</source>
+        <translation>Definició</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1187"/>
+        <source>Re&amp;name Environment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1189"/>
+        <source>Parenthesis</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1191"/>
+        <location filename="../src/texstudio.cpp" line="1201"/>
+        <source>Jump to Match</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1192"/>
+        <location filename="../src/texstudio.cpp" line="1202"/>
+        <source>Select Inner</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1193"/>
+        <location filename="../src/texstudio.cpp" line="1203"/>
+        <source>Select Outer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1194"/>
+        <location filename="../src/texstudio.cpp" line="1204"/>
+        <source>Select Command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1195"/>
+        <location filename="../src/texstudio.cpp" line="1205"/>
+        <source>Select Line</source>
+        <translation>Seleccionar la línia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1196"/>
+        <location filename="../src/texstudio.cpp" line="1206"/>
+        <source>Select Inverting</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1199"/>
+        <location filename="../src/texstudio.cpp" line="1209"/>
+        <source>Find Mismatch</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1212"/>
+        <source>Complete</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1213"/>
+        <source>Normal</source>
+        <translation>Normal</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1214"/>
+        <source>\begin{ Completion</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1215"/>
+        <source>Normal Text</source>
+        <translation>Text normal</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1219"/>
+        <source>update TOC</source>
+        <translation>actualitza l&apos;índex general</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1220"/>
+        <source>Refresh Structure</source>
+        <translation>Actualitza l&apos;estructura</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1221"/>
+        <source>Refresh Language Model</source>
+        <translation>Actualitza el model de llengua</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1222"/>
+        <source>Force an update of the dynamic language model used for highlighting and folding. Likely, you do not need to call this because updates are usually automatic.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1223"/>
+        <source>Remove Placeholders</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1224"/>
+        <source>Remove Current Placeholder</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1229"/>
+        <source>&amp;Tools</source>
+        <translation>&amp;Eines</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1231"/>
+        <source>&amp;Build &amp;&amp; View</source>
+        <translation>&amp;Construeix i mostra</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1232"/>
+        <source>&amp;Compile</source>
+        <translation>&amp;Compila</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1233"/>
+        <source>Stop Compile</source>
+        <translation>Atura la compilació</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1237"/>
+        <location filename="../src/texstudio.cpp" line="1396"/>
+        <source>&amp;View</source>
+        <translation>&amp;Visualitza</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1238"/>
+        <location filename="../src/texstudio.cpp" line="1343"/>
+        <source>&amp;Bibliography</source>
+        <translation>&amp;Bibliografia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1239"/>
+        <source>&amp;Glossary</source>
+        <translation>&amp;Glossari</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1240"/>
+        <source>&amp;Index</source>
+        <translation>Í&amp;ndex</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1243"/>
+        <source>&amp;Commands</source>
+        <comment>menu</comment>
+        <translation>&amp;Ordres</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1244"/>
+        <source>&amp;Latexmk</source>
+        <translation>&amp;Latexmk</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1246"/>
+        <location filename="../src/texstudio.cpp" line="1300"/>
+        <source>&amp;LaTeX</source>
+        <translation>&amp;LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1247"/>
+        <source>&amp;PDFLaTeX</source>
+        <translation>&amp;PDFLaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1251"/>
+        <source>DVI-&gt;PS</source>
+        <translation>DVI-&gt;PS</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1252"/>
+        <source>P&amp;S-&gt;PDF</source>
+        <translation>P&amp;S-&gt;PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1253"/>
+        <source>DV&amp;I-&gt;PDF</source>
+        <translation>DV&amp;I-&gt;PDF</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1255"/>
+        <source>View &amp;DVI</source>
+        <translation>Mostra el &amp;DVI</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1256"/>
+        <source>Vie&amp;w PS</source>
+        <translation>Mostra el P&amp;S</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1257"/>
+        <source>View PD&amp;F</source>
+        <translation>Mostra el PD&amp;F</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1259"/>
+        <source>&amp;Bibtex</source>
+        <translation>&amp;Bibtex</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1260"/>
+        <source>&amp;Bibtex 8-Bit</source>
+        <translation>&amp;Bibtex 8 bits</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1261"/>
+        <source>Bibe&amp;r</source>
+        <translation>Bibe&amp;r</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1263"/>
+        <source>&amp;MakeIndex</source>
+        <translation>&amp;MakeIndex</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1264"/>
+        <source>&amp;TexIndy</source>
+        <translation>&amp;TexIndy</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1265"/>
+        <source>&amp;Xindex</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1266"/>
+        <source>&amp;Makeglossaries</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1268"/>
+        <source>&amp;MetaPost</source>
+        <translation>&amp;MetaPost</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1269"/>
+        <source>&amp;Asymptote</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1271"/>
+        <source>&amp;User</source>
+        <comment>menu</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1274"/>
+        <source>Cle&amp;an Auxiliary Files...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1275"/>
+        <source>Open External &amp;Terminal</source>
+        <translation>Obre &amp;terminal extern</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1277"/>
+        <source>View &amp;Log</source>
+        <translation>Mostra el &amp;registre</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1278"/>
+        <source>Show Log Markers</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1282"/>
+        <source>C&amp;onvert to Html...</source>
+        <translation>C&amp;onverteix a html...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1283"/>
+        <source>C&amp;onvert Source to Html...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1285"/>
+        <source>Convert to Abridged Plaintext</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1286"/>
+        <source>A&amp;nalyse Text...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1287"/>
+        <source>Generate &amp;Random Text...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1289"/>
+        <source>Start sharing folder</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1290"/>
+        <source>Connect to other user for collaboration</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1291"/>
+        <source>Disconnect from collaboration</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1293"/>
+        <source>Check Spelling...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1294"/>
+        <source>Thesaurus...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1295"/>
+        <source>Find Word Repetitions...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1302"/>
+        <source>Insert \ref to Next Label</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1303"/>
+        <source>Insert \ref to Previous Label</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1304"/>
+        <source>Manipulate Tables</source>
+        <comment>table</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1305"/>
+        <source>Add Row</source>
+        <comment>table</comment>
+        <translation>Afegeix una fila</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1306"/>
+        <source>Add Column</source>
+        <comment>table</comment>
+        <translation>Afetgeix una columna</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1307"/>
+        <source>Remove Row</source>
+        <comment>table</comment>
+        <translation>Elimina la fila</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1308"/>
+        <source>Remove Column</source>
+        <comment>table</comment>
+        <translation>Elimina la columna</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1309"/>
+        <source>Cut Column</source>
+        <comment>table</comment>
+        <translation>Retalla la columna</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1310"/>
+        <source>Paste Column</source>
+        <comment>table</comment>
+        <translation>Enganxa la columna</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1311"/>
+        <source>Add \hline</source>
+        <comment>table</comment>
+        <translation>Afegeix \hline</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1312"/>
+        <source>Remove \hline</source>
+        <comment>table</comment>
+        <translation>Elimina \hline</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1313"/>
+        <source>Remodel Table Using Template</source>
+        <comment>table</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1314"/>
+        <source>Align Columns</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1315"/>
+        <source>Add magic comments ...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1316"/>
+        <source>Insert root document name as TeX comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1317"/>
+        <location filename="../src/texstudio.cpp" line="1728"/>
+        <source>Insert language as TeX comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1318"/>
+        <source>Insert document coding as TeX comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1319"/>
+        <source>Insert program as TeX comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1320"/>
+        <source>Insert bibliography tool as TeX comment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1322"/>
+        <source>&amp;Math</source>
+        <translation>&amp;Matemàtiques</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1326"/>
+        <source>&amp;Wizards</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1327"/>
+        <source>Quick &amp;Start...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1328"/>
+        <source>Quick &amp;Beamer Presentation...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1329"/>
+        <source>Quick &amp;Letter...</source>
+        <translation>&amp;Carta ràpida</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1332"/>
+        <source>AI &amp;Chat...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1335"/>
+        <source>Quick &amp;Tabular...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1336"/>
+        <source>Quick T&amp;abbing...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1337"/>
+        <source>Quick &amp;Array...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1338"/>
+        <source>Insert &amp;Graphic...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1340"/>
+        <source>Math Assistant...</source>
+        <translation>Assistent matemàtic...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1368"/>
+        <source>&amp;Clean</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1370"/>
+        <source>&amp;Insert Bibliography Entry...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1372"/>
+        <source>Type</source>
+        <translation>Tipus</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1376"/>
+        <location filename="../src/texstudio.cpp" line="1386"/>
+        <source>BibTeX</source>
+        <translation>BibTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1381"/>
+        <location filename="../src/texstudio.cpp" line="1387"/>
+        <source>BibLaTeX</source>
+        <translation>BibLaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1391"/>
+        <source>Ma&amp;cros</source>
+        <translation>Ma&amp;cros</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1397"/>
+        <source>Previous Document</source>
+        <translation>Document anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1398"/>
+        <source>Next Document</source>
+        <translation>Document següent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1399"/>
+        <source>Open Documents</source>
+        <translation>Documents oberts</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1400"/>
+        <source>List Of Open Documents</source>
+        <translation>Llista de documents oberts</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1401"/>
+        <source>List Of Hidden Documents</source>
+        <translation>Llista de documents amagats</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1403"/>
+        <source>Focus Editor</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1404"/>
+        <source>Focus Viewer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1407"/>
+        <source>Show</source>
+        <translation>Mostra</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1410"/>
+        <source>Statusbar</source>
+        <translation>Barra d&apos;estat</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1413"/>
+        <source>Reset Sidepanel/docks</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1436"/>
+        <source>Show embedded PDF large</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1438"/>
+        <source>Show embedded PDF small</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1440"/>
+        <source>Close Element</source>
+        <translation>Tanca l&apos;element</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1443"/>
+        <source>Collapse</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1444"/>
+        <location filename="../src/texstudio.cpp" line="1449"/>
+        <source>Everything</source>
+        <translation>Tot</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1445"/>
+        <location filename="../src/texstudio.cpp" line="1450"/>
+        <source>Nearest Block</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1447"/>
+        <location filename="../src/texstudio.cpp" line="1452"/>
+        <source>Level %1</source>
+        <translation>Nivell %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1448"/>
+        <source>Expand</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1454"/>
+        <source>Grammar errors</source>
+        <translation>Errors gramaticals</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1457"/>
+        <location filename="../src/texstudio.cpp" line="11158"/>
+        <source>Word Repetition</source>
+        <translation>Repetició de paraules</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1458"/>
+        <location filename="../src/texstudio.cpp" line="11159"/>
+        <source>Long-range Word Repetition</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1459"/>
+        <location filename="../src/texstudio.cpp" line="11160"/>
+        <source>Bad words</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1460"/>
+        <location filename="../src/texstudio.cpp" line="11161"/>
+        <source>Grammar Mistake</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1462"/>
+        <location filename="../src/texstudio.cpp" line="11168"/>
+        <source>Grammar Mistake Special %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1471"/>
+        <source>Editor Zoom</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1472"/>
+        <source>Zoom In</source>
+        <translation>Apropa&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1473"/>
+        <source>Zoom Out</source>
+        <translation>Allunya&apos;t</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1474"/>
+        <source>Reset Zoom</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1476"/>
+        <source>Full &amp;Screen</source>
+        <translation>%Pantalla sencera</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1483"/>
+        <source>Highlighting</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1507"/>
+        <source>&amp;Options</source>
+        <translation>&amp;Opcions</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1508"/>
+        <source>&amp;Configure TeXstudio...</source>
+        <translation>&amp;Configura el TeXstudio...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1511"/>
+        <source>Load &amp;Profile...</source>
+        <translation>Carrega el &amp;perfil...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1512"/>
+        <source>S&amp;ave Profile...</source>
+        <translation>De&amp;sa el perfil...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1513"/>
+        <source>Save &amp;Current Settings</source>
+        <comment>menu</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1514"/>
+        <source>Restore &amp;Default Settings...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1517"/>
+        <source>Root Document</source>
+        <comment>menu</comment>
+        <translation>Document arrel</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1520"/>
+        <source>Detect &amp;Automatically</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1528"/>
+        <source>Set Current Document As Explicit Root</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1531"/>
+        <source>&amp;Help</source>
+        <translation>&amp;Ajuda</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1532"/>
+        <source>LaTeX Reference...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1533"/>
+        <source>User Manual...</source>
+        <translation>Manual d&apos;usuari...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1534"/>
+        <source>Packages Help...</source>
+        <translation>Ajuda dels paquets...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1537"/>
+        <source>Check LaTeX Installation</source>
+        <translation>Comprova la instalació de LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1538"/>
+        <source>Check Active Completion Files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1539"/>
+        <source>Check LanguageTool</source>
+        <translation>Comprova el LanguageTool</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1540"/>
+        <source>Show settings</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1541"/>
+        <source>Bugs Report/Feature Request</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1542"/>
+        <source>About TeXstudio...</source>
+        <translation>Quant al TeXstudio...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1711"/>
+        <location filename="../src/texstudio.cpp" line="6353"/>
+        <source>show more entries ...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1719"/>
+        <source>Default</source>
+        <translation>Per defecte</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1753"/>
+        <source>Connected to LanguageTool at %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1757"/>
+        <source>No LanguageTool server found at %1</source>
+        <translation>No s&apos;ha trobat cap servidor LanguageTool a %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1761"/>
+        <source>LanguageTool status unknown</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1765"/>
+        <source>Inline grammar checking disabled by user!</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1833"/>
+        <source>Language</source>
+        <translation>Llengua</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1845"/>
+        <location filename="../src/texstudio.cpp" line="1846"/>
+        <location filename="../src/texstudio.cpp" line="6383"/>
+        <location filename="../src/texstudio.cpp" line="6386"/>
+        <location filename="../src/texstudio.cpp" line="6387"/>
+        <source>Encoding</source>
+        <translation>Codificació</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1868"/>
+        <source>More Encodings...</source>
+        <translation>Més jocs de caràcters...</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1876"/>
+        <source>Insert encoding as TeX comment</source>
+        <translation>Insereix la codificació com a comentari TeX</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1890"/>
+        <source>Go to bookmark</source>
+        <translation>Ves al marcador</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1932"/>
+        <source>Automatic</source>
+        <translation>Automàtic</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1933"/>
+        <source>Automatic root document detection active</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1938"/>
+        <source>&amp;Explicit</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1939"/>
+        <source>Root</source>
+        <comment>explicit root document</comment>
+        <translation>Arrel</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1940"/>
+        <source>Explict root document:
+%1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2289"/>
+        <source>Do you want to debug a SyncTeX file?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2391"/>
+        <location filename="../src/texstudio.cpp" line="4537"/>
+        <location filename="../src/texstudio.cpp" line="6441"/>
+        <location filename="../src/texstudio.cpp" line="6507"/>
+        <location filename="../src/texstudio.cpp" line="7448"/>
+        <location filename="../src/texstudio.cpp" line="7629"/>
+        <location filename="../src/texstudio.cpp" line="7631"/>
+        <location filename="../src/texstudio.cpp" line="7641"/>
+        <location filename="../src/texstudio.cpp" line="7643"/>
+        <location filename="../src/texstudio.cpp" line="11658"/>
+        <source>Error</source>
+        <translation>Error</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2391"/>
+        <source>You do not have read permission to the file %1.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2443"/>
+        <source>A crash recover file from %1 has been found for &quot;%2&quot;.
+Do you want to restore it?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2449"/>
+        <source>Failed to open recover file &quot;%1&quot;.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2622"/>
+        <source>%1 has been compiled with Qt %2, but is running with Qt %3.
+Please get the correct runtime library (e.g. .dll or .so files).
+Otherwise there might be random errors and crashes.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2711"/>
+        <source>Could not write template data:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2743"/>
+        <source>Could not write template meta data:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2794"/>
+        <location filename="../src/texstudio.cpp" line="2858"/>
+        <source>File not found:</source>
+        <translation>No s&apos;ha trobat el fitxer:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2798"/>
+        <location filename="../src/texstudio.cpp" line="2862"/>
+        <source>You do not have read permission to this file:</source>
+        <translation>No teniu permís de lectura per a aquest fitxer:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2981"/>
+        <location filename="../src/texstudio.cpp" line="11487"/>
+        <source>Open Files</source>
+        <translation>Fitxers oberts</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="2999"/>
+        <location filename="../src/texstudio.cpp" line="3006"/>
+        <source>Loading of last session failed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3072"/>
+        <source>Save As</source>
+        <translation>Anomena i desa</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3090"/>
+        <source>Saving under the name
+%1
+is currently not possible because a modified version of a file
+with this name is open in TeXstudio. You have to save or close
+this other file before you can overwrite it.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3108"/>
+        <source>This pdf cannot be synchronized with the tex source any more because the source file has been renamed due to a Save As operation. You should recompile the renamed file and view its result.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3215"/>
+        <source>Rename/Move</source>
+        <translation>Canvia de nom o mou</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3215"/>
+        <location filename="../src/texstudio.cpp" line="13335"/>
+        <source>Copy</source>
+        <translation>Copia</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3230"/>
+        <source>Do you really want to delete the file &quot;%1&quot;?</source>
+        <translation>Voleu suprimir el fitxer «%1»?</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3239"/>
+        <source>Do you really want to revert the file &quot;%1&quot;?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3266"/>
+        <source>Numeric permissions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3267"/>
+        <source>Verbose permissions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3410"/>
+        <source>The document &quot;%1&quot; contains unsaved work. Do you want to save it before closing?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3551"/>
+        <location filename="../src/texstudio.cpp" line="3621"/>
+        <location filename="../src/texstudio.cpp" line="3701"/>
+        <source>The file &quot;%1&quot; does not exist anymore. Do you want to remove it from the recent file list?</source>
+        <translation>El fitxer «%1» ja no existeix. Voleu eliminar-lo de la llista de fitxer recents?</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3714"/>
+        <source>Loading of session failed.</source>
+        <translation>No s&apos;ha pogut carregar la sessió.</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3731"/>
+        <source>Load Session</source>
+        <translation>Carrega la sessió</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3731"/>
+        <location filename="../src/texstudio.cpp" line="3749"/>
+        <source>TeXstudio Session</source>
+        <translation>Sessió TeXstudio</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3749"/>
+        <source>Save Session</source>
+        <translation>Desa la sessió</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3755"/>
+        <source>Saving of session failed.</source>
+        <translation>No s&apos;ha pogut desar la sessió.</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3833"/>
+        <source>Updating completer</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="3890"/>
+        <source>The following files could not be loaded:</source>
+        <translation>Els fitxers següents no s&apos;han pogut carregar:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4086"/>
+        <source>Image Formats (%1)</source>
+        <translation>Formats d&apos;imatge (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4088"/>
+        <source>Save Image</source>
+        <translation>Desa la imatge</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4093"/>
+        <source>Could not save the image file.</source>
+        <translation>No s&apos;ha pogut desar el fitxer d&apos;imatge</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4181"/>
+        <source>Ascending</source>
+        <translation>Ascendent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4181"/>
+        <source>Descending</source>
+        <translation>Descendent</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4181"/>
+        <source>No Sorting</source>
+        <translation>Sense ordenar</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4181"/>
+        <source>Random (Shuffle)</source>
+        <translation>Aleatori (remena)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4187"/>
+        <source>Sorting</source>
+        <translation>Ordenació</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4188"/>
+        <source>Complete Lines</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4189"/>
+        <source>Case Sensitive</source>
+        <translation>Distingeix majúscules i minúscules</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4190"/>
+        <source>Remove Duplicates</source>
+        <translation>Elimina els duplicats</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4500"/>
+        <source>Insert hard line breaks after so many characters:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4501"/>
+        <source>Smart scope selecting</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4502"/>
+        <source>Join lines before wrapping</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4516"/>
+        <location filename="../src/texstudio.cpp" line="7019"/>
+        <location filename="../src/texstudio.cpp" line="7076"/>
+        <source>No document open</source>
+        <translation>No hi ha cap document obert</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4522"/>
+        <source>No dictionary available.</source>
+        <translation>No hi ha cap diccionari disponible</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4537"/>
+        <source>Can&apos;t load Thesaurus Database</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4963"/>
+        <source>Storing session failed</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="4963"/>
+        <source>Storing session information into %1 failed. File exists but is not writeable.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="5049"/>
+        <source>This will reset all settings to their defaults. At the end, TeXstudio will be closed. Please start TeXstudio manually anew afterwards.
+
+Do you want to continue?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="5059"/>
+        <source>Unable to write to settings file %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="5112"/>
+        <source>Settings file does not exist</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="5956"/>
+        <location filename="../src/texstudio.cpp" line="5961"/>
+        <source>AI Chat</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="5956"/>
+        <source>AI chat disabled. Please select an AI provider in the settings.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="5961"/>
+        <source>Please set the API key in the settings.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6050"/>
+        <source>Quick Start</source>
+        <translation>Inici ràpid</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6072"/>
+        <source>Quick Beamer Presentation</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6109"/>
+        <source>&lt;Current File&gt;</source>
+        <translation>&lt;Current File&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6141"/>
+        <source>Type: %1</source>
+        <translation>Tipus: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6186"/>
+        <source>Edit User &amp;Tags</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6248"/>
+        <source>empty</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6252"/>
+        <source>Labels:</source>
+        <translation>Etiquetes:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6340"/>
+        <source>show less entries ...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6381"/>
+        <source>Encoding Aliases: </source>
+        <translation>Àlies de jocs de caràcters:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6428"/>
+        <source>A command is already running. Please wait until the current command stops.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6441"/>
+        <source>Can't detect the file name.
+You have to save a document before you can compile it.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6449"/>
+        <source>Can&apos;t detect the file name</source>
+        <translation>No es pot detectar el nom de fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6501"/>
+        <source>  Running this command: </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6507"/>
+        <source>could not start the command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6652"/>
+        <source>You have called the command to open the internal pdf viewer.
+However, you are using a version of TeXstudio that was compiled without the internal pdf viewer.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6672"/>
+        <source>The document &quot;%1&quot; wants to override the command &quot;%2&quot; with &quot;%3&quot;.
+
+Do you want to allow and run the new, overriding command?
+
+(a) Yes, allow the new command for this document (only if you trust this document)
+(b) Yes, allow the new command to be used for all documents (only if you trust the new command to handle arbitrary documents)
+(c) No, do not use the command &quot;%3&quot; and run the default &quot;%2&quot; command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6766"/>
+        <location filename="../src/texstudio.cpp" line="6786"/>
+        <source>Unknown internal command: %1</source>
+        <translation>Ordre interna desconeguda: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6825"/>
+        <source>%!TeX program used: %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6828"/>
+        <source>%!TeX program not recognized! (%1). Using default.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6890"/>
+        <source>You cannot compile the document in a non writable directory.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6892"/>
+        <source>Could not start %1.</source>
+        <translation>No s&apos;ha pogut iniciar: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="6925"/>
+        <source>Error:</source>
+        <translation>Error:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7009"/>
+        <source>No open project or tex file to clean.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7080"/>
+        <source>Text Analysis</source>
+        <translation>Anàlisi de text</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7104"/>
+        <source>The random text generator constructs new texts from existing words, so you have to open some text files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7127"/>
+        <source>Do you want to share the folder &quot;%1&quot; and ALL its content with collaborators?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7146"/>
+        <source>Collaboration server name or address</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7147"/>
+        <source>Name:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7362"/>
+        <source>Copy access code</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7385"/>
+        <source>Collaboration: Connected in folder %1</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7387"/>
+        <source>Collaboration: Not connected</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7448"/>
+        <source>File must be saved and compiling before you can view the log</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7629"/>
+        <location filename="../src/texstudio.cpp" line="7641"/>
+        <source>File not found</source>
+        <translation>No s&apos;ha trobat el fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7631"/>
+        <location filename="../src/texstudio.cpp" line="7643"/>
+        <source>Could not open browser</source>
+        <translation>No s&apos;ha pogut obrir el navegador</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7967"/>
+        <source>%1 is an invalid TeX project directory.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="8253"/>
+        <source>You have to save the file before it can be defined as root document.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="8753"/>
+        <source>Label</source>
+        <translation>Etiqueta</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="8755"/>
+        <location filename="../src/texstudio.cpp" line="8777"/>
+        <source>Beyond end of document.</source>
+        <translation>Més enllà del fi del document</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="8758"/>
+        <location filename="../src/texstudio.cpp" line="8779"/>
+        <source>In Appendix.</source>
+        <translation>A l&apos;apèndix.</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="8797"/>
+        <source>File not found.</source>
+        <translation>No s&apos;ha trobat el fitxer.</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="8812"/>
+        <source> (Line %1)</source>
+        <translation> (Línia %1)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10155"/>
+        <source>commit comment:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10159"/>
+        <source>check in whole directory ?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10161"/>
+        <source>Push to repository ?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10523"/>
+        <source>Attention: dialog is automatically closed if the text is manually edited!</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10863"/>
+        <source>Unable to open file &quot;%1&quot;.</source>
+        <translation>No s&apos;ha pogut obrir el fitxer «%1»</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10865"/>
+        <source>The file &quot;%1&quot; does not exist.
+Do you want to create it?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10913"/>
+        <source>Save Profile</source>
+        <translation>Desa el perfil</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10913"/>
+        <location filename="../src/texstudio.cpp" line="10920"/>
+        <source>TXS Profile</source>
+        <comment>filter</comment>
+        <translation>Perfil TXS</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10920"/>
+        <source>Load Profile</source>
+        <translation>Carrega el perfil</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="10973"/>
+        <source>Failed to read profile file %1.</source>
+        <translation>No s&apos;ha pogut llegir el perfil %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11146"/>
+        <source>Problem</source>
+        <translation>Problema</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11146"/>
+        <source>Finding word repetitions only works with activated online spell checking !</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11151"/>
+        <source>Find Word Repetitions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11157"/>
+        <source>Spelling Mistake</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11175"/>
+        <source>&amp;Find Next</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11177"/>
+        <source>&amp;Find Previous</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11228"/>
+        <source>Reached beginning of text.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11228"/>
+        <source>Reached end of text.</source>
+        <translation>S&apos;ha arribat al final del text.</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11487"/>
+        <location filename="../src/texstudio.cpp" line="11698"/>
+        <location filename="../src/texstudio.cpp" line="11701"/>
+        <source>LaTeX Files (*.tex);;All Files (*)</source>
+        <translation>Fitxers de LaTeX (*.tex);;Tots els fitxers (*)</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11658"/>
+        <source>You do not have read permission to this file.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11698"/>
+        <source>Open Compare File</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11701"/>
+        <source>Open Base File</source>
+        <translation>Obre el fitxer base</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11869"/>
+        <source>SVN Conflict!</source>
+        <translation>Conflicte SVN!</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11870"/>
+        <source>%1is conflicted with repository.
+Press &quot;OK&quot; to show differences instead of the generated source by subversion
+Press &quot;Cancel&quot;to do nothing.
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11973"/>
+        <location filename="../src/texstudio.cpp" line="12064"/>
+        <location filename="../src/texstudio.cpp" line="12070"/>
+        <source>TeXstudio Emergency</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11977"/>
+        <source>A backtrace was written to
+%1
+Please provide this file if you send a bug report.
+
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11980"/>
+        <source>TeXstudio has CRASHED due to a %1.
+
+%2Do you want to keep TeXstudio running? This may cause data corruption.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11981"/>
+        <source>Yes, try to recover</source>
+        <translation>Sí, prova de recuperar-lo</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11982"/>
+        <location filename="../src/texstudio.cpp" line="11987"/>
+        <source>No, kill the program</source>
+        <translation>No, mata el programa</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11984"/>
+        <source>TeXstudio has been paused due to a possible endless loop.
+
+%1Do you want to keep the program running? This may cause data corruption.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11985"/>
+        <source>Yes, stop the loop and try to recover</source>
+        <translation>Sí, atura el bucle i prova de restablir el funcionament</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="11986"/>
+        <source>Yes, continue the loop</source>
+        <translation>Sí, continua amb el bucle</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12065"/>
+        <source>TeXstudio has CRASHED due to a %1 in thread %2.
+The thread has been stopped.
+Do you want to keep TeXstudio running? This may cause data corruption.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12070"/>
+        <source>I tried to die, but nothing happened.</source>
+        <translation>He provat de matar-lo, però no ha passat res.</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12102"/>
+        <source>System Report</source>
+        <translation>Informe de sistema</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12240"/>
+        <source>LT Report</source>
+        <translation>Informe de LT</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12266"/>
+        <source>process failed to start
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12269"/>
+        <source>process crashed
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12279"/>
+        <source>Real-time checking is enabled.
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12281"/>
+        <source>Real-time checking is disabled!!!
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12284"/>
+        <source>Grammar checking is enabled.
+
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12286"/>
+        <source>Grammar checking is disabled!!!
+
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12289"/>
+        <source>Tries to start automatically.
+
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12291"/>
+        <source>Autostart disabled.
+
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12296"/>
+        <source>LT current status: </source>
+        <translation>Estat actual del LT:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12299"/>
+        <source>working</source>
+        <translation>operatiu</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12302"/>
+        <source>error</source>
+        <translation>error</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12306"/>
+        <source>unknown</source>
+        <translation>desconegut</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12309"/>
+        <source>LT-URL: %1
+</source>
+        <translation>LT-URL: %1
+</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="12666"/>
+        <source>Error when communicating with LT: %1</source>
+        <translation>S&apos;ha produït un error durant la comunicació amb el LT: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13003"/>
+        <location filename="../src/texstudio.cpp" line="13846"/>
+        <source>untitled</source>
+        <translation>sense títol</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13022"/>
+        <location filename="../src/texstudio.cpp" line="13889"/>
+        <source>TODO</source>
+        <translation>PER_FER</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13156"/>
+        <location filename="../src/texstudio.cpp" line="13163"/>
+        <location filename="../src/texstudio.cpp" line="13171"/>
+        <location filename="../src/texstudio.cpp" line="13212"/>
+        <source>Document: </source>
+        <translation>Document:</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13274"/>
+        <source>Close document</source>
+        <translation>Tanca el document</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13275"/>
+        <source>Set as explicit root document</source>
+        <translation>Estableix com a document arrel explícit</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13276"/>
+        <source>Open all related documents</source>
+        <translation>Obre tots els documents relacionats</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13277"/>
+        <source>Close all related documents</source>
+        <translation>Tanca tots els documents relacionats</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13279"/>
+        <source>Remove explicit root document role</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13281"/>
+        <source>Show all open documents in this tree</source>
+        <translation>Mostra tots els documents oberts en aquest arbre</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13283"/>
+        <source>Show only current document in this tree</source>
+        <translation>Mostra només el document actual en aquest arbre</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13296"/>
+        <source>Copy filename</source>
+        <translation>Copia el nom de fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13297"/>
+        <source>Copy file path</source>
+        <translation>Copia el camí del fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13306"/>
+        <source>Insert</source>
+        <translation>Insereix</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13307"/>
+        <location filename="../src/texstudio.cpp" line="13308"/>
+        <source>Insert as %1</source>
+        <translation>Insereix com a %1</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13310"/>
+        <source>Find Usages</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13321"/>
+        <source>Insert Label</source>
+        <translation>Insereix una etiqueta</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13325"/>
+        <source>Insert %1 to Label</source>
+        <comment>autoreplaced, e.g.: Insert <byte value="xd"/>ef to Label</comment>
+        <translation>Insereix %1 a l&apos;etiqueta</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13329"/>
+        <source>Create Label</source>
+        <translation>Crea una etiqueta</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13333"/>
+        <source>Cut</source>
+        <translation>Retalla</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13337"/>
+        <source>Paste Before</source>
+        <translation>Enganxa abans</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13339"/>
+        <source>Paste After</source>
+        <translation>Enganxa després</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13342"/>
+        <source>Indent Section</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13344"/>
+        <source>Unindent Section</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13290"/>
+        <location filename="../src/texstudio.cpp" line="13348"/>
+        <source>Expand Subitems</source>
+        <translation>Expandeix els subítems</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1011"/>
+        <source>C&amp;ut Line or Selection</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="1216"/>
+        <source>Close latest open delimiter or environment</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="7360"/>
+        <source>Collaboration: Connected in folder %1
+to join: teamtype join %2</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13291"/>
+        <location filename="../src/texstudio.cpp" line="13350"/>
+        <source>Collapse Subitems</source>
+        <translation>Redueix els subítems</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13363"/>
+        <source>Open Document</source>
+        <translation>Obre el document</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13364"/>
+        <location filename="../src/texstudio.cpp" line="13371"/>
+        <source>Go to Definition</source>
+        <translation>Vés a la definició</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13014"/>
+        <location filename="../src/texstudio.cpp" line="13873"/>
+        <source>BIBLIOGRAPHY</source>
+        <translation>BIBLIOGRAFIA</translation>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13881"/>
+        <source>MAGIC_COMMENTS</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13897"/>
+        <source>BLOCK</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/texstudio.cpp" line="13905"/>
+        <source>LABELS</source>
+        <translation>ETIQUETES</translation>
+    </message>
+    <message>
+        <location filename="../src/utilsSystem.cpp" line="663"/>
+        <source>Launching Windows Explorer Failed</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/utilsSystem.cpp" line="665"/>
+        <source>Could not find explorer.exe in path to launch Windows Explorer.</source>
+        <translation>No s&apos;ha trobat explorer.exe al PATH per a exectuar el Windows Explorer.</translation>
+    </message>
+    <message>
+        <location filename="../src/utilsSystem.cpp" line="715"/>
+        <source>Show in Explorer</source>
+        <translation>Mostra-ho a l&apos;Explorer</translation>
+    </message>
+    <message>
+        <location filename="../src/utilsSystem.cpp" line="717"/>
+        <source>Show in Finder</source>
+        <translation>Mostra-ho al Finder</translation>
+    </message>
+    <message>
+        <location filename="../src/utilsSystem.cpp" line="719"/>
+        <source>Show Containing Folder</source>
+        <translation>Mostra la carpeta contenidora</translation>
+    </message>
+    <message>
+        <location filename="../src/utilsUI.cpp" line="95"/>
+        <source>Do not warn again.</source>
+        <comment>General warning dialog</comment>
+        <translation>No ho tornis a avisar.</translation>
+    </message>
+</context>
+<context>
+    <name>TextAnalysisDialog</name>
+    <message>
+        <location filename="../src/textanalysis.ui" line="14"/>
+        <source>Text Analysis</source>
+        <translation>Anàlisi de text</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="20"/>
+        <source>Actions</source>
+        <translation>Accions</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="26"/>
+        <source>Count</source>
+        <extracomment>count as verb</extracomment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="33"/>
+        <source>Search selection in the document</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="40"/>
+        <location filename="../src/textanalysis.cpp" line="451"/>
+        <source>CSV Export</source>
+        <translation>Exportació CSV</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="47"/>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="57"/>
+        <source>Info</source>
+        <translation>Informació</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="63"/>
+        <source>Total lines</source>
+        <translation>Línies totals</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="70"/>
+        <location filename="../src/textanalysis.ui" line="98"/>
+        <location filename="../src/textanalysis.ui" line="105"/>
+        <location filename="../src/textanalysis.ui" line="112"/>
+        <location filename="../src/textanalysis.ui" line="126"/>
+        <location filename="../src/textanalysis.ui" line="140"/>
+        <source>?</source>
+        <translation>?</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="77"/>
+        <source>Text lines</source>
+        <translation>Línies de text</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="84"/>
+        <source>Total shown phrases</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="91"/>
+        <source>Comment lines</source>
+        <translation>Línies de comentaris</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="119"/>
+        <source>Different phrases</source>
+        <translation>Frases diferents</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="133"/>
+        <source>Characters in phrases</source>
+        <translation>Caràcters en frases</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="166"/>
+        <source>Options</source>
+        <translation>Opcions</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="172"/>
+        <source>If this is enabled, words/phrases in the normal text (which aren&apos;t in comments) are counted</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="175"/>
+        <source>Analyse normal text</source>
+        <translation>Analitza el text normal</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="185"/>
+        <source>If this is enabled, words/phrases in the comments are counted.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="188"/>
+        <source>Analyse comments</source>
+        <translation>Analitza els comentaris</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="195"/>
+        <source>If this is enabled, \commands are counted.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="198"/>
+        <source>Analyse commands</source>
+        <translation>Analitza les ordres</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="425"/>
+        <source>Determines whether the whole document, only the selection, or only a certain chapter is analysed.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="224"/>
+        <source>Show all phrases</source>
+        <translation>Mostra totes les frases</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="229"/>
+        <source>Minimum phrase length:</source>
+        <translation>Longitud mínima de frase:</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="234"/>
+        <source>Minimum word length (one):</source>
+        <translation>Longitud mínima de paraula (una):</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="239"/>
+        <source>Minimum word length (all):</source>
+        <translation>Longitud mínima de paraula (totes):</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="244"/>
+        <source>Fully ignore shorter words:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="274"/>
+        <source>Minimum occurrence count:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="327"/>
+        <source>Source:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="350"/>
+        <source>.;:?!</source>
+        <translation>.;:?!</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="346"/>
+        <location filename="../src/textanalysis.ui" line="357"/>
+        <source>If &quot;respect phrase end chars&quot; is checked, words before and after a given character are always treated as words of different phrases.
+If not, end characters are ignored.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="211"/>
+        <source>Possible Options:
+&quot;Show all&quot;: All phrases are shown.
+&quot;Minimum phrase length&quot;: A phrase is only shown if it has at least this many characters. (e.g. &quot;a test&quot; has 6 characters)
+&quot;Minimum word length (one)&quot;: A phrase is only shown if it contains a word with at least this many characters. (e.g. &quot;a test&quot; has 4 characters)
+&quot;Minimum word length (all)&quot;: A phrase is only shown if all of its words have at least this many characters. (e.g. &quot;a test&quot; has 1 character)
+&quot;Completely ignore&quot;: Shorter words are completely ignored.
+(e.g. with length 3, the sentence &quot;this is a test&quot; is equivalent to &quot;this test&quot;, while the other options would separate it into &quot;this is&quot;, &quot;is a&quot;, &quot;a test&quot;, even if none of these phrases would be shown.)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="264"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If &amp;quot;show all&amp;quot; is selected, all phrases are shown.&lt;/p&gt;&lt;p&gt;If &amp;quot;minimum phrase length&amp;quot; is selected, a phrase is only shown if it has at least this many characters. (e.g. &amp;quot;a test&amp;quot; has 6 characters)&lt;/p&gt;&lt;p&gt;If &amp;quot;minimum word length (one)&amp;quot; is selected, a phrase is only shown if one of its words has at least this many characters. (e.g. &amp;quot;a test&amp;quot; has 4 characters)&lt;/p&gt;&lt;p&gt;If &amp;quot;minimum word length (all)&amp;quot; is selected, a phrase is only shown if all of its words have at least this many characters. (e.g. &amp;quot;a test&amp;quot; has 1 character)&lt;/p&gt;&lt;p&gt;If &amp;quot;completely ignore&amp;quot; is selected, shorter words are completely ignored.&lt;/p&gt;&lt;p&gt;(e.g. with length 3, the sentence &amp;quot;this is a test&amp;quot; is equivalent to &amp;quot;this test&amp;quot;, while the other options would separate it into &amp;quot;this is&amp;quot;, &amp;quot;is a&amp;quot;, &amp;quot;a test&amp;quot;, even if none of these phrases would be shown.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="293"/>
+        <source>Only phrases are shown which appear at least this many times in the document.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="312"/>
+        <location filename="../src/textanalysis.ui" line="368"/>
+        <source>The controls in this row determine how many consecutive words are treated as a single phrase.
+If minimum and maximum are selected, exactly this many words are taken. (e.g. with 2, in the sentence above: &quot;the controls&quot;, &quot;controls in&quot;,...)
+If only maximum is selected, words at the beginning are also taken. (e.g. &quot;the&quot;, &quot;the controls&quot;, &quot;controls in&quot;,...)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="361"/>
+        <source>Respect phrase end chars:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="374"/>
+        <source>Maximum words per phrase:</source>
+        <translation>Màxim de paraules per frase:</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="379"/>
+        <source>Min&amp;max words per phrase:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="394"/>
+        <source>None (.*)</source>
+        <translation>Cap (.*)</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="399"/>
+        <source>No Numbers (.*[^0-9].*)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="404"/>
+        <source>No Digits ([^0-9]*)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="412"/>
+        <source>Filter</source>
+        <translation>Filtre</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="432"/>
+        <source>Whole document</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.ui" line="437"/>
+        <source>Selection</source>
+        <translation>Selecció</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.cpp" line="62"/>
+        <source>Word/Phrase</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.cpp" line="63"/>
+        <source>Count</source>
+        <comment>count as noun</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.cpp" line="64"/>
+        <source>Count relative</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.cpp" line="451"/>
+        <source>CSV file</source>
+        <translation>Fitxer CSV</translation>
+    </message>
+    <message>
+        <location filename="../src/textanalysis.cpp" line="451"/>
+        <source>All files</source>
+        <translation>Tots els fitxers</translation>
+    </message>
+</context>
+<context>
+    <name>ThesaurusDialog</name>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="142"/>
+        <source>Replace</source>
+        <translation>Reemplaça</translation>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="143"/>
+        <source>Lookup</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="144"/>
+        <source>Starts With ...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="145"/>
+        <source>Contains ...</source>
+        <translation>Conté</translation>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="146"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="147"/>
+        <source>Add Own Word</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="148"/>
+        <source>Remove Own Word</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="188"/>
+        <source>Thesaurus</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="247"/>
+        <source>&lt;all&gt;</source>
+        <translation>&lt;all&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="369"/>
+        <location filename="../src/thesaurusdialog.cpp" line="405"/>
+        <source>New Word:</source>
+        <translation>Paraula nova:</translation>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="370"/>
+        <location filename="../src/thesaurusdialog.cpp" line="406"/>
+        <source>Category:</source>
+        <translation>Categoria:</translation>
+    </message>
+    <message>
+        <location filename="../src/thesaurusdialog.cpp" line="389"/>
+        <source>Do you want to add &quot;%1&quot; as synonym for &quot;%2&quot; or &quot;%3&quot;?</source>
+        <translation>Voleu afegir «%1» com a sinònim de «%2» o «%3»?</translation>
+    </message>
+</context>
+<context>
+    <name>TitledPanel</name>
+    <message>
+        <location filename="../src/titledpanel.cpp" line="126"/>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+</context>
+<context>
+    <name>TxsTabWidget</name>
+    <message>
+        <location filename="../src/txstabwidget.cpp" line="299"/>
+        <source>
+included document in %1</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>UniversalInputDialog</name>
+    <message>
+        <location filename="../src/universalinputdialog.cpp" line="131"/>
+        <source>Accept (ctrl+enter)</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>UpdateChecker</name>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="33"/>
+        <source>Never</source>
+        <comment>last update</comment>
+        <translation>Mai</translation>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="85"/>
+        <source>Update check failed with error:
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="175"/>
+        <source>Update check failed (invalid update file format).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="181"/>
+        <source>Update check for release candidate failed (invalid update file format).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="184"/>
+        <source>A new release candidate of TeXstudio is available.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="185"/>
+        <location filename="../src/updatechecker.cpp" line="203"/>
+        <location filename="../src/updatechecker.cpp" line="221"/>
+        <source>Current version:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="186"/>
+        <location filename="../src/updatechecker.cpp" line="204"/>
+        <location filename="../src/updatechecker.cpp" line="222"/>
+        <source>Latest stable version:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="187"/>
+        <source>Release candidate:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="188"/>
+        <location filename="../src/updatechecker.cpp" line="206"/>
+        <location filename="../src/updatechecker.cpp" line="223"/>
+        <source>You can download it from the %1 TeXstudio website</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="217"/>
+        <source>Update check for stable version failed (invalid update file format).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="230"/>
+        <source>Your TeXstudio version %1 is up-to-date.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="199"/>
+        <source>Update check for development version failed (invalid update file format).</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="202"/>
+        <source>A new development version of TeXstudio is available.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="205"/>
+        <source>Latest development version:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="220"/>
+        <source>A new stable version of TeXstudio is available.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="235"/>
+        <source>Failure to find current TeXstudio versions.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/updatechecker.cpp" line="247"/>
+        <source>TeXstudio Update</source>
+        <translation>Actualitza el TeXstudio</translation>
+    </message>
+</context>
+<context>
+    <name>UserMenuDialog</name>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="50"/>
+        <location filename="../src/usermenudialog.cpp" line="498"/>
+        <source>Export all macros</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="143"/>
+        <location filename="../src/usermenudialog.cpp" line="348"/>
+        <source>Disable Shortcut and Trigger</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="364"/>
+        <source>Folder is not empty.</source>
+        <translation>La carpeta no és buida.</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="369"/>
+        <source>Do you really want to delete the current macro(s)?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="452"/>
+        <location filename="../src/usermenudialog.cpp" line="479"/>
+        <source>txs macro files (*.txsMacro)</source>
+        <translation>fitxers txs de macros (*.txsMacro)</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="452"/>
+        <source>Import macros</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="479"/>
+        <source>Export macro</source>
+        <translation>Exporta la macro</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.cpp" line="617"/>
+        <source> (col. %1)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="19"/>
+        <source>Edit Macros</source>
+        <translation>Edita les macros</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="60"/>
+        <location filename="../src/usermenudialog.ui" line="263"/>
+        <source>Name</source>
+        <translation>Nom</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="65"/>
+        <location filename="../src/usermenudialog.ui" line="523"/>
+        <source>Shortcut</source>
+        <translation>Drecera</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="70"/>
+        <location filename="../src/usermenudialog.ui" line="292"/>
+        <source>Trigger</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="75"/>
+        <location filename="../src/usermenudialog.ui" line="280"/>
+        <source>Abbreviation</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="110"/>
+        <source>Export macro(s) to file(s)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="113"/>
+        <source>Export</source>
+        <translation>Exporta</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="129"/>
+        <source>Import macro from file</source>
+        <translation>Importa una macro d&apos;un fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="132"/>
+        <source>Import</source>
+        <translation>Importa</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="139"/>
+        <source>Browse offered macros on txs site.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="142"/>
+        <source>Browse</source>
+        <translation>Navega</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="159"/>
+        <source>Add</source>
+        <translation>Afegeix</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="170"/>
+        <source>Folder</source>
+        <translation>Carpeta</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="187"/>
+        <source>Remove</source>
+        <translation>Elimina</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="223"/>
+        <source>Up</source>
+        <translation>Amunt</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="246"/>
+        <source>Down</source>
+        <translation>Avall</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="369"/>
+        <source>If this trigger string is written in any tex document, 
+it is replaced by the current tag.
+
+If the trigger starts with (?&lt;=something), this only happens 
+if something is written before the remaining part of the trigger.
+
+Since this trigger is not a plain string, but a regular expression, 
+(?&lt;=\S) can be used to mark replacements which should only occur after a word, 
+and (?&lt;=\s|^) to mark replacements which should only occur before a word.
+
+
+You can use the special value ?txs-start to start the script at txs start.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="402"/>
+        <source>Type</source>
+        <translation>Tipus</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="411"/>
+        <source>Normal</source>
+        <translation>Normal</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="418"/>
+        <source>Environment</source>
+        <translation>Entorn</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="425"/>
+        <source>Script</source>
+        <translation>Script</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="438"/>
+        <source>AI Query</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="480"/>
+        <source>Exec Macro</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="500"/>
+        <source>OK</source>
+        <translation>D&apos;acord</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="507"/>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="516"/>
+        <source>Description</source>
+        <translation>Descripció</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="539"/>
+        <source>Shift+F1</source>
+        <translation>Maj+F1</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="544"/>
+        <source>Shift+F2</source>
+        <translation>Maj+F2</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="549"/>
+        <source>Shift+F4</source>
+        <translation>Maj+F4</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="554"/>
+        <location filename="../src/usermenudialog.ui" line="559"/>
+        <source>Shift+F5</source>
+        <translation>Maj+F5</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="564"/>
+        <source>Shift+F6</source>
+        <translation>Maj+F6</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="569"/>
+        <source>Shift+F7</source>
+        <translation>Maj+F7</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="574"/>
+        <source>Shift+F8</source>
+        <translation>Maj+F8</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="579"/>
+        <source>Shift+F9</source>
+        <translation>Maj+F9</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="584"/>
+        <source>Shift+F10</source>
+        <translation>Maj+F10</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="589"/>
+        <source>Shift+F11</source>
+        <translation>Maj+F11</translation>
+    </message>
+    <message>
+        <location filename="../src/usermenudialog.ui" line="594"/>
+        <source>Shift+F12</source>
+        <translation>Maj+F12</translation>
+    </message>
+</context>
+<context>
+    <name>UserQuickDialog</name>
+    <message>
+        <location filename="../src/userquickdialog.cpp" line="39"/>
+        <location filename="../src/userquickdialog.cpp" line="43"/>
+        <location filename="../src/userquickdialog.cpp" line="57"/>
+        <source>User</source>
+        <translation>Usuari</translation>
+    </message>
+    <message>
+        <location filename="../src/userquickdialog.ui" line="14"/>
+        <source>Quick Build Command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/userquickdialog.ui" line="42"/>
+        <source>Add</source>
+        <translation>Afegeix</translation>
+    </message>
+    <message>
+        <location filename="../src/userquickdialog.ui" line="70"/>
+        <source>Ordered list of commands:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/userquickdialog.ui" line="80"/>
+        <source>Up</source>
+        <translation>Amunt</translation>
+    </message>
+    <message>
+        <location filename="../src/userquickdialog.ui" line="91"/>
+        <source>Down</source>
+        <translation>Avall</translation>
+    </message>
+    <message>
+        <location filename="../src/userquickdialog.ui" line="102"/>
+        <source>Delete</source>
+        <translation>Suprimeix</translation>
+    </message>
+</context>
+<context>
+    <name>Utils::UnixTools</name>
+    <message>
+        <location filename="../src/unixutils.cpp" line="60"/>
+        <source>&lt;table border=1 cellspacing=0 cellpadding=3&gt;&lt;tr&gt;&lt;th&gt;Variable&lt;/th&gt;&lt;th&gt;Expands to&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;%d&lt;/td&gt;&lt;td&gt;directory of current file&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;%f&lt;/td&gt;&lt;td&gt;file name (with full path)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;%n&lt;/td&gt;&lt;td&gt;file name (without path)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;%%&lt;/td&gt;&lt;td&gt;%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>WebPublishDialog</name>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="14"/>
+        <location filename="../src/webpublishdialog.cpp" line="25"/>
+        <source>Convert to Html</source>
+        <translation>Converteix a html</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="63"/>
+        <source>LaTeX options</source>
+        <translation>Opcions de LaTeX</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="101"/>
+        <source>Number of LaTeX compilations for the input file</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="117"/>
+        <source>Content name :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="124"/>
+        <source>Start Index :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="131"/>
+        <source>Tocdepth :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="138"/>
+        <source>LaTeX code for the title of the table of contents</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="145"/>
+        <source>The number of the ps page corresponding to the first numberline indexed in the toc file</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="161"/>
+        <source>Set the value of the LaTeX tocdepth counter</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="177"/>
+        <source>Number of compilations :</source>
+        <translation>Nombre de compilancions :</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="189"/>
+        <source>Html options</source>
+        <translation>Opcions html</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="227"/>
+        <source>Title :</source>
+        <translation>Títol :</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="234"/>
+        <source>Title of the html files</source>
+        <translation>Títols dels fitxers html</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="241"/>
+        <source>Navigation :</source>
+        <translation>Navegació :</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="248"/>
+        <source>Footnote :</source>
+        <translation>Nota al peu :</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="255"/>
+        <source>Navigation mode</source>
+        <translation>Mode de navegació</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="262"/>
+        <source>Alignment :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="269"/>
+        <source>Create an index page ?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="276"/>
+        <source>Text displayed at the bottom of each html files </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="283"/>
+        <source>Alignment in the html files</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="290"/>
+        <source>Create index :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="319"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Browser command. Leave empty to not run the browser at the end of the conversion&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="339"/>
+        <source>Launch</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="353"/>
+        <source>Input File :</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="374"/>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="381"/>
+        <source>Browser :</source>
+        <translation>Navegador :</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="393"/>
+        <source>Images options</source>
+        <translation>Opcions de les imatges</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="414"/>
+        <source>Images Width :</source>
+        <translation>Amplada de les imatges :</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.ui" line="421"/>
+        <source>Width of the largest image</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="30"/>
+        <source>Left</source>
+        <translation>Esquerra</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="31"/>
+        <source>Center</source>
+        <translation>Centre</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="32"/>
+        <source>Right</source>
+        <translation>Dreta</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="33"/>
+        <source>Icons</source>
+        <translation>Icones</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="34"/>
+        <source>Page numbers</source>
+        <translation>Numeració de pàgines</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="35"/>
+        <source>Yes</source>
+        <translation>Sí</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="36"/>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="129"/>
+        <source>Conversion done.
+The html files are located in the %1 directory.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="134"/>
+        <source>Running browser .</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="141"/>
+        <location filename="../src/webpublishdialog.cpp" line="173"/>
+        <location filename="../src/webpublishdialog.cpp" line="187"/>
+        <source>Error</source>
+        <translation>Error</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="141"/>
+        <location filename="../src/webpublishdialog.cpp" line="173"/>
+        <source>could not start the command</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="146"/>
+        <source>Input file not found.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="165"/>
+        <source>  Running this command: </source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="187"/>
+        <source>a process has failed</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="494"/>
+        <location filename="../src/webpublishdialog.cpp" line="561"/>
+        <location filename="../src/webpublishdialog.cpp" line="700"/>
+        <location filename="../src/webpublishdialog.cpp" line="766"/>
+        <source>Can&apos;t open</source>
+        <translation>No es pot obrir</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="504"/>
+        <location filename="../src/webpublishdialog.cpp" line="537"/>
+        <location filename="../src/webpublishdialog.cpp" line="570"/>
+        <location filename="../src/webpublishdialog.cpp" line="598"/>
+        <location filename="../src/webpublishdialog.cpp" line="652"/>
+        <location filename="../src/webpublishdialog.cpp" line="712"/>
+        <location filename="../src/webpublishdialog.cpp" line="784"/>
+        <location filename="../src/webpublishdialog.cpp" line="851"/>
+        <source>not found</source>
+        <translation>no s&apos;ha trobat</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="523"/>
+        <source>Compiling input file. Please wait...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="644"/>
+        <source>Scanning files. Please wait...</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="689"/>
+        <source>Writing page</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="689"/>
+        <source>of</source>
+        <translation>de</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="763"/>
+        <source>Writing index page</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="830"/>
+        <source>Fatal error : </source>
+        <translation>Error fatal:</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="863"/>
+        <source>LaTeX errors detected.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="878"/>
+        <source>Open File</source>
+        <translation>Obre el fitxer</translation>
+    </message>
+    <message>
+        <location filename="../src/webpublishdialog.cpp" line="878"/>
+        <source>TeX files (*.tex);;All files (*.*)</source>
+        <translation>Fitxers de TeX (*.tex);;Tots els fitxers (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>scriptengine</name>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="278"/>
+        <source>File Chooser</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="298"/>
+        <source>Uncaught exception at line %1: %2
+</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="751"/>
+        <source>The current script has requested to enter privileged write mode and call following function:
+%1
+
+Do you trust this script?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="752"/>
+        <source>Yes, allow this call</source>
+        <translation>Sí, permet-ne la crida</translation>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="753"/>
+        <source>Yes, allow all calls it will ever make</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="754"/>
+        <location filename="../src/scriptengine.cpp" line="776"/>
+        <source>No, abort the call</source>
+        <translation>No, cancel·la la crida</translation>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="773"/>
+        <source>The current script has requested to enter privileged mode and read the following value:
+%1
+
+Do you trust this script?</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="774"/>
+        <source>Yes, allow this reading</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="775"/>
+        <source>Yes, grant permanent read access to everything</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/scriptengine.cpp" line="301"/>
+        <source>Script-Error</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>templateSelectorDialog</name>
+    <message>
+        <location filename="../src/templateselector.ui" line="14"/>
+        <source>Dialog</source>
+        <translation>Diàleg</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.ui" line="66"/>
+        <source>Author:</source>
+        <translation>Autor:</translation>
+    </message>
+    <message>
+        <location filename="../src/templateselector.ui" line="173"/>
+        <source>Create in Folder:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.ui" line="205"/>
+        <source>Create in Editor</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/templateselector.ui" line="238"/>
+        <source>Target folder not empty.</source>
+        <translation>La carpeta de destí no és buida.</translation>
+    </message>
+</context>
+</TS>
